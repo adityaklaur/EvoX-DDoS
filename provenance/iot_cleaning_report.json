@@ -1,0 +1,328 @@
+{
+  "input_glob": "CIC_IOT_Dataset2023/work/raw_by_attack/CSV/**/*.csv",
+  "output": "CIC_IOT_Dataset2023/cleaned/ciciot2023.parquet",
+  "output_bytes": 718088394,
+  "output_sha256": "788b23fae99ab59cbe838add0dfc5d8b114fc6fad512855a7348ea1fbafaf1d0",
+  "row_count": 46776697,
+  "missing_labels": 0,
+  "unresolved_numeric_values": 0,
+  "capped_infinite_rates": 1037,
+  "singleton_windows": 702,
+  "malformed_source_rows_skipped": 3,
+  "deduplication": "none",
+  "dropped_columns": {
+    "Tot size": "Exact duplicate of AVG in all 46,776,697 valid source rows"
+  },
+  "schema": [
+    {
+      "name": "header_length",
+      "duckdb_type": "FLOAT"
+    },
+    {
+      "name": "protocol_type",
+      "duckdb_type": "UTINYINT"
+    },
+    {
+      "name": "time_to_live",
+      "duckdb_type": "FLOAT"
+    },
+    {
+      "name": "rate",
+      "duckdb_type": "DOUBLE"
+    },
+    {
+      "name": "fin_flag_number",
+      "duckdb_type": "FLOAT"
+    },
+    {
+      "name": "syn_flag_number",
+      "duckdb_type": "FLOAT"
+    },
+    {
+      "name": "rst_flag_number",
+      "duckdb_type": "FLOAT"
+    },
+    {
+      "name": "psh_flag_number",
+      "duckdb_type": "FLOAT"
+    },
+    {
+      "name": "ack_flag_number",
+      "duckdb_type": "FLOAT"
+    },
+    {
+      "name": "ece_flag_number",
+      "duckdb_type": "FLOAT"
+    },
+    {
+      "name": "cwr_flag_number",
+      "duckdb_type": "FLOAT"
+    },
+    {
+      "name": "ack_count",
+      "duckdb_type": "UTINYINT"
+    },
+    {
+      "name": "syn_count",
+      "duckdb_type": "UTINYINT"
+    },
+    {
+      "name": "fin_count",
+      "duckdb_type": "UTINYINT"
+    },
+    {
+      "name": "rst_count",
+      "duckdb_type": "UTINYINT"
+    },
+    {
+      "name": "http",
+      "duckdb_type": "FLOAT"
+    },
+    {
+      "name": "https",
+      "duckdb_type": "FLOAT"
+    },
+    {
+      "name": "dns",
+      "duckdb_type": "FLOAT"
+    },
+    {
+      "name": "telnet",
+      "duckdb_type": "FLOAT"
+    },
+    {
+      "name": "smtp",
+      "duckdb_type": "FLOAT"
+    },
+    {
+      "name": "ssh",
+      "duckdb_type": "FLOAT"
+    },
+    {
+      "name": "irc",
+      "duckdb_type": "FLOAT"
+    },
+    {
+      "name": "tcp",
+      "duckdb_type": "FLOAT"
+    },
+    {
+      "name": "udp",
+      "duckdb_type": "FLOAT"
+    },
+    {
+      "name": "dhcp",
+      "duckdb_type": "FLOAT"
+    },
+    {
+      "name": "arp",
+      "duckdb_type": "FLOAT"
+    },
+    {
+      "name": "icmp",
+      "duckdb_type": "FLOAT"
+    },
+    {
+      "name": "igmp",
+      "duckdb_type": "FLOAT"
+    },
+    {
+      "name": "ipv",
+      "duckdb_type": "FLOAT"
+    },
+    {
+      "name": "llc",
+      "duckdb_type": "FLOAT"
+    },
+    {
+      "name": "total_sum",
+      "duckdb_type": "UINTEGER"
+    },
+    {
+      "name": "min_packet_size",
+      "duckdb_type": "UINTEGER"
+    },
+    {
+      "name": "max_packet_size",
+      "duckdb_type": "UINTEGER"
+    },
+    {
+      "name": "mean_packet_size",
+      "duckdb_type": "DOUBLE"
+    },
+    {
+      "name": "std_packet_size",
+      "duckdb_type": "DOUBLE"
+    },
+    {
+      "name": "inter_arrival_time",
+      "duckdb_type": "DOUBLE"
+    },
+    {
+      "name": "packet_count",
+      "duckdb_type": "UTINYINT"
+    },
+    {
+      "name": "packet_size_variance",
+      "duckdb_type": "DOUBLE"
+    },
+    {
+      "name": "label",
+      "duckdb_type": "VARCHAR"
+    },
+    {
+      "name": "category",
+      "duckdb_type": "VARCHAR"
+    },
+    {
+      "name": "binary_label",
+      "duckdb_type": "VARCHAR"
+    },
+    {
+      "name": "source_file",
+      "duckdb_type": "VARCHAR"
+    },
+    {
+      "name": "rate_was_infinite",
+      "duckdb_type": "BOOLEAN"
+    }
+  ],
+  "label_counts": [
+    {
+      "label": "DDoS-ICMP_Flood",
+      "row_count": 7200501
+    },
+    {
+      "label": "DDoS-UDP_Flood",
+      "row_count": 5412231
+    },
+    {
+      "label": "DDoS-TCP_Flood",
+      "row_count": 4497649
+    },
+    {
+      "label": "DDoS-PSHACK_Flood",
+      "row_count": 4094772
+    },
+    {
+      "label": "DDoS-SYN_Flood",
+      "row_count": 4059179
+    },
+    {
+      "label": "DDoS-RSTFINFlood",
+      "row_count": 4045279
+    },
+    {
+      "label": "DDoS-SynonymousIP_Flood",
+      "row_count": 3598133
+    },
+    {
+      "label": "DoS-UDP_Flood",
+      "row_count": 3072990
+    },
+    {
+      "label": "DoS-TCP_Flood",
+      "row_count": 2671430
+    },
+    {
+      "label": "DoS-SYN_Flood",
+      "row_count": 2028836
+    },
+    {
+      "label": "BenignTraffic",
+      "row_count": 1098191
+    },
+    {
+      "label": "Mirai-greeth_flood",
+      "row_count": 991834
+    },
+    {
+      "label": "Mirai-udpplain",
+      "row_count": 890574
+    },
+    {
+      "label": "Mirai-greip_flood",
+      "row_count": 751646
+    },
+    {
+      "label": "DDoS-ICMP_Fragmentation",
+      "row_count": 452490
+    },
+    {
+      "label": "VulnerabilityScan",
+      "row_count": 373351
+    },
+    {
+      "label": "MITM-ArpSpoofing",
+      "row_count": 307560
+    },
+    {
+      "label": "DDoS-UDP_Fragmentation",
+      "row_count": 286925
+    },
+    {
+      "label": "DDoS-ACK_Fragmentation",
+      "row_count": 285075
+    },
+    {
+      "label": "DNS_Spoofing",
+      "row_count": 178898
+    },
+    {
+      "label": "Recon-HostDiscovery",
+      "row_count": 134378
+    },
+    {
+      "label": "Recon-OSScan",
+      "row_count": 98259
+    },
+    {
+      "label": "Recon-PortScan",
+      "row_count": 82284
+    },
+    {
+      "label": "DoS-HTTP_Flood",
+      "row_count": 71861
+    },
+    {
+      "label": "DDoS-HTTP_Flood",
+      "row_count": 28790
+    },
+    {
+      "label": "DDoS-SlowLoris",
+      "row_count": 23426
+    },
+    {
+      "label": "DictionaryBruteForce",
+      "row_count": 13064
+    },
+    {
+      "label": "BrowserHijacking",
+      "row_count": 5859
+    },
+    {
+      "label": "CommandInjection",
+      "row_count": 5409
+    },
+    {
+      "label": "SqlInjection",
+      "row_count": 5245
+    },
+    {
+      "label": "XSS",
+      "row_count": 3846
+    },
+    {
+      "label": "Backdoor_Malware",
+      "row_count": 3218
+    },
+    {
+      "label": "Recon-PingSweep",
+      "row_count": 2262
+    },
+    {
+      "label": "Uploading_Attack",
+      "row_count": 1252
+    }
+  ]
+}

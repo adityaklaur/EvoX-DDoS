@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "scenario_count": 4,
+  "pages_per_scenario": 8,
+  "chart_calls": 61,
+  "local_explanation_change": true,
+  "all_javascript_parses": true,
+  "actual_browser_rendering": "NOT RUN: local Chromium startup blocked by workspace socket restrictions; Plotly itself is not rendered in this DOM harness"
+}

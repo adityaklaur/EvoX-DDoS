@@ -1,0 +1,37 @@
+[
+  {
+    "run": "revised_ddos",
+    "rows": 256,
+    "features": 65,
+    "matches_saved": true,
+    "labels_supplied": false
+  },
+  {
+    "run": "revised_iot",
+    "rows": 256,
+    "features": 36,
+    "matches_saved": true,
+    "labels_supplied": false
+  },
+  {
+    "run": "iot_feature_control",
+    "rows": 256,
+    "features": 36,
+    "matches_saved": true,
+    "labels_supplied": false
+  },
+  {
+    "run": "iot_exclusion_only",
+    "rows": 256,
+    "features": 36,
+    "matches_saved": true,
+    "labels_supplied": false
+  },
+  {
+    "run": "ddos_pooled_control",
+    "rows": 256,
+    "features": 65,
+    "matches_saved": true,
+    "labels_supplied": false
+  }
+]

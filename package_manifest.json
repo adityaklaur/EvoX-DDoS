@@ -1,0 +1,2066 @@
+{
+  "edition": "Reliability study 0.5.0",
+  "included_files": 411,
+  "omissions": [
+    "Full raw sources and sampled.parquet reservoir",
+    "Secondary-seed prepared data and bulky fitted/prediction artifacts; numerical seed summaries retained",
+    "Python caches"
+  ],
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 88,
+      "sha256": "f99fe1fe1c3e396fcb259e5bb7ba54b3da63052f1aaaf1ef626d3e06bfda5e3f"
+    },
+    {
+      "path": ".streamlit/config.toml",
+      "bytes": 88,
+      "sha256": "0c48a96f9bac603f923350758fd5eaec203f5fa94d33e5945bc83171cb7f2999"
+    },
+    {
+      "path": "EvoX_DDoS_Offline_Demo.html",
+      "bytes": 11297171,
+      "sha256": "d5e56577bc0d191529a5a90d935c22dc033de97df586d7466b639814d95e3f36"
+    },
+    {
+      "path": "EvoX_IoT_Results.html",
+      "bytes": 13218094,
+      "sha256": "06ba52b065f9f4115176968eda10f5156610f891626aded6e1d2e92591f8ba14"
+    },
+    {
+      "path": "EvoX_Supplied_Results.html",
+      "bytes": 22125191,
+      "sha256": "146af9b818651529214fcdc4436f1ca8670db4929f6442494b0cce0d70488233"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1540,
+      "sha256": "19e2ce85eb58a54e7c585a9d2763eb84e5050ce8af6d2986884ca89455cca7de"
+    },
+    {
+      "path": "START_HERE.md",
+      "bytes": 3238,
+      "sha256": "1d30d7d484784f30726d64ee13fec57ec16e00d169efaa03fb5091d594ce9392"
+    },
+    {
+      "path": "START_HERE_RELIABILITY.md",
+      "bytes": 4534,
+      "sha256": "af56c93ce5084a10b663ee13fe86f4208039611df9d7ce60f31ef08d39d2c994"
+    },
+    {
+      "path": "START_HERE_TWO_DATASETS.md",
+      "bytes": 3674,
+      "sha256": "5e120c89db35b6c1c5a941b20c7340e57d9c24c64f00d71ea3ac6799366e6fda"
+    },
+    {
+      "path": "app/streamlit_app.py",
+      "bytes": 13597,
+      "sha256": "5804390c2504edcae4d81d78aa6800f69e1d6dcdec6439e59591096d136c7a91"
+    },
+    {
+      "path": "config/default.yaml",
+      "bytes": 311,
+      "sha256": "82cb23bd22786194edadc23ac91fee4ff893ce268535f41038b961aa32a20e4e"
+    },
+    {
+      "path": "config/demo_features.json",
+      "bytes": 248,
+      "sha256": "eb9f19b0ca02ea63d25b3ffdd448a2ef2d974078396c1a3edcb28eb0ddfbb684"
+    },
+    {
+      "path": "data/demo/flows.parquet",
+      "bytes": 4226029,
+      "sha256": "635bc4e34dc57b0e69fdb60ee517bd9cda76c3c574fa8168911d00875ed2ab5a"
+    },
+    {
+      "path": "data/demo/inference_sample.csv",
+      "bytes": 52525,
+      "sha256": "4c9766a4947758374c8c22b9e1c1af90c7623d0c0da9740809068d11bb3c1ef1"
+    },
+    {
+      "path": "data/iot/audit.json",
+      "bytes": 39882,
+      "sha256": "e296fdb258e95723d9b0fc4df4b45b0b306361a1ad209eecf544b2ba374fb180"
+    },
+    {
+      "path": "data/iot/features.json",
+      "bytes": 588,
+      "sha256": "d9be2c5693d98f7c877eb1c3dd724146db5e44b3bef7f37dd1e04285d3ba9d08"
+    },
+    {
+      "path": "data/iot/inference_sample.csv",
+      "bytes": 51011,
+      "sha256": "428a6b72f3c6e2a713b2fa3526923bdba5bfaeb904acaff76c42ee4e3489e72c"
+    },
+    {
+      "path": "data/iot/prepared.parquet",
+      "bytes": 7592849,
+      "sha256": "d113ca1a19c7e10d3ead3108f52d2e8a875677adaedd7df21adc3509ee54bcff"
+    },
+    {
+      "path": "data/iot/sampling_audit.json",
+      "bytes": 26527,
+      "sha256": "2277db80c9b8b5173e9cb2ea95007291db9ba9cb76c27856aecd1c5ebe1292bd"
+    },
+    {
+      "path": "data/supplied_42/audit.json",
+      "bytes": 7009,
+      "sha256": "d04daf079cba90bb7ec177cf3df9b29911827289235e59b7662c4ac9ea06fde6"
+    },
+    {
+      "path": "data/supplied_42/features.json",
+      "bytes": 1381,
+      "sha256": "bb8a3932fd671923197f87d912bedcb1121e252c5a4e2a936311c8156967d85c"
+    },
+    {
+      "path": "data/supplied_42/prepared.parquet",
+      "bytes": 17953744,
+      "sha256": "e596766c8740fe1fc10f24677a283bc1cc4117cec0f10009a9178d0d260ffdd6"
+    },
+    {
+      "path": "data/supplied_42/prepared.parquet.audit.json",
+      "bytes": 7009,
+      "sha256": "d04daf079cba90bb7ec177cf3df9b29911827289235e59b7662c4ac9ea06fde6"
+    },
+    {
+      "path": "data/supplied_42/raw_inference_sample.csv",
+      "bytes": 78868,
+      "sha256": "58f26f55635b9f2665e833d91e7e45cf5a1679b1538e76c04928ac45e2ab6e4b"
+    },
+    {
+      "path": "docs/README_historical_synthetic.md",
+      "bytes": 8713,
+      "sha256": "1a68c682ae04b9aa792a4ab1d68d756a86552bfd11d937e1b86469a05278e4dd"
+    },
+    {
+      "path": "docs/architecture.md",
+      "bytes": 1085,
+      "sha256": "45723d88784a7ce85302a8c996d4b3a8a6d56c0f28de6928b3d411f556bc15f0"
+    },
+    {
+      "path": "docs/completion_report.md",
+      "bytes": 5471,
+      "sha256": "4b1ccf880442a57e5b82b988c206bf2a34fa5f44d81f7470230d764ce8fbec7d"
+    },
+    {
+      "path": "docs/data_protocol.md",
+      "bytes": 4436,
+      "sha256": "095c26bf75e286b7a6e47bc7b3d068db0a616dd215f2309b739773bf69b50b2a"
+    },
+    {
+      "path": "docs/experiment_protocol.md",
+      "bytes": 3469,
+      "sha256": "024361b205152ebfd7113526908c83c65a93e414b2b4ba7da004117b0808c83f"
+    },
+    {
+      "path": "docs/feature_compatibility.md",
+      "bytes": 2305,
+      "sha256": "c2f213295d174ee055d43728cd5476d68f98f1cbda14773db9381719f4a4ff69"
+    },
+    {
+      "path": "docs/iot_results.md",
+      "bytes": 5380,
+      "sha256": "24bb0507bd7070d544d9b4a6accb89de97bdea885dc7558914b3376e195d862b"
+    },
+    {
+      "path": "docs/original_specification.txt",
+      "bytes": 36106,
+      "sha256": "1551a7422e0de316b93d02620b6621f26a5157e3175c4415af3836a5f43ceb9a"
+    },
+    {
+      "path": "docs/reliability_completion.md",
+      "bytes": 2828,
+      "sha256": "27b437fe25fd559dd5a325a1b60beaae33acf18b1f43170057d38f0d43b577c4"
+    },
+    {
+      "path": "docs/supplied_results.md",
+      "bytes": 6826,
+      "sha256": "987333a4b3ef11a337ceeed04e224ea7cb6116e4c6784484326ff4879ef9e58f"
+    },
+    {
+      "path": "paper/EvoX_Consolidated_Research_Manuscript.docx",
+      "bytes": 111748,
+      "sha256": "a1f9b484a70d32835ff87900a5f159da89b6a22fa71b19244ab060bae87e6216"
+    },
+    {
+      "path": "paper/EvoX_Consolidated_Research_Manuscript.md",
+      "bytes": 28923,
+      "sha256": "4aeaab1c9caf2db649aed1360d51ad0d31813ac6589b955afefc9af14b1e2a59"
+    },
+    {
+      "path": "paper/EvoX_DDoS_Methods_and_Verification_Draft.docx",
+      "bytes": 202452,
+      "sha256": "70dd7422eb6599cbf663b4d7764ce07448df1860c8d61b5239831e6b7d8d78fe"
+    },
+    {
+      "path": "paper/EvoX_IoT_Evaluation.docx",
+      "bytes": 111165,
+      "sha256": "4a39d26c5900eed463503255ab0060d3e332475ce926d1e4c604a03eca8cf179"
+    },
+    {
+      "path": "paper/EvoX_Supplied_Data_Evaluation.docx",
+      "bytes": 139856,
+      "sha256": "658df94701caccd100c8f234aca8bfdd03a3add682690510db48f5a3a69c53dd"
+    },
+    {
+      "path": "paper/architecture.png",
+      "bytes": 87266,
+      "sha256": "1a8adc479f869e0d27e9e69657e37943a6ba63d4493cac73b54d5d167afa6fc2"
+    },
+    {
+      "path": "paper/manuscript.md",
+      "bytes": 20424,
+      "sha256": "f0a794e01b3e1219b0090cf92a821847da393e7ad8f581d867b775ea2bca7005"
+    },
+    {
+      "path": "paper/reliability_figures/iot_controls.png",
+      "bytes": 76610,
+      "sha256": "59cf95035cbabf1b8521c62779e515b10de1fe8d4ae4390bc5686e2a1a5455ef"
+    },
+    {
+      "path": "paper/requirements-docs.txt",
+      "bytes": 19,
+      "sha256": "deedabb4d330d1bf0a213c0bc594ad765f91248be7e7ed0d3cae8f8a80286db5"
+    },
+    {
+      "path": "paper/table_evidence.json",
+      "bytes": 2990,
+      "sha256": "76b0ac58bbcd8f259a84534cd5cd3a6b48cc39db5d45df4de84e0eb858af960f"
+    },
+    {
+      "path": "paper/verified_references.md",
+      "bytes": 1859,
+      "sha256": "b4053bf4051288cd409a0fdfc27107cf2c688dabeed3a3dd319f799f2120494d"
+    },
+    {
+      "path": "provenance/iot_all_source_counts.json",
+      "bytes": 39654,
+      "sha256": "d762a78db7a316e07e81cb74c4c4a54fe5b16f24eaed9b23646a55bef9f80481"
+    },
+    {
+      "path": "provenance/iot_cleaning_report.json",
+      "bytes": 6131,
+      "sha256": "ff04cce5413ccee19aec6ae14e51e75a57a62d32ff3f1a7a79742e775d0a27a1"
+    },
+    {
+      "path": "provenance/original_demo_data.py",
+      "bytes": 5860,
+      "sha256": "0aaaa0bc1470538d3b4c5d2641344a902669af062819a3fc63c5b488c5ce5489"
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 531,
+      "sha256": "a690eff2c083dda4a84ac9a4bf03cfa3502aa44aed69a38ff989a81be3faa9d7"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 199,
+      "sha256": "810e98a11c02e1af5cd4fe59740760205757e8e862b822f24a677c7ceaeb0a2b"
+    },
+    {
+      "path": "results/ddos_development_selection.json",
+      "bytes": 4862,
+      "sha256": "efa88d58b878b70307070f9f924d488fee7dd1a76584339826d5b42af173303c"
+    },
+    {
+      "path": "results/ddos_pooled_control/classification_metrics.csv",
+      "bytes": 831,
+      "sha256": "79d2dd09829e0dddc1b807043bfe3c8f7b3bea895f729d738f0a9097df9de5a4"
+    },
+    {
+      "path": "results/ddos_pooled_control/config.json",
+      "bytes": 517,
+      "sha256": "1352a526245be5ac885753922ce2be099862ce31911d61dcb4465d1eebd4fd19"
+    },
+    {
+      "path": "results/ddos_pooled_control/feature_schema.json",
+      "bytes": 1565,
+      "sha256": "5674f215b287c5e1b32407ef57da0b99627b77b68ae8abf7b1b93c907945efaf"
+    },
+    {
+      "path": "results/ddos_pooled_control/figures/classification_curves.png",
+      "bytes": 51862,
+      "sha256": "0e8b03660317e6d86495ac4ed0cdffc1ed142ecac1216f1bc43541a6129e7139"
+    },
+    {
+      "path": "results/ddos_pooled_control/figures/confusion_matrix.png",
+      "bytes": 36060,
+      "sha256": "0056accb82a6f37df72290a0dce4b9c295693ab303ace078dd1d2267560d67db"
+    },
+    {
+      "path": "results/ddos_pooled_control/figures/global_shap.png",
+      "bytes": 105001,
+      "sha256": "8f7835eef63267cc6bc34d83c92085748daaa304c9316ea91c2036bfcd313c65"
+    },
+    {
+      "path": "results/ddos_pooled_control/figures/monitor_comparison.png",
+      "bytes": 86771,
+      "sha256": "7d501c23108ba8378165ed78fe64ac2f5d583467c2ac0d627ecf0ca427bfada6"
+    },
+    {
+      "path": "results/ddos_pooled_control/figures/risk_windows.png",
+      "bytes": 112371,
+      "sha256": "4f4111671df3bd3333a7634aa0e268692bb2e4735f473f0dd8f638cbe69beacb"
+    },
+    {
+      "path": "results/ddos_pooled_control/file_manifest.json",
+      "bytes": 3775,
+      "sha256": "ab81754ec0eaec75bc5c1f775ae305bfbd69a2c3c84a4c5a53793e90f5542d1f"
+    },
+    {
+      "path": "results/ddos_pooled_control/global_importance.csv",
+      "bytes": 2202,
+      "sha256": "1a83806dc46590acb46407fc0485e41c1e5c9cc1e43f0415b071d9ee6f42635f"
+    },
+    {
+      "path": "results/ddos_pooled_control/model_bundle.joblib",
+      "bytes": 1748897,
+      "sha256": "835074974ee098e2bf04f7f4daedc534288bfd8538148e53d9cc3f84eabf6ac3"
+    },
+    {
+      "path": "results/ddos_pooled_control/monitor_comparison.csv",
+      "bytes": 2468,
+      "sha256": "1be56560c8b2499b849ebeafba2a0398c911ad60e4295214b4f1e580794bd8c8"
+    },
+    {
+      "path": "results/ddos_pooled_control/paired_comparisons.csv",
+      "bytes": 1150,
+      "sha256": "d266c937d48dff7cd96593ae10abb5f80baecb001947a3264a72555291694af3"
+    },
+    {
+      "path": "results/ddos_pooled_control/partition_assignments.parquet",
+      "bytes": 1326524,
+      "sha256": "f5d19f6de8fe86f5c66008342527e56ec663cf54a943ed3612a4992960c54174"
+    },
+    {
+      "path": "results/ddos_pooled_control/reference_distributions.npz",
+      "bytes": 769154,
+      "sha256": "80d2e155fd5afc91476e55cc89a06d5c9eb0ca5e6ad38d251492a70c682be6ca"
+    },
+    {
+      "path": "results/ddos_pooled_control/summary.json",
+      "bytes": 31607,
+      "sha256": "34bdac72361dcd6174234a70b7417b7510effc75a02a524ebb20e59ab8f08a20"
+    },
+    {
+      "path": "results/ddos_pooled_control/test_known_explanations.npz",
+      "bytes": 4936182,
+      "sha256": "c74058a9dd6f803662aa314d7c8f2d0ea681a51558ebd91d45c4747c2535e550"
+    },
+    {
+      "path": "results/ddos_pooled_control/test_known_predictions.parquet",
+      "bytes": 6336690,
+      "sha256": "6b2e5bded91b62922517056227c6cf9ea018ee6cc08d39788e3c2219695000d7"
+    },
+    {
+      "path": "results/ddos_pooled_control/test_known_windows.csv",
+      "bytes": 99438,
+      "sha256": "b855379bd38f57a6bc240a2ef0985df0c6bd371db99f61ef2d34f44b29adb8dd"
+    },
+    {
+      "path": "results/ddos_pooled_control/test_mixture_explanations.npz",
+      "bytes": 2737735,
+      "sha256": "350a942ec226c11d820401e6d92ff9dd58a1b0e01937f0f1c350f23a04320275"
+    },
+    {
+      "path": "results/ddos_pooled_control/test_mixture_predictions.parquet",
+      "bytes": 3698355,
+      "sha256": "7c2bdec3928466213786f60b52da77d3d3231fec712ed55a03649b93bb6b5f8f"
+    },
+    {
+      "path": "results/ddos_pooled_control/test_mixture_windows.csv",
+      "bytes": 56475,
+      "sha256": "b62ce3ccb2a50c5fbe6442e181e6d5fcb5cf58c84a708b350347b40be19548bc"
+    },
+    {
+      "path": "results/ddos_pooled_control/test_unseen_explanations.npz",
+      "bytes": 4985151,
+      "sha256": "a84cc6e505cb9c93b9f015e2ddcc4a9e42d25690f1f836d293ff526e1f9df2b3"
+    },
+    {
+      "path": "results/ddos_pooled_control/test_unseen_predictions.parquet",
+      "bytes": 6315431,
+      "sha256": "09b9a27bc07a58423534352808c602b0daf7ab45a5208ef008ba8b947cc22c97"
+    },
+    {
+      "path": "results/ddos_pooled_control/test_unseen_windows.csv",
+      "bytes": 100763,
+      "sha256": "a38b51dc71a7db68e8c5b5ed8169a798262ec76fe92b80281ddc9560f2b0559c"
+    },
+    {
+      "path": "results/ddos_pooled_control/xgboost_model.json",
+      "bytes": 149139,
+      "sha256": "67a45b1e615cc09a2226987e20bd7f0b4b8fdceaea621e20bc2ea2fd316f0fa2"
+    },
+    {
+      "path": "results/demo/classification_metrics.csv",
+      "bytes": 1154,
+      "sha256": "de5447cdf95d6bef00de2952c6ec93e2ab784b4094db0781daa83967586d718a"
+    },
+    {
+      "path": "results/demo/config.json",
+      "bytes": 396,
+      "sha256": "3d5ca2b22ce3194a01f1069a2534ceef8d8d6cdac4fa23f0218dd8cf1e9b1006"
+    },
+    {
+      "path": "results/demo/feature_schema.json",
+      "bytes": 326,
+      "sha256": "c48375c2dd97f8c10f358f9c6b53e6853f8ec626a3e9fc59e9c3a188231d964b"
+    },
+    {
+      "path": "results/demo/figures/classification_curves.png",
+      "bytes": 60163,
+      "sha256": "f3d68857f54193c8f8710a02c93339be56efe7ab4bc1f1ec58ba1853c67d5d9a"
+    },
+    {
+      "path": "results/demo/figures/confusion_matrix.png",
+      "bytes": 36763,
+      "sha256": "23b61b84d564c30aff13a98650d580c5b75eb99a5a7a9e3fe1a5802d9f815790"
+    },
+    {
+      "path": "results/demo/figures/global_shap.png",
+      "bytes": 69414,
+      "sha256": "84aeff556e116c870e87bee3e0d5ce0c8beeab4afff402a8cc29b8b988262999"
+    },
+    {
+      "path": "results/demo/figures/monitor_comparison.png",
+      "bytes": 87478,
+      "sha256": "04652ed91e19eb8c9837bba12f5518051ca754be7be9e597a89d60520ef7c1ef"
+    },
+    {
+      "path": "results/demo/figures/risk_windows.png",
+      "bytes": 84828,
+      "sha256": "8a080ef32146fbd606eab4acf0d39a21f7ca42eeeb303e9fe18ca8e2de7415d6"
+    },
+    {
+      "path": "results/demo/file_manifest.json",
+      "bytes": 4226,
+      "sha256": "f43ff618313301b000e53d49f39325e792bb65fca3868f0cfbd96893c27caad9"
+    },
+    {
+      "path": "results/demo/global_importance.csv",
+      "bytes": 438,
+      "sha256": "84e7f425ba8835971e78e630485dc8b02eb3ddcde28d478044a7a3f4aa6fb550"
+    },
+    {
+      "path": "results/demo/model_bundle.joblib",
+      "bytes": 774163,
+      "sha256": "62c09ad10e785f09ba13b67b6deed3390f997da2ae73eb0a9d172d1af1fc3866"
+    },
+    {
+      "path": "results/demo/monitor_comparison.csv",
+      "bytes": 2900,
+      "sha256": "5eba0749fdf2e6122e9277836c706c7ec0b7aff5c9f2c21440309fe3618b9f30"
+    },
+    {
+      "path": "results/demo/paired_comparisons.csv",
+      "bytes": 2486,
+      "sha256": "913e2eaee0b63f537b653fe94c070beb3ed1bed3ff5cb42e6eb6e06b1f92747d"
+    },
+    {
+      "path": "results/demo/partition_assignments.parquet",
+      "bytes": 271080,
+      "sha256": "8484eec35debeb1b4caf15e615ec80c186bd0628d86467f5cffd89cf98b05ffe"
+    },
+    {
+      "path": "results/demo/reference_distributions.npz",
+      "bytes": 292052,
+      "sha256": "41bf4c48d686c806cad25801b8ebf3015899461805615bb25c3c2d92a20a957c"
+    },
+    {
+      "path": "results/demo/summary.json",
+      "bytes": 35480,
+      "sha256": "6b30cf7f35d9d1b3b85d205f888dd271af145e9f0924035890a2bb5c0b3f56dc"
+    },
+    {
+      "path": "results/demo/test_known_explanations.npz",
+      "bytes": 592628,
+      "sha256": "12ecce41e22d164d4d886376677905ea7394d1ecb2b6705d3eef894e332626b3"
+    },
+    {
+      "path": "results/demo/test_known_predictions.parquet",
+      "bytes": 1064942,
+      "sha256": "764317a361e1d44b8b38574689cd130f33ee72b9205410c1290b8baee0b53c18"
+    },
+    {
+      "path": "results/demo/test_known_windows.csv",
+      "bytes": 37651,
+      "sha256": "d82595c594a2d1c87e9d29f913b6b4a9043d77287bf8d627969e0ea7404957a3"
+    },
+    {
+      "path": "results/demo/test_mixture_explanations.npz",
+      "bytes": 592633,
+      "sha256": "052c8996b8329a68b25aa12ffb4283ac8d12880db491c0c720d04aeaea0f8e74"
+    },
+    {
+      "path": "results/demo/test_mixture_predictions.parquet",
+      "bytes": 1061192,
+      "sha256": "472e51c6c56eed3e5b40aeeef4b7b184a2f79be18bcb1284269a79e30ac78b68"
+    },
+    {
+      "path": "results/demo/test_mixture_windows.csv",
+      "bytes": 38092,
+      "sha256": "f3ea811298faae542bf89c3b62a575abfddbbd76333a6d6e62dccae8254c6442"
+    },
+    {
+      "path": "results/demo/test_shift_explanations.npz",
+      "bytes": 592633,
+      "sha256": "2fb25bee50ecc3bec78b8491a291d87e90bc5562df52251f6c7cfaf9f87d7f8a"
+    },
+    {
+      "path": "results/demo/test_shift_predictions.parquet",
+      "bytes": 1052569,
+      "sha256": "74e76933fb2444e0f77dea1d77a9877f3328bbbf8e4105f0aa7530cbd9fb302b"
+    },
+    {
+      "path": "results/demo/test_shift_windows.csv",
+      "bytes": 39844,
+      "sha256": "42cc018aa4f6488723b6ff4ed1eabcf7e8ecd36d6ffca5f25af2f6bab53dc025"
+    },
+    {
+      "path": "results/demo/test_unseen_explanations.npz",
+      "bytes": 593092,
+      "sha256": "14158bbd2ad47cfe09aad89e6fcaaed225bb85ed902819dce9a93f96c21f6051"
+    },
+    {
+      "path": "results/demo/test_unseen_predictions.parquet",
+      "bytes": 1064564,
+      "sha256": "59dae5d6fa6aa7173cd59ebe11e0bd639a39c541ba600797516b43e36e10addf"
+    },
+    {
+      "path": "results/demo/test_unseen_windows.csv",
+      "bytes": 38498,
+      "sha256": "9a887dce512e9d6e9805b4d30958a83929ff7691fcf2d110ace849e66b1e87c4"
+    },
+    {
+      "path": "results/demo/xgboost_model.json",
+      "bytes": 170207,
+      "sha256": "f493469307feef4ddf9308d3e047a6f9bfbb9252f00efd16f94fcb32cb647a77"
+    },
+    {
+      "path": "results/historical_threshold_sensitivity.csv",
+      "bytes": 839,
+      "sha256": "b8ff133f706496531817d1220e0d0f4472f9b4830b35806eaeb351ce41920385"
+    },
+    {
+      "path": "results/inference_example/predictions.csv",
+      "bytes": 174206,
+      "sha256": "21e766ef6564e69db2cd431f2937b99c04e84e43441086f0031fa048d259acfb"
+    },
+    {
+      "path": "results/inference_example/status.json",
+      "bytes": 88,
+      "sha256": "14ebe1eb893b4fdf5d9a5c9dc7f618fbbe595734673fa1c44e3e97cb4a93a40c"
+    },
+    {
+      "path": "results/inference_example/windows.csv",
+      "bytes": 2860,
+      "sha256": "7d37efef54a3cca2f921ae7665a16f8a742ee6f9ec4834ea5dd60b38c37ebad9"
+    },
+    {
+      "path": "results/iot/classification_metrics.csv",
+      "bytes": 634,
+      "sha256": "7acdd433b28ac09910a873357d2970246fb59d1c53650c08743a1cebc4d615a2"
+    },
+    {
+      "path": "results/iot/config.json",
+      "bytes": 396,
+      "sha256": "3d5ca2b22ce3194a01f1069a2534ceef8d8d6cdac4fa23f0218dd8cf1e9b1006"
+    },
+    {
+      "path": "results/iot/feature_schema.json",
+      "bytes": 718,
+      "sha256": "b6d7a3c1b842d725384f90a6a6c23732bc516af58c107e8946dbc7c237f296af"
+    },
+    {
+      "path": "results/iot/figures/classification_curves.png",
+      "bytes": 50854,
+      "sha256": "cb4f6d6b7df84a835e332cce240dfd1c8e6a485d0526150b6dcd975010ccf430"
+    },
+    {
+      "path": "results/iot/figures/confusion_matrix.png",
+      "bytes": 35639,
+      "sha256": "ef2f994387c83a6568db3ad39f03a0945c176c696e858ec38b2a69f99ac136f3"
+    },
+    {
+      "path": "results/iot/figures/global_shap.png",
+      "bytes": 80829,
+      "sha256": "b38123bf97103dbcdcd1c9bdf49cc14153e79bf4cadb2f9ef3d2005db90fe11a"
+    },
+    {
+      "path": "results/iot/figures/monitor_comparison.png",
+      "bytes": 86681,
+      "sha256": "5791936c740957dd71fdbd930b23274662840fe556c9be35e300e17db7691c63"
+    },
+    {
+      "path": "results/iot/figures/risk_windows.png",
+      "bytes": 129950,
+      "sha256": "7c7a04204b18716d851ae48490a28ba1a4c7c01b47f1292387efb865aa25326f"
+    },
+    {
+      "path": "results/iot/file_manifest.json",
+      "bytes": 3765,
+      "sha256": "2d58d33290749b3eafbec47283f4587733ca6a916d2e2038669325867ccc9b2b"
+    },
+    {
+      "path": "results/iot/global_importance.csv",
+      "bytes": 785,
+      "sha256": "37ebece9d868d2c97a8cf9dd165ba08eeef05d7193f212babf75f9ae8c99062f"
+    },
+    {
+      "path": "results/iot/model_bundle.joblib",
+      "bytes": 807057,
+      "sha256": "893ca2cd1933fc6ce2a993364ae33efe837b342229499bc195141322f1b1273f"
+    },
+    {
+      "path": "results/iot/monitor_comparison.csv",
+      "bytes": 2077,
+      "sha256": "df5e54d96c0ca1cd80bef5b1e447c9098a447377766b6b979a69fd832e5c1f51"
+    },
+    {
+      "path": "results/iot/paired_comparisons.csv",
+      "bytes": 1150,
+      "sha256": "d266c937d48dff7cd96593ae10abb5f80baecb001947a3264a72555291694af3"
+    },
+    {
+      "path": "results/iot/partition_assignments.parquet",
+      "bytes": 1096007,
+      "sha256": "54344aaaa657a60e7cce4f6d974ffa34a7b23aa8b2b45b2d91479136039e7f96"
+    },
+    {
+      "path": "results/iot/per_family_support.csv",
+      "bytes": 964,
+      "sha256": "b2f358e79fef357adcf2345070df9f52d53b430060f2f43c4cc98e946c6fe3b9"
+    },
+    {
+      "path": "results/iot/reference_distributions.npz",
+      "bytes": 209838,
+      "sha256": "0590cf3208fbb940810aa002a405f7e01e5f5f382f120f99c875340397b4d8ae"
+    },
+    {
+      "path": "results/iot/summary.json",
+      "bytes": 72746,
+      "sha256": "553a5e5580482461875d345e8392ba6ba9d1f9b3570ec701408538a8a1477c55"
+    },
+    {
+      "path": "results/iot/test_known_explanations.npz",
+      "bytes": 1000113,
+      "sha256": "82e54d07ffbf6b4ad43c64615f28449b13f1ebb37cc95d94d879629e100d6cba"
+    },
+    {
+      "path": "results/iot/test_known_predictions.parquet",
+      "bytes": 1490476,
+      "sha256": "1adbb102d81ad79c4596ada2105b107a6b96c99c6b0f9e1daed8dc1afbcec62f"
+    },
+    {
+      "path": "results/iot/test_known_windows.csv",
+      "bytes": 77920,
+      "sha256": "f1cca08ef8c27ac19cc36feed63290b32fba19b0f39a7653bee7e7c13f25bb51"
+    },
+    {
+      "path": "results/iot/test_mixture_explanations.npz",
+      "bytes": 491885,
+      "sha256": "32f3c86b34529a17770d706ffc9440a4a0dcfaeb7406e771c31346c1e70ee672"
+    },
+    {
+      "path": "results/iot/test_mixture_predictions.parquet",
+      "bytes": 766390,
+      "sha256": "342418e8ebbc7945e23a4ed91b24e8245434b7eff8d5429945ee74ba45954325"
+    },
+    {
+      "path": "results/iot/test_mixture_windows.csv",
+      "bytes": 37155,
+      "sha256": "28600bb87f093e1b6c86b5afc659562f48eabd8e9413862b22ba2b75ba743f1a"
+    },
+    {
+      "path": "results/iot/test_unseen_explanations.npz",
+      "bytes": 504340,
+      "sha256": "cca12f0a51caf2e307ce6a89869187a209e267bb300282d2bb88ccec57369f03"
+    },
+    {
+      "path": "results/iot/test_unseen_predictions.parquet",
+      "bytes": 763752,
+      "sha256": "c8ec50e251ee0a5f72f013895318b8116f99c9abd1f89363b6ec31b5b7de5a24"
+    },
+    {
+      "path": "results/iot/test_unseen_windows.csv",
+      "bytes": 40221,
+      "sha256": "ba07b22c012b9f79f673ac40ca9d442c086184b99192a565194e0500ccf02a80"
+    },
+    {
+      "path": "results/iot/xgboost_model.json",
+      "bytes": 70528,
+      "sha256": "89b7b592ddecf5c4737cb447f48e32031ace97af4003869f63f1665f8158a360"
+    },
+    {
+      "path": "results/iot_development_selection.json",
+      "bytes": 52816,
+      "sha256": "f14f9af0959136ef67a80fdd1953c569a666b472f33b2735d92fc4c0bc0685da"
+    },
+    {
+      "path": "results/iot_exclusion_only/classification_metrics.csv",
+      "bytes": 671,
+      "sha256": "00ace44cd24bc7237b737303af5a516bd5d54eb5c6be8f7a7e4fa7c36c8f57e2"
+    },
+    {
+      "path": "results/iot_exclusion_only/config.json",
+      "bytes": 517,
+      "sha256": "1352a526245be5ac885753922ce2be099862ce31911d61dcb4465d1eebd4fd19"
+    },
+    {
+      "path": "results/iot_exclusion_only/feature_schema.json",
+      "bytes": 681,
+      "sha256": "3209ca62265cb515becbb7cbfa267f85ceb4b2b5c26095ba8a7b1473a247708a"
+    },
+    {
+      "path": "results/iot_exclusion_only/figures/classification_curves.png",
+      "bytes": 51025,
+      "sha256": "cac551d8812efef1b06ec6ed1549758cb6c99418430881ebfb979dbfae92e6b0"
+    },
+    {
+      "path": "results/iot_exclusion_only/figures/confusion_matrix.png",
+      "bytes": 36308,
+      "sha256": "42f0b601ee6fc8a59082cfe7d7453a54c26ecb8315525e19660965bd05e2a92d"
+    },
+    {
+      "path": "results/iot_exclusion_only/figures/global_shap.png",
+      "bytes": 76159,
+      "sha256": "1ef5a8c4b7e710218d011d582b5a5ec2f2365ff8c5950e685bb3b789ca78f218"
+    },
+    {
+      "path": "results/iot_exclusion_only/figures/monitor_comparison.png",
+      "bytes": 86680,
+      "sha256": "3fa403e297867edcfd5ee0cc77197a533ddefd31a0ba4c8db4df35b088bb8cd1"
+    },
+    {
+      "path": "results/iot_exclusion_only/figures/risk_windows.png",
+      "bytes": 127432,
+      "sha256": "449b8f194878fedc97a8b0c90e59c8ad5d9bf47a34dd8d27b8ce045f99339b65"
+    },
+    {
+      "path": "results/iot_exclusion_only/file_manifest.json",
+      "bytes": 3771,
+      "sha256": "c5febd2ce54be0e030e4b288b92d30ec72f64336d649230164d78644f575c84e"
+    },
+    {
+      "path": "results/iot_exclusion_only/global_importance.csv",
+      "bytes": 941,
+      "sha256": "bfbfb67c0282962d952a1d122404545d3362125c556f9a13038e93bd4f2caa03"
+    },
+    {
+      "path": "results/iot_exclusion_only/model_bundle.joblib",
+      "bytes": 1019638,
+      "sha256": "ce60af2000181b24fdf105ad1b0b110f1f41214026e29809c7a28fdf2a611ff7"
+    },
+    {
+      "path": "results/iot_exclusion_only/monitor_comparison.csv",
+      "bytes": 2081,
+      "sha256": "c82ae7213a5686b08ce2a524228a24d4980f0e48569123853e6f10fb380fc031"
+    },
+    {
+      "path": "results/iot_exclusion_only/paired_comparisons.csv",
+      "bytes": 1150,
+      "sha256": "d266c937d48dff7cd96593ae10abb5f80baecb001947a3264a72555291694af3"
+    },
+    {
+      "path": "results/iot_exclusion_only/partition_assignments.parquet",
+      "bytes": 1096007,
+      "sha256": "54344aaaa657a60e7cce4f6d974ffa34a7b23aa8b2b45b2d91479136039e7f96"
+    },
+    {
+      "path": "results/iot_exclusion_only/reference_distributions.npz",
+      "bytes": 406806,
+      "sha256": "6fef08157ad4b6267bc565c37aa61862c44224871ff97248d762b3bc0fbb6a89"
+    },
+    {
+      "path": "results/iot_exclusion_only/summary.json",
+      "bytes": 31265,
+      "sha256": "3db108f0171ac261be1ad5b03398e80e244a7bbcd759ec006b88268fb4eac8dd"
+    },
+    {
+      "path": "results/iot_exclusion_only/test_known_explanations.npz",
+      "bytes": 2165297,
+      "sha256": "09321610bcfca8ee062faddf92dd08399a5ac6fddff672c2f1673a18efb8facb"
+    },
+    {
+      "path": "results/iot_exclusion_only/test_known_predictions.parquet",
+      "bytes": 2850114,
+      "sha256": "d4cb44ef21a4392d5baa498dd4a970e479e7241bb510bcf1f45eb893bf0bc2a8"
+    },
+    {
+      "path": "results/iot_exclusion_only/test_known_windows.csv",
+      "bytes": 78847,
+      "sha256": "d9575a5ab86a9f04471a5334ef5aa8b2039d8611af41a395c93a13b0f171296d"
+    },
+    {
+      "path": "results/iot_exclusion_only/test_mixture_explanations.npz",
+      "bytes": 1018086,
+      "sha256": "7e7a727f4a1918deb8d47185562499751f077fef7e6ec028abcf09198147c6d6"
+    },
+    {
+      "path": "results/iot_exclusion_only/test_mixture_predictions.parquet",
+      "bytes": 1402491,
+      "sha256": "41be1ca1e2f7a48f1f825689dc5a08b8e8bd773bb3ae7fdb6fb305ce1469bd53"
+    },
+    {
+      "path": "results/iot_exclusion_only/test_mixture_windows.csv",
+      "bytes": 37617,
+      "sha256": "ae65acf5dcb7343c2433ff76c426f9738a89e38605c27454ae9ccd9c937de510"
+    },
+    {
+      "path": "results/iot_exclusion_only/test_unseen_explanations.npz",
+      "bytes": 1138284,
+      "sha256": "ae5f0fd3e8da0f891f2209092f9ab1c74872fa3f9a63331462376b4f3b082e12"
+    },
+    {
+      "path": "results/iot_exclusion_only/test_unseen_predictions.parquet",
+      "bytes": 1533879,
+      "sha256": "613394c3f3600f63e5cca5168c34bf8d71e3186a3de841aa29b02a0a6a7530a8"
+    },
+    {
+      "path": "results/iot_exclusion_only/test_unseen_windows.csv",
+      "bytes": 39414,
+      "sha256": "63c8bf4c3d226c9f7eeb865281dab0f51a39fa0fceba87beca817fa7640010f7"
+    },
+    {
+      "path": "results/iot_exclusion_only/xgboost_model.json",
+      "bytes": 149507,
+      "sha256": "837f5ae51d599ee6b14cf54599548487d0e3df5317161e89647a33bc4693b2e0"
+    },
+    {
+      "path": "results/iot_feature_control/classification_metrics.csv",
+      "bytes": 667,
+      "sha256": "4aa9e608e8cd7d3ba3be63966fe8085887c2870541304fdfc6614ef6b973b893"
+    },
+    {
+      "path": "results/iot_feature_control/config.json",
+      "bytes": 519,
+      "sha256": "8feaadc3334546851fbffa400e741f18425cbfe2b755c9e13570eaad54b31768"
+    },
+    {
+      "path": "results/iot_feature_control/feature_schema.json",
+      "bytes": 681,
+      "sha256": "3209ca62265cb515becbb7cbfa267f85ceb4b2b5c26095ba8a7b1473a247708a"
+    },
+    {
+      "path": "results/iot_feature_control/figures/classification_curves.png",
+      "bytes": 51213,
+      "sha256": "01bd8f36e7524fe1a8f4e2e7cb42a418b4199d4d445eab9f5e442f14d5fa8944"
+    },
+    {
+      "path": "results/iot_feature_control/figures/confusion_matrix.png",
+      "bytes": 36250,
+      "sha256": "64624bb4e0ae83c89d4ad96b208a684f3d8271787c5d58368289d2c47b1bdb36"
+    },
+    {
+      "path": "results/iot_feature_control/figures/global_shap.png",
+      "bytes": 75210,
+      "sha256": "2a56c05bdaa81672e1b0a6b4b0c86090534c66f253b2f68ab4915ebea15d5a2e"
+    },
+    {
+      "path": "results/iot_feature_control/figures/monitor_comparison.png",
+      "bytes": 86704,
+      "sha256": "b06513761e6b123de0448dd01d15472f33e2a9697ea3d3b9ed7dddb4185059c2"
+    },
+    {
+      "path": "results/iot_feature_control/figures/risk_windows.png",
+      "bytes": 129378,
+      "sha256": "b004c1868c879df18c8d2d886c91fa9a630e79c7f19ab96f077a781d0c588f2c"
+    },
+    {
+      "path": "results/iot_feature_control/file_manifest.json",
+      "bytes": 3768,
+      "sha256": "f6239888556e5048d382de6b0dd1ee8b1699e67cf177a4eaad56515a57019913"
+    },
+    {
+      "path": "results/iot_feature_control/global_importance.csv",
+      "bytes": 854,
+      "sha256": "bb89c34a43f3a3b1afb1e0bd5cb532d86a38fb11ac6466a980441be41dafc818"
+    },
+    {
+      "path": "results/iot_feature_control/model_bundle.joblib",
+      "bytes": 909095,
+      "sha256": "b25ff877b1e86a30c684784fcd4b7461bb668712b0b3a8e79e1af56d5d618848"
+    },
+    {
+      "path": "results/iot_feature_control/monitor_comparison.csv",
+      "bytes": 2267,
+      "sha256": "41fdfe904d849d23062bb9ad49fb23f95827ca18835e2d25ebc05de875597efd"
+    },
+    {
+      "path": "results/iot_feature_control/paired_comparisons.csv",
+      "bytes": 1150,
+      "sha256": "d266c937d48dff7cd96593ae10abb5f80baecb001947a3264a72555291694af3"
+    },
+    {
+      "path": "results/iot_feature_control/partition_assignments.parquet",
+      "bytes": 1096007,
+      "sha256": "54344aaaa657a60e7cce4f6d974ffa34a7b23aa8b2b45b2d91479136039e7f96"
+    },
+    {
+      "path": "results/iot_feature_control/reference_distributions.npz",
+      "bytes": 300727,
+      "sha256": "8c2bee3ebf48b5d170cc438ac18937d28f03a5e29024541ce0b8da2a72c47396"
+    },
+    {
+      "path": "results/iot_feature_control/summary.json",
+      "bytes": 31331,
+      "sha256": "044d12b63c3da96ce809d0daff37321deb1ae839d7e2b9dea79fcec93df6c39d"
+    },
+    {
+      "path": "results/iot_feature_control/test_known_explanations.npz",
+      "bytes": 1599549,
+      "sha256": "de1e618e9df44fea1ecdc2571c086d285db0daa2c63fdcf79eeaa717f098cd18"
+    },
+    {
+      "path": "results/iot_feature_control/test_known_predictions.parquet",
+      "bytes": 2210490,
+      "sha256": "0f59b0d8919e997866e1aa9561ee5db9b25fc685c89d47b6c6c2bd73010f758b"
+    },
+    {
+      "path": "results/iot_feature_control/test_known_windows.csv",
+      "bytes": 78877,
+      "sha256": "b6a0205bd36593ec064d2793c118f0a709ba5952df70a43fd3cc32784d458050"
+    },
+    {
+      "path": "results/iot_feature_control/test_mixture_explanations.npz",
+      "bytes": 761882,
+      "sha256": "a388d9624bf5554a3389a1973b941badf18fcb7d55f28d7f4182cda43b58dc9d"
+    },
+    {
+      "path": "results/iot_feature_control/test_mixture_predictions.parquet",
+      "bytes": 1108494,
+      "sha256": "9671c5079da8e491e92f26863c2f842589ff7fa421b54ba847919bf0596f725b"
+    },
+    {
+      "path": "results/iot_feature_control/test_mixture_windows.csv",
+      "bytes": 37602,
+      "sha256": "f435a36b9164e48b57fc2086cbb5786a8d7faf6aa9e71d88ce35d8c767b9baa0"
+    },
+    {
+      "path": "results/iot_feature_control/test_unseen_explanations.npz",
+      "bytes": 840963,
+      "sha256": "99c0249b3aa1d92b9f7f6389726a4d767c26b23da55d5cbbc3feccead603029b"
+    },
+    {
+      "path": "results/iot_feature_control/test_unseen_predictions.parquet",
+      "bytes": 1154099,
+      "sha256": "08ced81efae5ad44db8b56fdb2d667242a5c60fe95073041bc7b283d9be21b7a"
+    },
+    {
+      "path": "results/iot_feature_control/test_unseen_windows.csv",
+      "bytes": 41587,
+      "sha256": "c64628d96133e97f40a8c5d6fff5d80cf0e3174cf4b8384b5f39dc667548c33d"
+    },
+    {
+      "path": "results/iot_feature_control/xgboost_model.json",
+      "bytes": 178953,
+      "sha256": "43438190534c77a3de865443505c61ca25d8b0c91e7b17ebb0be6867045279af"
+    },
+    {
+      "path": "results/iot_inference/predictions.csv",
+      "bytes": 247436,
+      "sha256": "b3fd6c1df0ba527964de515db8353ed976dd0becb4ad2ac418fee9df827a4503"
+    },
+    {
+      "path": "results/iot_inference/status.json",
+      "bytes": 94,
+      "sha256": "ad0d024200c2fe996964953579f3793181ce06bfb60dee2dc123aaf0c296a305"
+    },
+    {
+      "path": "results/iot_inference/windows.csv",
+      "bytes": 3089,
+      "sha256": "67eb920f5a3d862b3e07446984937ca76c1b765745853b37e8e14523334a0ae6"
+    },
+    {
+      "path": "results/iot_original_fixed.json",
+      "bytes": 190,
+      "sha256": "e46869f72db25cdc867626d37496a7d390633cf83b642effc5b65c1ce6cb4478"
+    },
+    {
+      "path": "results/iot_seed43/classification_metrics.csv",
+      "bytes": 633,
+      "sha256": "a60944cd6c63a0bd67fca35916c7bdfe67cac28e867aef6522f74de78472db02"
+    },
+    {
+      "path": "results/iot_seed43/config.json",
+      "bytes": 396,
+      "sha256": "fff3eeaba6b07bdd5b63c4457cdcd91ae6f54201ef1b8822ce9f55a3110aded9"
+    },
+    {
+      "path": "results/iot_seed43/feature_schema.json",
+      "bytes": 718,
+      "sha256": "b6d7a3c1b842d725384f90a6a6c23732bc516af58c107e8946dbc7c237f296af"
+    },
+    {
+      "path": "results/iot_seed43/figures/classification_curves.png",
+      "bytes": 51060,
+      "sha256": "6b92b906780bafd1d8ad28b55f2d3b119e545cf0d3f606de3ccc330390be6bc5"
+    },
+    {
+      "path": "results/iot_seed43/figures/confusion_matrix.png",
+      "bytes": 36526,
+      "sha256": "1f0f06a6d81a57cc11f35dbb55eb98daa04c9fc998045fd2b18863bf0edd77c3"
+    },
+    {
+      "path": "results/iot_seed43/figures/global_shap.png",
+      "bytes": 76337,
+      "sha256": "00885d169d9b5746d621ee52e62fdbf733e675084dc0ee3e2a6254135ab13d2c"
+    },
+    {
+      "path": "results/iot_seed43/figures/monitor_comparison.png",
+      "bytes": 86605,
+      "sha256": "c4282ffba4fcfb6c29e5578736f20651ea59fcf764e480f9034b4fed08afdc70"
+    },
+    {
+      "path": "results/iot_seed43/figures/risk_windows.png",
+      "bytes": 133931,
+      "sha256": "d7f2b151822a66d778336e3b0093460180c4707a1a37299df7c96b0f5707b266"
+    },
+    {
+      "path": "results/iot_seed43/file_manifest.json",
+      "bytes": 3765,
+      "sha256": "ad4593f6a4526ccbf4837672909b2d62efad7cba2873c31bdaaace7dc570bf8e"
+    },
+    {
+      "path": "results/iot_seed43/global_importance.csv",
+      "bytes": 863,
+      "sha256": "cd16fd392049f5a3e7f0202423c8660debe93e50a29c585ce95b4a17a199be67"
+    },
+    {
+      "path": "results/iot_seed43/monitor_comparison.csv",
+      "bytes": 2020,
+      "sha256": "92e21e79a529e88597556456b0ac14204f38ed34c52674b57b42274f0ae64f3c"
+    },
+    {
+      "path": "results/iot_seed43/paired_comparisons.csv",
+      "bytes": 1150,
+      "sha256": "d266c937d48dff7cd96593ae10abb5f80baecb001947a3264a72555291694af3"
+    },
+    {
+      "path": "results/iot_seed43/summary.json",
+      "bytes": 72707,
+      "sha256": "6a2af7a9a5dcf3088adf9155b3920cb0562a62c4ce5118a228b028bac6eb8dac"
+    },
+    {
+      "path": "results/iot_seed43/test_known_windows.csv",
+      "bytes": 79080,
+      "sha256": "ab7b5785260250ecc512908750a11ba7d914b8bf0154a6eab0ce1747a363d68b"
+    },
+    {
+      "path": "results/iot_seed43/test_mixture_windows.csv",
+      "bytes": 38418,
+      "sha256": "8ccf37905b40f8e32d6a19555af7bfbbc3bbaca344e198d1dc9ad77da72a62d5"
+    },
+    {
+      "path": "results/iot_seed43/test_unseen_windows.csv",
+      "bytes": 40607,
+      "sha256": "b5713471a4def0b80e58272b4b957228ab2070eb06ae9f0ec1dc4f6c602aee08"
+    },
+    {
+      "path": "results/iot_seed44/classification_metrics.csv",
+      "bytes": 572,
+      "sha256": "bedf44fd31c6fd4e9273ac62fddb377a158797773797b14f61e110a8b5cc500b"
+    },
+    {
+      "path": "results/iot_seed44/config.json",
+      "bytes": 396,
+      "sha256": "de8f3cabd40315b5eefe2cbe9615c4e5d6637537fac545aa8e6fe08ddef65d5f"
+    },
+    {
+      "path": "results/iot_seed44/feature_schema.json",
+      "bytes": 718,
+      "sha256": "b6d7a3c1b842d725384f90a6a6c23732bc516af58c107e8946dbc7c237f296af"
+    },
+    {
+      "path": "results/iot_seed44/figures/classification_curves.png",
+      "bytes": 50854,
+      "sha256": "36b35b2bfdc4534d7e868567f0f44811ed145790be51b01af8bccc7686bbe2d9"
+    },
+    {
+      "path": "results/iot_seed44/figures/confusion_matrix.png",
+      "bytes": 35639,
+      "sha256": "ef2f994387c83a6568db3ad39f03a0945c176c696e858ec38b2a69f99ac136f3"
+    },
+    {
+      "path": "results/iot_seed44/figures/global_shap.png",
+      "bytes": 82305,
+      "sha256": "ba9389210fb68613a782272ee9907a3f717a089ad3194b4292a8d49e65e50f72"
+    },
+    {
+      "path": "results/iot_seed44/figures/monitor_comparison.png",
+      "bytes": 86708,
+      "sha256": "6b49ade2316bbc8fb084c435e442727a9fc510af8e162f47e5feccd8af4ada21"
+    },
+    {
+      "path": "results/iot_seed44/figures/risk_windows.png",
+      "bytes": 117265,
+      "sha256": "ce220e3e95828c4945831c1ab8d8f7fe99c07329ffa8cc3beadda55b70817738"
+    },
+    {
+      "path": "results/iot_seed44/file_manifest.json",
+      "bytes": 3764,
+      "sha256": "9a850f0d68ee3b5a89eeac34f00bf17f1bf625420c3f8bc1b6c908ecc7f5efd2"
+    },
+    {
+      "path": "results/iot_seed44/global_importance.csv",
+      "bytes": 728,
+      "sha256": "6278ed782dbed6848e8cf0f504b114a590539e3f1436022f50823cb4b15887bf"
+    },
+    {
+      "path": "results/iot_seed44/monitor_comparison.csv",
+      "bytes": 2030,
+      "sha256": "72e4512b0683107c7fd3d2b09ba770b8d57124a9148bb13863ff5325315465a7"
+    },
+    {
+      "path": "results/iot_seed44/paired_comparisons.csv",
+      "bytes": 1150,
+      "sha256": "d266c937d48dff7cd96593ae10abb5f80baecb001947a3264a72555291694af3"
+    },
+    {
+      "path": "results/iot_seed44/summary.json",
+      "bytes": 72682,
+      "sha256": "0c80d78bd42bccdda4c6fe7d4d5c1691cba3b412b1c3bd81c24cdbeff27c78fd"
+    },
+    {
+      "path": "results/iot_seed44/test_known_windows.csv",
+      "bytes": 79294,
+      "sha256": "fd558570b098114c94c46722d65c6b792aeab83394d24a8d88834c67e921b3d2"
+    },
+    {
+      "path": "results/iot_seed44/test_mixture_windows.csv",
+      "bytes": 38053,
+      "sha256": "cf5433bdae14d75fa2adb58ba5bb56abe8f425bf59dba29a9e164748fd7148d3"
+    },
+    {
+      "path": "results/iot_seed44/test_unseen_windows.csv",
+      "bytes": 40575,
+      "sha256": "1e1353636d5934f0dcc7ce0eb77ef279ef7e0614541af19b2af68b1d23109bde"
+    },
+    {
+      "path": "results/iot_seed_sensitivity.csv",
+      "bytes": 651,
+      "sha256": "4260f3375f86c5191e4efa70f2b8cde5d0c557a3c2d59ea7d28e441520faec72"
+    },
+    {
+      "path": "results/reliability_comparison.csv",
+      "bytes": 1732,
+      "sha256": "6b4aa7c8948faebaf930b5994be931b5216fec31b1b65a47de3ff3d15258fc58"
+    },
+    {
+      "path": "results/revised_ddos/classification_metrics.csv",
+      "bytes": 806,
+      "sha256": "a5df254ad9c2589980ce028031c4bbbcb5ea2ddb989a19f89a13cf4cb394ae1d"
+    },
+    {
+      "path": "results/revised_ddos/config.json",
+      "bytes": 528,
+      "sha256": "aa071e72988d77289d3e7184f6f4bf1d7a91b185d820e45ee690d2e1fda6ea2e"
+    },
+    {
+      "path": "results/revised_ddos/feature_schema.json",
+      "bytes": 1565,
+      "sha256": "5674f215b287c5e1b32407ef57da0b99627b77b68ae8abf7b1b93c907945efaf"
+    },
+    {
+      "path": "results/revised_ddos/figures/classification_curves.png",
+      "bytes": 51862,
+      "sha256": "0e8b03660317e6d86495ac4ed0cdffc1ed142ecac1216f1bc43541a6129e7139"
+    },
+    {
+      "path": "results/revised_ddos/figures/confusion_matrix.png",
+      "bytes": 36060,
+      "sha256": "0056accb82a6f37df72290a0dce4b9c295693ab303ace078dd1d2267560d67db"
+    },
+    {
+      "path": "results/revised_ddos/figures/global_shap.png",
+      "bytes": 105001,
+      "sha256": "8f7835eef63267cc6bc34d83c92085748daaa304c9316ea91c2036bfcd313c65"
+    },
+    {
+      "path": "results/revised_ddos/figures/monitor_comparison.png",
+      "bytes": 86842,
+      "sha256": "c1b26420ba56feea44e14ab60640879047cfd52c03698b9da7ad54cd924fbd75"
+    },
+    {
+      "path": "results/revised_ddos/figures/risk_windows.png",
+      "bytes": 112820,
+      "sha256": "cb64964475b2e37f54bbace1af53faf8018a43a6e6fa4dd5b0ac4baedd0d7d09"
+    },
+    {
+      "path": "results/revised_ddos/file_manifest.json",
+      "bytes": 3775,
+      "sha256": "c091374bea39df98c1d9915f22faa62f29c79335791a04481b550bc932c89ca5"
+    },
+    {
+      "path": "results/revised_ddos/global_importance.csv",
+      "bytes": 2202,
+      "sha256": "1a83806dc46590acb46407fc0485e41c1e5c9cc1e43f0415b071d9ee6f42635f"
+    },
+    {
+      "path": "results/revised_ddos/model_bundle.joblib",
+      "bytes": 1756594,
+      "sha256": "70c41ffc12c01b85e8aa7324bed9435a3712c67a8d344e366f04b905f5dd4b30"
+    },
+    {
+      "path": "results/revised_ddos/monitor_comparison.csv",
+      "bytes": 2572,
+      "sha256": "7df594c338d10f8c3b634ecfd6625b38d3d3267828a35f9557b5d3d7e3f47604"
+    },
+    {
+      "path": "results/revised_ddos/paired_comparisons.csv",
+      "bytes": 1150,
+      "sha256": "d266c937d48dff7cd96593ae10abb5f80baecb001947a3264a72555291694af3"
+    },
+    {
+      "path": "results/revised_ddos/partition_assignments.parquet",
+      "bytes": 1326524,
+      "sha256": "f5d19f6de8fe86f5c66008342527e56ec663cf54a943ed3612a4992960c54174"
+    },
+    {
+      "path": "results/revised_ddos/reference_distributions.npz",
+      "bytes": 768980,
+      "sha256": "6720c26b2698f4504920c3768ea6d558f1e2f7248ac9cfca5260137d483d731a"
+    },
+    {
+      "path": "results/revised_ddos/summary.json",
+      "bytes": 31752,
+      "sha256": "6633ed7134a34f35760c7b3e68444a047c956027de9a3e48a41995736fde4e74"
+    },
+    {
+      "path": "results/revised_ddos/test_known_explanations.npz",
+      "bytes": 4933946,
+      "sha256": "40f8cddd371d1727b84cb4e5ed70368be8def680ad75664f9c028a06bbfe332b"
+    },
+    {
+      "path": "results/revised_ddos/test_known_predictions.parquet",
+      "bytes": 6333695,
+      "sha256": "9a330b86f19488b9f6aee2e061901ebdd9fac7ba46889756459ae80d1304f890"
+    },
+    {
+      "path": "results/revised_ddos/test_known_windows.csv",
+      "bytes": 99612,
+      "sha256": "5ba657daafbeb5b4ea779e4293ec5843596c89b55d14e97dc143ad08c778636d"
+    },
+    {
+      "path": "results/revised_ddos/test_mixture_explanations.npz",
+      "bytes": 2735287,
+      "sha256": "3ada7a351ee7b8d33631c3ff9d5764cfba392952df7e33165c117f2e511d1544"
+    },
+    {
+      "path": "results/revised_ddos/test_mixture_predictions.parquet",
+      "bytes": 3694217,
+      "sha256": "6c81c9106e11c9c93ebcb04128e4f3fccf8fb3704bd6816edc7fab430cc47692"
+    },
+    {
+      "path": "results/revised_ddos/test_mixture_windows.csv",
+      "bytes": 56535,
+      "sha256": "9f98d443fe5f04b78f577a7e48e000d7aa7111b95b3e02cfdde6b77eea26f826"
+    },
+    {
+      "path": "results/revised_ddos/test_unseen_explanations.npz",
+      "bytes": 4979720,
+      "sha256": "61c370db0d25eea59cbbc6b4a6f4bad68dce4b2aea01f436db3cb0f391bcd7d1"
+    },
+    {
+      "path": "results/revised_ddos/test_unseen_predictions.parquet",
+      "bytes": 6312159,
+      "sha256": "593398888a5f60a42f2620b5705b0c18476e2723b2fe3475eaf0042e6d27cdae"
+    },
+    {
+      "path": "results/revised_ddos/test_unseen_windows.csv",
+      "bytes": 100806,
+      "sha256": "5a1ae7bbc66b0e8cc6d1fa4f3becb53be2660694eedd3921ae70454b2082a240"
+    },
+    {
+      "path": "results/revised_ddos/xgboost_model.json",
+      "bytes": 149139,
+      "sha256": "67a45b1e615cc09a2226987e20bd7f0b4b8fdceaea621e20bc2ea2fd316f0fa2"
+    },
+    {
+      "path": "results/revised_iot/classification_metrics.csv",
+      "bytes": 652,
+      "sha256": "7b4acb13cbadb919907f9d300474f281098174d186dd09e4d7dd54441dbc2325"
+    },
+    {
+      "path": "results/revised_iot/config.json",
+      "bytes": 530,
+      "sha256": "4687c5f124cd96aa957f8cde3a7b20ae41395592fcd3c14a1a0a5d765c5e0aa1"
+    },
+    {
+      "path": "results/revised_iot/feature_schema.json",
+      "bytes": 681,
+      "sha256": "3209ca62265cb515becbb7cbfa267f85ceb4b2b5c26095ba8a7b1473a247708a"
+    },
+    {
+      "path": "results/revised_iot/figures/classification_curves.png",
+      "bytes": 51213,
+      "sha256": "01bd8f36e7524fe1a8f4e2e7cb42a418b4199d4d445eab9f5e442f14d5fa8944"
+    },
+    {
+      "path": "results/revised_iot/figures/confusion_matrix.png",
+      "bytes": 36250,
+      "sha256": "64624bb4e0ae83c89d4ad96b208a684f3d8271787c5d58368289d2c47b1bdb36"
+    },
+    {
+      "path": "results/revised_iot/figures/global_shap.png",
+      "bytes": 75210,
+      "sha256": "2a56c05bdaa81672e1b0a6b4b0c86090534c66f253b2f68ab4915ebea15d5a2e"
+    },
+    {
+      "path": "results/revised_iot/figures/monitor_comparison.png",
+      "bytes": 86667,
+      "sha256": "cbe08dff515c119e3a3ca03b16995b7262cf37a03bc666f512710468e7d57fa5"
+    },
+    {
+      "path": "results/revised_iot/figures/risk_windows.png",
+      "bytes": 130836,
+      "sha256": "83d9b363c30dff38f6298a1a1ddc65b322c9d1280616d8842d94bba16f5b95de"
+    },
+    {
+      "path": "results/revised_iot/file_manifest.json",
+      "bytes": 3768,
+      "sha256": "2ba9789cfa319312ed0e986a7c206f3b74da08a74c3b6546d97ed5ba0a58a29e"
+    },
+    {
+      "path": "results/revised_iot/global_importance.csv",
+      "bytes": 854,
+      "sha256": "bb89c34a43f3a3b1afb1e0bd5cb532d86a38fb11ac6466a980441be41dafc818"
+    },
+    {
+      "path": "results/revised_iot/model_bundle.joblib",
+      "bytes": 917579,
+      "sha256": "b15e4b1b83fd9b5173df2d0f5e929b2504c167afcb8276d890cda0d61c53d8d2"
+    },
+    {
+      "path": "results/revised_iot/monitor_comparison.csv",
+      "bytes": 2113,
+      "sha256": "fbd043889714c9dd6333485560fe0b1c73d5c646df354247d4f9885153810d88"
+    },
+    {
+      "path": "results/revised_iot/paired_comparisons.csv",
+      "bytes": 1150,
+      "sha256": "d266c937d48dff7cd96593ae10abb5f80baecb001947a3264a72555291694af3"
+    },
+    {
+      "path": "results/revised_iot/partition_assignments.parquet",
+      "bytes": 1096007,
+      "sha256": "54344aaaa657a60e7cce4f6d974ffa34a7b23aa8b2b45b2d91479136039e7f96"
+    },
+    {
+      "path": "results/revised_iot/reference_distributions.npz",
+      "bytes": 300686,
+      "sha256": "90e2e0aa36daf22da365d6f575c4f67ade96f7f02ecbaccb6ef8058b9950e573"
+    },
+    {
+      "path": "results/revised_iot/summary.json",
+      "bytes": 31253,
+      "sha256": "6b2513ac631fa350b67ee7c2836dee28ab9edfb72a8fb126793b3e81c1c19f9c"
+    },
+    {
+      "path": "results/revised_iot/test_known_explanations.npz",
+      "bytes": 1599457,
+      "sha256": "a94f1338017e0f1056fab370c30b48ec549a5e7dda855ffa8a9c0f321cea7fb4"
+    },
+    {
+      "path": "results/revised_iot/test_known_predictions.parquet",
+      "bytes": 2206347,
+      "sha256": "32fd69727f0870ccacb88372bf9bddd65aebe0edf057fe94209baf737cbc8824"
+    },
+    {
+      "path": "results/revised_iot/test_known_windows.csv",
+      "bytes": 78879,
+      "sha256": "ee753a0e961a86af08492cddcf5aecaab355d4a54fb9cbe20fa45842097fa8ba"
+    },
+    {
+      "path": "results/revised_iot/test_mixture_explanations.npz",
+      "bytes": 762025,
+      "sha256": "d431e485f1963d234c4a0070d427f6bd8c7e37abfca46c9e197ac8f512815b7a"
+    },
+    {
+      "path": "results/revised_iot/test_mixture_predictions.parquet",
+      "bytes": 1105992,
+      "sha256": "0699f6811fc973700d8c66a9218829a2cb0eea1a74ba207f5638e2ba27138935"
+    },
+    {
+      "path": "results/revised_iot/test_mixture_windows.csv",
+      "bytes": 37630,
+      "sha256": "2a5a77eb9c5a842b43fdc52f8832512fddd00bd2f0f0a5128b6d772b0956c06b"
+    },
+    {
+      "path": "results/revised_iot/test_unseen_explanations.npz",
+      "bytes": 840750,
+      "sha256": "367a45f309169210f012cd1e476494ecb90652e67ddb229ae1912f3348da5d71"
+    },
+    {
+      "path": "results/revised_iot/test_unseen_predictions.parquet",
+      "bytes": 1152365,
+      "sha256": "953841e4f17781d8c700b478245284ec561c0d8027bab21309c6126f780154ec"
+    },
+    {
+      "path": "results/revised_iot/test_unseen_windows.csv",
+      "bytes": 41589,
+      "sha256": "34962f8dd0be4cdfcccb2da692afda0e1735d862f42f0af65e03419b848d1d5f"
+    },
+    {
+      "path": "results/revised_iot/xgboost_model.json",
+      "bytes": 178953,
+      "sha256": "43438190534c77a3de865443505c61ca25d8b0c91e7b17ebb0be6867045279af"
+    },
+    {
+      "path": "results/seed43/classification_metrics.csv",
+      "bytes": 784,
+      "sha256": "8cf495bd287797160b15a1acb44b5f4aae402d9c826f91f4c126d4fd814a402d"
+    },
+    {
+      "path": "results/seed43/config.json",
+      "bytes": 396,
+      "sha256": "fff3eeaba6b07bdd5b63c4457cdcd91ae6f54201ef1b8822ce9f55a3110aded9"
+    },
+    {
+      "path": "results/seed43/feature_schema.json",
+      "bytes": 1565,
+      "sha256": "5674f215b287c5e1b32407ef57da0b99627b77b68ae8abf7b1b93c907945efaf"
+    },
+    {
+      "path": "results/seed43/figures/classification_curves.png",
+      "bytes": 53502,
+      "sha256": "a7dbc2cd4cecf4a6bef96c553c4cb87a4f4b5acad2340a178e289de64ca9820c"
+    },
+    {
+      "path": "results/seed43/figures/confusion_matrix.png",
+      "bytes": 38614,
+      "sha256": "4abaa0a60a3f2ce48cf9161be4309495a31342d2fa2603b22eb7d64bc5160ace"
+    },
+    {
+      "path": "results/seed43/figures/global_shap.png",
+      "bytes": 103095,
+      "sha256": "9c0104e0f1c521cc0d57ab4424f1d0634cf59df3d2c8996651301920bc72ac6d"
+    },
+    {
+      "path": "results/seed43/figures/monitor_comparison.png",
+      "bytes": 86846,
+      "sha256": "b21abc649e7cf508caee7438aa77f619fa622bd5c180da479523d1a1e15644e8"
+    },
+    {
+      "path": "results/seed43/figures/risk_windows.png",
+      "bytes": 108486,
+      "sha256": "aff592ea40a14fba226b2e11463063bf3a72170c293e0321567bfce491b308dc"
+    },
+    {
+      "path": "results/seed43/file_manifest.json",
+      "bytes": 3774,
+      "sha256": "05616b19010a056eb5f2c0ece333748ae66fb581711fd303b827fe3568e526b5"
+    },
+    {
+      "path": "results/seed43/global_importance.csv",
+      "bytes": 2140,
+      "sha256": "b067ff6aa1ea340ae9ebaa690c956a0cd0f023b8d5f2abab094fc0a9ba5dd371"
+    },
+    {
+      "path": "results/seed43/monitor_comparison.csv",
+      "bytes": 2620,
+      "sha256": "7c28a2a6be8b02328f820abc61c368684222cc32997dc01df03f597b775a996e"
+    },
+    {
+      "path": "results/seed43/paired_comparisons.csv",
+      "bytes": 1150,
+      "sha256": "d266c937d48dff7cd96593ae10abb5f80baecb001947a3264a72555291694af3"
+    },
+    {
+      "path": "results/seed43/summary.json",
+      "bytes": 38615,
+      "sha256": "11d14e0f4cab71ac41df88a48ebd49133aaab9753cf58b0233b0506f9ad37d9c"
+    },
+    {
+      "path": "results/seed43/test_known_windows.csv",
+      "bytes": 93831,
+      "sha256": "6fb99c3be78eb182d36c34828fd61d9be79db68d484ebf46d1054198525a532e"
+    },
+    {
+      "path": "results/seed43/test_mixture_windows.csv",
+      "bytes": 54322,
+      "sha256": "0688f0c7b22657a28dec8365c2921e199f0d17465cc380e2e2b866d2abf81dd4"
+    },
+    {
+      "path": "results/seed43/test_unseen_windows.csv",
+      "bytes": 94846,
+      "sha256": "9d5eab092c716ad04686c29a89cc6f074c66814d336f7414eed5761a38a888cd"
+    },
+    {
+      "path": "results/seed44/classification_metrics.csv",
+      "bytes": 771,
+      "sha256": "1db2ec7ed2832d241f09276defdbe801b82bd92fa566bf2dae3c5b79c6f6ad22"
+    },
+    {
+      "path": "results/seed44/config.json",
+      "bytes": 396,
+      "sha256": "de8f3cabd40315b5eefe2cbe9615c4e5d6637537fac545aa8e6fe08ddef65d5f"
+    },
+    {
+      "path": "results/seed44/feature_schema.json",
+      "bytes": 1565,
+      "sha256": "5674f215b287c5e1b32407ef57da0b99627b77b68ae8abf7b1b93c907945efaf"
+    },
+    {
+      "path": "results/seed44/figures/classification_curves.png",
+      "bytes": 52009,
+      "sha256": "ab1b46f88bf636031396c78201a72d944cfe19389ab7fe9aa4c237560a4f2582"
+    },
+    {
+      "path": "results/seed44/figures/confusion_matrix.png",
+      "bytes": 37648,
+      "sha256": "e882ff57c8513b9b8e2cda8bd8b3ac3cbd50394be942b931623728f80724321b"
+    },
+    {
+      "path": "results/seed44/figures/global_shap.png",
+      "bytes": 99506,
+      "sha256": "ef6ea395b1b5c4681546d29285d5d5bac6386cf8bfd746efc8e1d9a42ebc7981"
+    },
+    {
+      "path": "results/seed44/figures/monitor_comparison.png",
+      "bytes": 86792,
+      "sha256": "5aeddc6a5db22225de3849f55f5ed1d9ae1765f75ebb0d67330035d94d8288df"
+    },
+    {
+      "path": "results/seed44/figures/risk_windows.png",
+      "bytes": 109191,
+      "sha256": "f6809e1c4e61e57e89eaa1b144c4c28447816ee3b155a06b2789ebd1f441e41d"
+    },
+    {
+      "path": "results/seed44/file_manifest.json",
+      "bytes": 3773,
+      "sha256": "42626cbd9e55ef7d408d4447e812129ab400f520747bbd4b1f2bfc79823a0d32"
+    },
+    {
+      "path": "results/seed44/global_importance.csv",
+      "bytes": 2190,
+      "sha256": "2c2082ae1d712831c1aca3e9b136d88e1202ccd72b593c86feb45aa8b836503f"
+    },
+    {
+      "path": "results/seed44/monitor_comparison.csv",
+      "bytes": 2647,
+      "sha256": "275a95e89a7f4246e71a69b282669272c8bf08b38c739badbce737fbbb10cc50"
+    },
+    {
+      "path": "results/seed44/paired_comparisons.csv",
+      "bytes": 1150,
+      "sha256": "d266c937d48dff7cd96593ae10abb5f80baecb001947a3264a72555291694af3"
+    },
+    {
+      "path": "results/seed44/summary.json",
+      "bytes": 38378,
+      "sha256": "375973c2107cef9bb691c0299486a85e82bd926776e60babebb302ebbee19ad8"
+    },
+    {
+      "path": "results/seed44/test_known_windows.csv",
+      "bytes": 96631,
+      "sha256": "bd302cfc78145075c452855865079df4b5b206bf9804e88cf629a0214b66de93"
+    },
+    {
+      "path": "results/seed44/test_mixture_windows.csv",
+      "bytes": 59143,
+      "sha256": "cb31057fd4be766a2b03035377d03be5038ee699a1d5a6a5450a6aff72db96d7"
+    },
+    {
+      "path": "results/seed44/test_unseen_windows.csv",
+      "bytes": 95223,
+      "sha256": "4615af35eb4090c507cda3f7ed8ad38cbe6ca91a0e0cb14360d9b0dc03f21fbf"
+    },
+    {
+      "path": "results/seed_sensitivity.csv",
+      "bytes": 1157,
+      "sha256": "57f1380520a3bce0c37ffd37caff477f290caa155ea02686ff743ab3d6326214"
+    },
+    {
+      "path": "results/supplied/classification_metrics.csv",
+      "bytes": 831,
+      "sha256": "79d2dd09829e0dddc1b807043bfe3c8f7b3bea895f729d738f0a9097df9de5a4"
+    },
+    {
+      "path": "results/supplied/config.json",
+      "bytes": 396,
+      "sha256": "3d5ca2b22ce3194a01f1069a2534ceef8d8d6cdac4fa23f0218dd8cf1e9b1006"
+    },
+    {
+      "path": "results/supplied/feature_schema.json",
+      "bytes": 1565,
+      "sha256": "5674f215b287c5e1b32407ef57da0b99627b77b68ae8abf7b1b93c907945efaf"
+    },
+    {
+      "path": "results/supplied/figures/classification_curves.png",
+      "bytes": 51862,
+      "sha256": "0e8b03660317e6d86495ac4ed0cdffc1ed142ecac1216f1bc43541a6129e7139"
+    },
+    {
+      "path": "results/supplied/figures/confusion_matrix.png",
+      "bytes": 36060,
+      "sha256": "0056accb82a6f37df72290a0dce4b9c295693ab303ace078dd1d2267560d67db"
+    },
+    {
+      "path": "results/supplied/figures/global_shap.png",
+      "bytes": 105001,
+      "sha256": "8f7835eef63267cc6bc34d83c92085748daaa304c9316ea91c2036bfcd313c65"
+    },
+    {
+      "path": "results/supplied/figures/monitor_comparison.png",
+      "bytes": 86771,
+      "sha256": "7d501c23108ba8378165ed78fe64ac2f5d583467c2ac0d627ecf0ca427bfada6"
+    },
+    {
+      "path": "results/supplied/figures/risk_windows.png",
+      "bytes": 112371,
+      "sha256": "4f4111671df3bd3333a7634aa0e268692bb2e4735f473f0dd8f638cbe69beacb"
+    },
+    {
+      "path": "results/supplied/file_manifest.json",
+      "bytes": 3921,
+      "sha256": "49eb3926bd2b261c838a88b15230eb31d8dfffa0f4f455c61b1f16ac1f412a2b"
+    },
+    {
+      "path": "results/supplied/global_importance.csv",
+      "bytes": 2202,
+      "sha256": "1a83806dc46590acb46407fc0485e41c1e5c9cc1e43f0415b071d9ee6f42635f"
+    },
+    {
+      "path": "results/supplied/model_bundle.joblib",
+      "bytes": 1748866,
+      "sha256": "0cbfdfc4ce022dd6c9463431e29c7bd5fb8b1a757f83a92bcd4113732ab81dfd"
+    },
+    {
+      "path": "results/supplied/monitor_comparison.csv",
+      "bytes": 2468,
+      "sha256": "1be56560c8b2499b849ebeafba2a0398c911ad60e4295214b4f1e580794bd8c8"
+    },
+    {
+      "path": "results/supplied/paired_comparisons.csv",
+      "bytes": 1150,
+      "sha256": "d266c937d48dff7cd96593ae10abb5f80baecb001947a3264a72555291694af3"
+    },
+    {
+      "path": "results/supplied/partition_assignments.parquet",
+      "bytes": 1326524,
+      "sha256": "f5d19f6de8fe86f5c66008342527e56ec663cf54a943ed3612a4992960c54174"
+    },
+    {
+      "path": "results/supplied/per_family_support.csv",
+      "bytes": 807,
+      "sha256": "fd25651b46bdc37600be7c9d1269d283d322175e74f85e5a6fce29a9c4020199"
+    },
+    {
+      "path": "results/supplied/reference_distributions.npz",
+      "bytes": 769154,
+      "sha256": "80d2e155fd5afc91476e55cc89a06d5c9eb0ca5e6ad38d251492a70c682be6ca"
+    },
+    {
+      "path": "results/supplied/summary.json",
+      "bytes": 38486,
+      "sha256": "db7c52199504e85f1b6118384047a973e2a55237a3208f4e21d54c49a1458913"
+    },
+    {
+      "path": "results/supplied/test_known_explanations.npz",
+      "bytes": 4936182,
+      "sha256": "c74058a9dd6f803662aa314d7c8f2d0ea681a51558ebd91d45c4747c2535e550"
+    },
+    {
+      "path": "results/supplied/test_known_predictions.parquet",
+      "bytes": 6336690,
+      "sha256": "6b2e5bded91b62922517056227c6cf9ea018ee6cc08d39788e3c2219695000d7"
+    },
+    {
+      "path": "results/supplied/test_known_windows.csv",
+      "bytes": 98704,
+      "sha256": "04d7bed80fe039ecdd800383e9feebc9756adbce57b96447d06bc403110b52b4"
+    },
+    {
+      "path": "results/supplied/test_mixture_explanations.npz",
+      "bytes": 2737735,
+      "sha256": "350a942ec226c11d820401e6d92ff9dd58a1b0e01937f0f1c350f23a04320275"
+    },
+    {
+      "path": "results/supplied/test_mixture_predictions.parquet",
+      "bytes": 3698355,
+      "sha256": "7c2bdec3928466213786f60b52da77d3d3231fec712ed55a03649b93bb6b5f8f"
+    },
+    {
+      "path": "results/supplied/test_mixture_windows.csv",
+      "bytes": 56133,
+      "sha256": "8099398d45dd89f8a353c80a73c34dc801f0a1877e927448f5c2c7f00921032b"
+    },
+    {
+      "path": "results/supplied/test_unseen_explanations.npz",
+      "bytes": 4985151,
+      "sha256": "a84cc6e505cb9c93b9f015e2ddcc4a9e42d25690f1f836d293ff526e1f9df2b3"
+    },
+    {
+      "path": "results/supplied/test_unseen_predictions.parquet",
+      "bytes": 6315431,
+      "sha256": "09b9a27bc07a58423534352808c602b0daf7ab45a5208ef008ba8b947cc22c97"
+    },
+    {
+      "path": "results/supplied/test_unseen_windows.csv",
+      "bytes": 100139,
+      "sha256": "f85633f11ad93bb83232bf01f157ef13980e7fe3fbb140e4e23a44bccf51539b"
+    },
+    {
+      "path": "results/supplied/xgboost_model.json",
+      "bytes": 149139,
+      "sha256": "67a45b1e615cc09a2226987e20bd7f0b4b8fdceaea621e20bc2ea2fd316f0fa2"
+    },
+    {
+      "path": "results/supplied_inference/predictions.csv",
+      "bytes": 655842,
+      "sha256": "b2d954b0007577b9bb432d98e93197e1fb2a6a154a116fea3b242d9c69695107"
+    },
+    {
+      "path": "results/supplied_inference/status.json",
+      "bytes": 99,
+      "sha256": "09032c741b0844028b00260ba0da06341d2b1b561d11f725ffa2aef123a62005"
+    },
+    {
+      "path": "results/supplied_inference/windows.csv",
+      "bytes": 2495,
+      "sha256": "f2201ecec8c09723396d2a9d9de6e338eada71c1fce8a30f67159f7b4d3eb87d"
+    },
+    {
+      "path": "scripts/build_manuscript.py",
+      "bytes": 28457,
+      "sha256": "abd96a81fd41ae8d4354a3aec3a6275dc175035beb439d3bac9424da1871073b"
+    },
+    {
+      "path": "scripts/build_offline_demo.py",
+      "bytes": 12980,
+      "sha256": "29a7beade8b51f47027b5223c27b5ab6a81498349376df63fdb82d4e2d2810c3"
+    },
+    {
+      "path": "scripts/check_reliability_dashboard.py",
+      "bytes": 1025,
+      "sha256": "72c833b642a052ace773d93dbeab8d5e624ea1eea9a5b971a4111ef980291dd9"
+    },
+    {
+      "path": "scripts/consolidate_paper.py",
+      "bytes": 32648,
+      "sha256": "ab79127f9e3361d4763b0cfdd91123974a162e15ba1f86025ec33ca89d34152f"
+    },
+    {
+      "path": "scripts/download_iot.py",
+      "bytes": 1134,
+      "sha256": "f0ae9e6b7430424a4285adb74779ad85cefc7460088f49cff979e47a5ae23d09"
+    },
+    {
+      "path": "scripts/refresh_recommendations.py",
+      "bytes": 749,
+      "sha256": "47fa3cc185ef8fcf346f3dc95ee6bf9e39b3ddde847007984d7efcafbe5d6940"
+    },
+    {
+      "path": "scripts/reliability_study.py",
+      "bytes": 5937,
+      "sha256": "9c8abebf601b9e45a469f8d25e78baeb77d6f1d0f0541f7ccf509a383b34791c"
+    },
+    {
+      "path": "scripts/report_iot.py",
+      "bytes": 8291,
+      "sha256": "789863bdbf8522aca805ebae2c4d6218fe4022175189aa22ea36caef33b1a67e"
+    },
+    {
+      "path": "scripts/run_iot.py",
+      "bytes": 6703,
+      "sha256": "ff3e958914decc910efb1bc0b0aed8a6e834b7b1e801b3413f4f5193cf22c044"
+    },
+    {
+      "path": "scripts/run_supplied.py",
+      "bytes": 5684,
+      "sha256": "41f2d5b82b1d366ba5f256143d625df2c3cfffb3927c2e192617c9ccf83ce996"
+    },
+    {
+      "path": "scripts/start_mac.sh",
+      "bytes": 710,
+      "sha256": "4cdd5a1207627d7438aaf1fac69a7cf6777019554364ac5b463c638d9f1f46a6"
+    },
+    {
+      "path": "scripts/summarize_supplied.py",
+      "bytes": 9503,
+      "sha256": "fcf03f8568aec325b6e958c8d30296c019c769c1ff22cfc75fa65296d83d3b02"
+    },
+    {
+      "path": "scripts/verify_environment.py",
+      "bytes": 527,
+      "sha256": "2963c1933f627e5107ec99a7a4c4e203dcf70dddb1883616c733bfa899f843a2"
+    },
+    {
+      "path": "src/evox_ddos/__init__.py",
+      "bytes": 80,
+      "sha256": "87b63f18c57d25af2a3fba0e6b7ee8cf7382b82f102d31c8581228daded65f0b"
+    },
+    {
+      "path": "src/evox_ddos/artifacts.py",
+      "bytes": 1151,
+      "sha256": "37ba13bab498851c2e1268e417b007086b21a0e25290e2f450054cfd3071b591"
+    },
+    {
+      "path": "src/evox_ddos/ccred.py",
+      "bytes": 4361,
+      "sha256": "09ae62c6e2f579f0b524ed2a8808a942dea4be6c9e2aac9ab562a13776643f9f"
+    },
+    {
+      "path": "src/evox_ddos/classifier.py",
+      "bytes": 1839,
+      "sha256": "15a8ac105489f9005d199a33cf0949246a8bcb7dba11d710c55c2c24e1d6c5db"
+    },
+    {
+      "path": "src/evox_ddos/cli.py",
+      "bytes": 6000,
+      "sha256": "8bebeb7e218472f7192170ae3762e03a1a4733e886e534a2613eb519c813a67c"
+    },
+    {
+      "path": "src/evox_ddos/config.py",
+      "bytes": 2069,
+      "sha256": "9641b015a42c8a05b874098728989a179053eec150e8d1eb88d45db39bf92090"
+    },
+    {
+      "path": "src/evox_ddos/conformal.py",
+      "bytes": 2668,
+      "sha256": "59348963c11c9b8ffd585a1cee256d489c6bb249a37a5f9706eea7ac8c3d48e1"
+    },
+    {
+      "path": "src/evox_ddos/data.py",
+      "bytes": 13183,
+      "sha256": "edeb1a7010443318b200f37de215cc3eb2827bd360d1e59ae9f5d0475e8afbac"
+    },
+    {
+      "path": "src/evox_ddos/evaluation.py",
+      "bytes": 5848,
+      "sha256": "bfde349234ce45b6a8d9d80b508563a0ec36e4f5314d84279d079e791db61d3a"
+    },
+    {
+      "path": "src/evox_ddos/experiments.py",
+      "bytes": 8499,
+      "sha256": "13dfa77cbcdd685cd34a7ece6dbe5497228f8ddc8820ce9826c84dd1fc81f41e"
+    },
+    {
+      "path": "src/evox_ddos/fusion.py",
+      "bytes": 4562,
+      "sha256": "d0d2acc8e21459e9aa5cef99cbea01caf3dca6c30ab1149b52900a4d8994961c"
+    },
+    {
+      "path": "src/evox_ddos/monitor.py",
+      "bytes": 5972,
+      "sha256": "736f8ade223047abab549fa2b8190689e328707f22c34dd2953ffbefe147ed06"
+    },
+    {
+      "path": "src/evox_ddos/novelty.py",
+      "bytes": 840,
+      "sha256": "64c366a8835face2567b9a0426523ca5a1b184ecbc2669e8e3b06474428dafb0"
+    },
+    {
+      "path": "src/evox_ddos/plots.py",
+      "bytes": 3720,
+      "sha256": "46805b8c5d1a0a09f9d42d64cc6a7d075d3779b6cce56c496417511e334d2792"
+    },
+    {
+      "path": "src/evox_ddos/preprocessing.py",
+      "bytes": 2592,
+      "sha256": "f907b5f0fa13d292fbb4e4e98b2b44521075231eea3fd3ef5cfe0313824a5e78"
+    },
+    {
+      "path": "tests/conftest.py",
+      "bytes": 736,
+      "sha256": "6d842dc8253e8bb03e02a74603495fc683a050d9188f464bd645d11ee6d07eb8"
+    },
+    {
+      "path": "tests/test_dashboard.py",
+      "bytes": 691,
+      "sha256": "81f842a753c06e890ca63f4c4ee0abc99bcf13695a1962a9cbc05d5000ba7d52"
+    },
+    {
+      "path": "tests/test_data.py",
+      "bytes": 3943,
+      "sha256": "e071a01f78c15c355e3b9dfc291cdaeab030b4a7293a8a770a4bd02dffc0081e"
+    },
+    {
+      "path": "tests/test_iot.py",
+      "bytes": 1708,
+      "sha256": "66620f3b0d00b21eebbddf70e3842921860b262524b6f4c736ad18e09f58c1d2"
+    },
+    {
+      "path": "tests/test_monitor.py",
+      "bytes": 5911,
+      "sha256": "725c08fc06ff1e1b76e589b1fe89270c23df187057e89e519733b367135c738d"
+    },
+    {
+      "path": "tests/test_reliability.py",
+      "bytes": 1585,
+      "sha256": "30d86d63182819c2ea8864ee4c4750bebe36ae1df8458654e3fb18c60d5c3651"
+    },
+    {
+      "path": "tests/test_supplied.py",
+      "bytes": 1078,
+      "sha256": "44100f13e5ce41f8569bbb81edc51b33103579c30a2d692dc67405c355e3f587"
+    },
+    {
+      "path": "validation/ddos_pooled_control.log",
+      "bytes": 366,
+      "sha256": "50cb07461c1191f7eaf9fb597b309cd25e6d36f230e03a5a710cb4bc945cdf15"
+    },
+    {
+      "path": "validation/demo_execution.log",
+      "bytes": 335,
+      "sha256": "d18faf3b88ecdc081deedd0d5cf2bfad3cfff73bf5ed2c43ae9d5b9bf8297e0b"
+    },
+    {
+      "path": "validation/inference.log",
+      "bytes": 67,
+      "sha256": "fd6af8459e476ea8a55c451fb43739ce0e35c8a87992fd6faf9aa6ae13f9c7c9"
+    },
+    {
+      "path": "validation/installed_packages.json",
+      "bytes": 3721,
+      "sha256": "50d7b56ae9e2bbe5a4faddd7df7b75c73b6b51ec240850b56de42f7e3fd73598"
+    },
+    {
+      "path": "validation/iot_exclusion_only.log",
+      "bytes": 362,
+      "sha256": "6474dc5389ab1c1ead88061d19b55d53b83c6f667df9900c9a0614814d23de25"
+    },
+    {
+      "path": "validation/iot_execution.log",
+      "bytes": 1124,
+      "sha256": "b916cbf2eef259f48c8043ca2b950496d6b6d3ec48940bb24eb55aa0a36ecf76"
+    },
+    {
+      "path": "validation/iot_feature_control.log",
+      "bytes": 363,
+      "sha256": "7dc652e43df02f22d757f8252319d666692142808c70ee153d30740da6606874"
+    },
+    {
+      "path": "validation/iot_inference.log",
+      "bytes": 63,
+      "sha256": "22f51c65a5955a7bc75d70a3a5d4667371fa13a44c7eeeb3b7e4e4b61bc91c35"
+    },
+    {
+      "path": "validation/iot_seed43.log",
+      "bytes": 934,
+      "sha256": "4a9d0c6bb465ff3ffa07cd8f3a6bfb87b42fc3158cb04afc8b6911dc874fb7f7"
+    },
+    {
+      "path": "validation/iot_seed44.log",
+      "bytes": 934,
+      "sha256": "c6f332dd7f52b5108eb57fded138e22562a4979898ca6476397d4697f2e0fb91"
+    },
+    {
+      "path": "validation/manuscript_check.json",
+      "bytes": 166,
+      "sha256": "234030bf925c8e973dcc193b053a5ea74a6969679dff410db015de692b55e6b8"
+    },
+    {
+      "path": "validation/manuscript_layout_review.json",
+      "bytes": 353,
+      "sha256": "4b196d948bd26a8f43f56786a92bf23a213fd48a3de6486036fb20d9bcac81d7"
+    },
+    {
+      "path": "validation/offline_viewer_check.json",
+      "bytes": 319,
+      "sha256": "20b2adee9250a57077b1c0bc21c1e2daf15336abac5bc09f3d9a8168930844a2"
+    },
+    {
+      "path": "validation/plotly_install.log",
+      "bytes": 736,
+      "sha256": "2cb4ae68c7031a6c2943b80902141410ccd8ba809a34b51ee40b329f05f93fed"
+    },
+    {
+      "path": "validation/pytest.log",
+      "bytes": 805,
+      "sha256": "fbc5917ac558f4e913c065bf3894e95655baa38a873a778d45b6fbaa006ca5fe"
+    },
+    {
+      "path": "validation/pytest.xml",
+      "bytes": 3935,
+      "sha256": "5e0508b3fd5d4a875a376615cf416724611ac2cae0a9bc552a00e20fc25bb54c"
+    },
+    {
+      "path": "validation/pytest_reliability.log",
+      "bytes": 807,
+      "sha256": "ecd017f83c9598dca895b3d98feb7984be3a47374df0c6c259304002ddaea3ec"
+    },
+    {
+      "path": "validation/pytest_two_dataset.log",
+      "bytes": 807,
+      "sha256": "491afdbb5efb3e58cb5f0a6a2772aba73304614d81426465c56383eb005315ae"
+    },
+    {
+      "path": "validation/pytest_updated.log",
+      "bytes": 807,
+      "sha256": "094167f7e2a774b98482e495bf0f00d6bec625223219f5dd2934c0be07e14d68"
+    },
+    {
+      "path": "validation/reliability_dashboard.log",
+      "bytes": 1292,
+      "sha256": "f44760bbcc339c2277346353ffae41352056494432815b7edb94f374112a8f5b"
+    },
+    {
+      "path": "validation/reliability_inference.json",
+      "bytes": 666,
+      "sha256": "e710051f244ff9dbf8c6e9cb69033c4a8585739b7473ff2147ffbbd7b8f1ce77"
+    },
+    {
+      "path": "validation/revised_ddos.log",
+      "bytes": 359,
+      "sha256": "687f0f901b8c4bd432521c72f459155dc653a23614bf0097696fac2124c62c0f"
+    },
+    {
+      "path": "validation/revised_iot.log",
+      "bytes": 355,
+      "sha256": "baf32e0a5f7f9eadecd25155687a50e1c58aa81ffe9498b95212c6069eab9b6e"
+    },
+    {
+      "path": "validation/seed43.log",
+      "bytes": 1037,
+      "sha256": "8b5dec456919d7d7a556545c1f5697e5cc404b8ebfaebb369360dc23d5e02652"
+    },
+    {
+      "path": "validation/seed44.log",
+      "bytes": 1037,
+      "sha256": "2c8a2d44291df5400a8bd0357ae305024128252cf3f996ed26dd99e01c4673f1"
+    },
+    {
+      "path": "validation/seed_summary.log",
+      "bytes": 1290,
+      "sha256": "ad701f07974b9d632448ba8a7cf907be987664afc4a7f3e4717c4aa53be1ebc5"
+    },
+    {
+      "path": "validation/streamlit_health.json",
+      "bytes": 66,
+      "sha256": "3f7a1307a8a03065fb79ec5aeb66e780fdb971e3246f01362161a52c0e83be9b"
+    },
+    {
+      "path": "validation/streamlit_server.log",
+      "bytes": 166,
+      "sha256": "968a029e544e12a6455bfd6c3eaa5a648766f342bef29f2eeaf2b8cdf09bdfce"
+    },
+    {
+      "path": "validation/supplied_dashboard.log",
+      "bytes": 245,
+      "sha256": "30eecee180ec7ae6c1a6d6a7c5473ed58a17bc6b02f37821911591d4d041d8eb"
+    },
+    {
+      "path": "validation/supplied_execution.log",
+      "bytes": 1036,
+      "sha256": "21d9f2d86ad47f05252bccd66a8e1a5d90bbc4e5d331d2bf65187ea8f19bc63f"
+    },
+    {
+      "path": "validation/supplied_inference.log",
+      "bytes": 726,
+      "sha256": "9a38048c2822d06236e26c919f2460b7534d912c49e1b54e1d3a17358003a744"
+    },
+    {
+      "path": "validation/two_dataset_dashboard.log",
+      "bytes": 567,
+      "sha256": "f1f4a9dc44e97511084e5e12a57436fbfaa21973af5bd73a7f30aa5f713f3827"
+    },
+    {
+      "path": "validation/updated_environment.json",
+      "bytes": 291,
+      "sha256": "42b64f5fcc2f71fdf367e2b12d7f3230ae46ba4b13764204a651fe65dceb691f"
+    }
+  ]
+}

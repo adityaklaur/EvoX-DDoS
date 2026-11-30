@@ -1,0 +1,1170 @@
+{
+  "project_version": "0.2.0",
+  "created_at_utc": "2026-11-17T19:41:30.225482+00:00",
+  "source": "synthetic",
+  "research_status": "SYNTHETIC SOFTWARE VERIFICATION ONLY",
+  "config": {
+    "seed": 42,
+    "window_size": 64,
+    "min_class_count": 5,
+    "alpha": 0.1,
+    "warning_alpha": 0.05,
+    "escalation_alpha": 0.01,
+    "n_estimators": 100,
+    "max_depth": 4,
+    "learning_rate": 0.08,
+    "knn_k": 5,
+    "knn_reference_cap": 1500,
+    "reference_cap_per_class": 512,
+    "ridge_alpha": 10.0,
+    "n_jobs": 2,
+    "degradation_delta": 0.1,
+    "degradation_sustain": 2,
+    "bootstrap_repeats": 1000
+  },
+  "features": [
+    "flow_duration",
+    "flow_packets_s",
+    "flow_bytes_s",
+    "fwd_packet_length_mean",
+    "bwd_packet_length_mean",
+    "syn_flag_count",
+    "ack_flag_count",
+    "packet_length_std",
+    "active_mean",
+    "idle_mean",
+    "bwd_packets_s",
+    "down_up_ratio"
+  ],
+  "data_audit": {
+    "rows": 35872,
+    "features": [
+      "flow_duration",
+      "flow_packets_s",
+      "flow_bytes_s",
+      "fwd_packet_length_mean",
+      "bwd_packet_length_mean",
+      "syn_flag_count",
+      "ack_flag_count",
+      "packet_length_std",
+      "active_mean",
+      "idle_mean",
+      "bwd_packets_s",
+      "down_up_ratio"
+    ],
+    "held_out_families": [
+      "ntp"
+    ],
+    "nonfinite_cells": 0,
+    "duplicate_rows": 0,
+    "partitions": {
+      "conformal_cal": {
+        "rows": 1200,
+        "captures": 5,
+        "families": {
+          "benign": 476,
+          "udp": 367,
+          "syn": 357
+        }
+      },
+      "fusion_scale": {
+        "rows": 4096,
+        "captures": 16,
+        "families": {
+          "benign": 1658,
+          "udp": 1221,
+          "syn": 1217
+        }
+      },
+      "model_val": {
+        "rows": 800,
+        "captures": 4,
+        "families": {
+          "benign": 288,
+          "syn": 263,
+          "udp": 249
+        }
+      },
+      "reference_eval": {
+        "rows": 1400,
+        "captures": 6,
+        "families": {
+          "benign": 536,
+          "udp": 472,
+          "syn": 392
+        }
+      },
+      "reference_fit": {
+        "rows": 1400,
+        "captures": 6,
+        "families": {
+          "benign": 532,
+          "syn": 470,
+          "udp": 398
+        }
+      },
+      "test_known": {
+        "rows": 4096,
+        "captures": 16,
+        "families": {
+          "benign": 1649,
+          "syn": 1262,
+          "udp": 1185
+        }
+      },
+      "test_mixture": {
+        "rows": 4096,
+        "captures": 16,
+        "families": {
+          "udp": 2878,
+          "benign": 827,
+          "syn": 391
+        }
+      },
+      "test_shift": {
+        "rows": 4096,
+        "captures": 16,
+        "families": {
+          "benign": 1635,
+          "syn": 1252,
+          "udp": 1209
+        }
+      },
+      "test_unseen": {
+        "rows": 4096,
+        "captures": 16,
+        "families": {
+          "ntp": 2468,
+          "benign": 1628
+        }
+      },
+      "threshold_cal": {
+        "rows": 8192,
+        "captures": 32,
+        "families": {
+          "benign": 3207,
+          "udp": 2544,
+          "syn": 2441
+        }
+      },
+      "train": {
+        "rows": 2400,
+        "captures": 10,
+        "families": {
+          "benign": 968,
+          "syn": 730,
+          "udp": 702
+        }
+      }
+    }
+  },
+  "input_provenance": {
+    "file": "data/demo/flows.parquet",
+    "sha256": "635bc4e34dc57b0e69fdb60ee517bd9cda76c3c574fa8168911d00875ed2ab5a",
+    "generator": "evox_ddos.data.make_demo"
+  },
+  "thresholds": {
+    "uncertainty": {
+      "warning": 0.9875512295081963,
+      "escalation": 0.9937985890103134
+    },
+    "novelty": {
+      "warning": 0.9268522896352999,
+      "escalation": 0.9953863611414138
+    },
+    "input_drift": {
+      "warning": 0.9502075118610661,
+      "escalation": 0.9830950259314287
+    },
+    "raw_shap": {
+      "warning": 0.9539884135847073,
+      "escalation": 0.9823676251652872
+    },
+    "class_shap": {
+      "warning": 0.9931103189436152,
+      "escalation": 0.9983264431784663
+    },
+    "u_plus_n": {
+      "warning": 0.9235438301430757,
+      "escalation": 0.9943398632983935
+    },
+    "u_n_raw_shap": {
+      "warning": 0.8935144220711649,
+      "escalation": 0.9328664917242921
+    },
+    "ccred_only": {
+      "warning": 0.9887742077823543,
+      "escalation": 0.997150092086655
+    },
+    "evox_ccred": {
+      "warning": 0.8967754692295955,
+      "escalation": 0.9535206070330373
+    }
+  },
+  "calibration_window_counts": {
+    "uncertainty": 128,
+    "novelty": 128,
+    "input_drift": 128,
+    "raw_shap": 128,
+    "class_shap": 128,
+    "u_plus_n": 128,
+    "u_n_raw_shap": 128,
+    "ccred_only": 128,
+    "evox_ccred": 128
+  },
+  "calibration_escalation_rates": {
+    "uncertainty": 0.0,
+    "novelty": 0.0,
+    "input_drift": 0.0,
+    "raw_shap": 0.0,
+    "class_shap": 0.0,
+    "u_plus_n": 0.0,
+    "u_n_raw_shap": 0.0,
+    "ccred_only": 0.0,
+    "evox_ccred": 0.0
+  },
+  "excluded_calibration_windows": 0,
+  "threshold_tail_rows": 0,
+  "classification_threshold": 0.6,
+  "conformal_quantile": 0.018732860684394836,
+  "conformal_alpha": 0.1,
+  "validation_error": 0.0025,
+  "reference_fit_counts": {
+    "0": 528,
+    "1": 872
+  },
+  "reference_eval_counts": {
+    "0": 512,
+    "1": 512
+  },
+  "classification": {
+    "test_known": {
+      "n": 4096,
+      "accuracy": 0.993408203125,
+      "precision": 0.9946852003270646,
+      "recall": 0.9942787086228034,
+      "f1": 0.9944819129368485,
+      "roc_auc": 0.9996988924446291,
+      "average_precision": 0.9997916096177855,
+      "false_positive_rate": 0.007883565797453002,
+      "brier_score": 0.00504873475173938,
+      "ece_10": 0.006981586422981004,
+      "log_loss": 0.021738919915574386,
+      "confusion_matrix": [
+        [
+          1636,
+          13
+        ],
+        [
+          14,
+          2433
+        ]
+      ],
+      "conformal_coverage": 0.907958984375,
+      "mean_set_size": 0.90869140625,
+      "empty_set_rate": 0.09130859375,
+      "family_recall": {
+        "benign": 0.992116434202547,
+        "syn": 0.9952456418383518,
+        "udp": 0.9932489451476794
+      }
+    },
+    "test_unseen": {
+      "n": 4096,
+      "accuracy": 0.998291015625,
+      "precision": 0.9983799108950993,
+      "recall": 0.9987844408427877,
+      "f1": 0.9985821348997367,
+      "roc_auc": 0.9999594315842291,
+      "average_precision": 0.9999733116185037,
+      "false_positive_rate": 0.002457002457002457,
+      "brier_score": 0.0025529011375911817,
+      "ece_10": 0.009305760797815288,
+      "log_loss": 0.014442409585938034,
+      "confusion_matrix": [
+        [
+          1624,
+          4
+        ],
+        [
+          3,
+          2465
+        ]
+      ],
+      "conformal_coverage": 0.904541015625,
+      "mean_set_size": 0.904541015625,
+      "empty_set_rate": 0.095458984375,
+      "family_recall": {
+        "benign": 0.9975429975429976,
+        "ntp": 0.9987844408427877
+      }
+    },
+    "test_shift": {
+      "n": 4096,
+      "accuracy": 0.80126953125,
+      "precision": 0.7514503816793893,
+      "recall": 1.0,
+      "f1": 0.8580892608089261,
+      "roc_auc": 0.9979008309443838,
+      "average_precision": 0.9985125156476191,
+      "false_positive_rate": 0.4978593272171254,
+      "brier_score": 0.16756671265887188,
+      "ece_10": 0.2119609789284454,
+      "log_loss": 0.5552353737357106,
+      "confusion_matrix": [
+        [
+          821,
+          814
+        ],
+        [
+          0,
+          2461
+        ]
+      ],
+      "conformal_coverage": 0.64453125,
+      "mean_set_size": 0.66845703125,
+      "empty_set_rate": 0.33154296875,
+      "family_recall": {
+        "benign": 0.5021406727828747,
+        "syn": 1.0,
+        "udp": 1.0
+      }
+    },
+    "test_mixture": {
+      "n": 4096,
+      "accuracy": 0.993408203125,
+      "precision": 0.9984624846248462,
+      "recall": 0.9932701131844601,
+      "f1": 0.995859530746818,
+      "roc_auc": 0.9995442881962875,
+      "average_precision": 0.999883075268011,
+      "false_positive_rate": 0.006045949214026602,
+      "brier_score": 0.0050311384274674305,
+      "ece_10": 0.007775057564714426,
+      "log_loss": 0.022336663065202624,
+      "confusion_matrix": [
+        [
+          822,
+          5
+        ],
+        [
+          22,
+          3247
+        ]
+      ],
+      "conformal_coverage": 0.909912109375,
+      "mean_set_size": 0.910400390625,
+      "empty_set_rate": 0.089599609375,
+      "family_recall": {
+        "benign": 0.9939540507859734,
+        "syn": 0.9923273657289002,
+        "udp": 0.9933981931897151
+      }
+    }
+  },
+  "monitoring": {
+    "test_known": {
+      "uncertainty": {
+        "windows": 64,
+        "eligible_windows": 64,
+        "availability": 1.0,
+        "alert_rate": 0.015625,
+        "degradation_window_recall": null,
+        "degradation_window_precision": 0.0,
+        "nondegraded_alert_rate": 0.015625,
+        "events": 0,
+        "events_detected": 0,
+        "event_detection_rate": null,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 4,
+        "high_confidence_errors_eligible": 4,
+        "high_confidence_error_capture": 0.0
+      },
+      "novelty": {
+        "windows": 64,
+        "eligible_windows": 64,
+        "availability": 1.0,
+        "alert_rate": 0.0,
+        "degradation_window_recall": null,
+        "degradation_window_precision": null,
+        "nondegraded_alert_rate": 0.0,
+        "events": 0,
+        "events_detected": 0,
+        "event_detection_rate": null,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 4,
+        "high_confidence_errors_eligible": 4,
+        "high_confidence_error_capture": 0.0
+      },
+      "input_drift": {
+        "windows": 64,
+        "eligible_windows": 64,
+        "availability": 1.0,
+        "alert_rate": 0.015625,
+        "degradation_window_recall": null,
+        "degradation_window_precision": 0.0,
+        "nondegraded_alert_rate": 0.015625,
+        "events": 0,
+        "events_detected": 0,
+        "event_detection_rate": null,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 4,
+        "high_confidence_errors_eligible": 4,
+        "high_confidence_error_capture": 0.0
+      },
+      "raw_shap": {
+        "windows": 64,
+        "eligible_windows": 64,
+        "availability": 1.0,
+        "alert_rate": 0.015625,
+        "degradation_window_recall": null,
+        "degradation_window_precision": 0.0,
+        "nondegraded_alert_rate": 0.015625,
+        "events": 0,
+        "events_detected": 0,
+        "event_detection_rate": null,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 4,
+        "high_confidence_errors_eligible": 4,
+        "high_confidence_error_capture": 0.0
+      },
+      "class_shap": {
+        "windows": 64,
+        "eligible_windows": 64,
+        "availability": 1.0,
+        "alert_rate": 0.0,
+        "degradation_window_recall": null,
+        "degradation_window_precision": null,
+        "nondegraded_alert_rate": 0.0,
+        "events": 0,
+        "events_detected": 0,
+        "event_detection_rate": null,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 4,
+        "high_confidence_errors_eligible": 4,
+        "high_confidence_error_capture": 0.0
+      },
+      "u_plus_n": {
+        "windows": 64,
+        "eligible_windows": 64,
+        "availability": 1.0,
+        "alert_rate": 0.0,
+        "degradation_window_recall": null,
+        "degradation_window_precision": null,
+        "nondegraded_alert_rate": 0.0,
+        "events": 0,
+        "events_detected": 0,
+        "event_detection_rate": null,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 4,
+        "high_confidence_errors_eligible": 4,
+        "high_confidence_error_capture": 0.0
+      },
+      "u_n_raw_shap": {
+        "windows": 64,
+        "eligible_windows": 64,
+        "availability": 1.0,
+        "alert_rate": 0.0,
+        "degradation_window_recall": null,
+        "degradation_window_precision": null,
+        "nondegraded_alert_rate": 0.0,
+        "events": 0,
+        "events_detected": 0,
+        "event_detection_rate": null,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 4,
+        "high_confidence_errors_eligible": 4,
+        "high_confidence_error_capture": 0.0
+      },
+      "ccred_only": {
+        "windows": 64,
+        "eligible_windows": 64,
+        "availability": 1.0,
+        "alert_rate": 0.015625,
+        "degradation_window_recall": null,
+        "degradation_window_precision": 0.0,
+        "nondegraded_alert_rate": 0.015625,
+        "events": 0,
+        "events_detected": 0,
+        "event_detection_rate": null,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 4,
+        "high_confidence_errors_eligible": 4,
+        "high_confidence_error_capture": 0.0
+      },
+      "evox_ccred": {
+        "windows": 64,
+        "eligible_windows": 64,
+        "availability": 1.0,
+        "alert_rate": 0.0,
+        "degradation_window_recall": null,
+        "degradation_window_precision": null,
+        "nondegraded_alert_rate": 0.0,
+        "events": 0,
+        "events_detected": 0,
+        "event_detection_rate": null,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 4,
+        "high_confidence_errors_eligible": 4,
+        "high_confidence_error_capture": 0.0
+      }
+    },
+    "test_unseen": {
+      "uncertainty": {
+        "windows": 64,
+        "eligible_windows": 64,
+        "availability": 1.0,
+        "alert_rate": 0.328125,
+        "degradation_window_recall": null,
+        "degradation_window_precision": 0.0,
+        "nondegraded_alert_rate": 0.328125,
+        "events": 0,
+        "events_detected": 0,
+        "event_detection_rate": null,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 2,
+        "high_confidence_errors_eligible": 2,
+        "high_confidence_error_capture": 0.0
+      },
+      "novelty": {
+        "windows": 64,
+        "eligible_windows": 64,
+        "availability": 1.0,
+        "alert_rate": 1.0,
+        "degradation_window_recall": null,
+        "degradation_window_precision": 0.0,
+        "nondegraded_alert_rate": 1.0,
+        "events": 0,
+        "events_detected": 0,
+        "event_detection_rate": null,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 2,
+        "high_confidence_errors_eligible": 2,
+        "high_confidence_error_capture": 1.0
+      },
+      "input_drift": {
+        "windows": 64,
+        "eligible_windows": 64,
+        "availability": 1.0,
+        "alert_rate": 1.0,
+        "degradation_window_recall": null,
+        "degradation_window_precision": 0.0,
+        "nondegraded_alert_rate": 1.0,
+        "events": 0,
+        "events_detected": 0,
+        "event_detection_rate": null,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 2,
+        "high_confidence_errors_eligible": 2,
+        "high_confidence_error_capture": 1.0
+      },
+      "raw_shap": {
+        "windows": 64,
+        "eligible_windows": 64,
+        "availability": 1.0,
+        "alert_rate": 1.0,
+        "degradation_window_recall": null,
+        "degradation_window_precision": 0.0,
+        "nondegraded_alert_rate": 1.0,
+        "events": 0,
+        "events_detected": 0,
+        "event_detection_rate": null,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 2,
+        "high_confidence_errors_eligible": 2,
+        "high_confidence_error_capture": 1.0
+      },
+      "class_shap": {
+        "windows": 64,
+        "eligible_windows": 64,
+        "availability": 1.0,
+        "alert_rate": 1.0,
+        "degradation_window_recall": null,
+        "degradation_window_precision": 0.0,
+        "nondegraded_alert_rate": 1.0,
+        "events": 0,
+        "events_detected": 0,
+        "event_detection_rate": null,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 2,
+        "high_confidence_errors_eligible": 2,
+        "high_confidence_error_capture": 1.0
+      },
+      "u_plus_n": {
+        "windows": 64,
+        "eligible_windows": 64,
+        "availability": 1.0,
+        "alert_rate": 0.5,
+        "degradation_window_recall": null,
+        "degradation_window_precision": 0.0,
+        "nondegraded_alert_rate": 0.5,
+        "events": 0,
+        "events_detected": 0,
+        "event_detection_rate": null,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 2,
+        "high_confidence_errors_eligible": 2,
+        "high_confidence_error_capture": 0.5
+      },
+      "u_n_raw_shap": {
+        "windows": 64,
+        "eligible_windows": 64,
+        "availability": 1.0,
+        "alert_rate": 0.875,
+        "degradation_window_recall": null,
+        "degradation_window_precision": 0.0,
+        "nondegraded_alert_rate": 0.875,
+        "events": 0,
+        "events_detected": 0,
+        "event_detection_rate": null,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 2,
+        "high_confidence_errors_eligible": 2,
+        "high_confidence_error_capture": 1.0
+      },
+      "ccred_only": {
+        "windows": 64,
+        "eligible_windows": 64,
+        "availability": 1.0,
+        "alert_rate": 1.0,
+        "degradation_window_recall": null,
+        "degradation_window_precision": 0.0,
+        "nondegraded_alert_rate": 1.0,
+        "events": 0,
+        "events_detected": 0,
+        "event_detection_rate": null,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 2,
+        "high_confidence_errors_eligible": 2,
+        "high_confidence_error_capture": 1.0
+      },
+      "evox_ccred": {
+        "windows": 64,
+        "eligible_windows": 64,
+        "availability": 1.0,
+        "alert_rate": 0.875,
+        "degradation_window_recall": null,
+        "degradation_window_precision": 0.0,
+        "nondegraded_alert_rate": 0.875,
+        "events": 0,
+        "events_detected": 0,
+        "event_detection_rate": null,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 2,
+        "high_confidence_errors_eligible": 2,
+        "high_confidence_error_capture": 1.0
+      }
+    },
+    "test_shift": {
+      "uncertainty": {
+        "windows": 64,
+        "eligible_windows": 64,
+        "availability": 1.0,
+        "alert_rate": 0.15625,
+        "degradation_window_recall": 0.15873015873015872,
+        "degradation_window_precision": 1.0,
+        "nondegraded_alert_rate": 0.0,
+        "events": 16,
+        "events_detected": 8,
+        "event_detection_rate": 0.5,
+        "median_detection_delay_windows": 2.0,
+        "high_confidence_errors": 424,
+        "high_confidence_errors_eligible": 424,
+        "high_confidence_error_capture": 0.18396226415094338
+      },
+      "novelty": {
+        "windows": 64,
+        "eligible_windows": 64,
+        "availability": 1.0,
+        "alert_rate": 1.0,
+        "degradation_window_recall": 1.0,
+        "degradation_window_precision": 0.984375,
+        "nondegraded_alert_rate": 1.0,
+        "events": 16,
+        "events_detected": 16,
+        "event_detection_rate": 1.0,
+        "median_detection_delay_windows": 0.0,
+        "high_confidence_errors": 424,
+        "high_confidence_errors_eligible": 424,
+        "high_confidence_error_capture": 1.0
+      },
+      "input_drift": {
+        "windows": 64,
+        "eligible_windows": 64,
+        "availability": 1.0,
+        "alert_rate": 1.0,
+        "degradation_window_recall": 1.0,
+        "degradation_window_precision": 0.984375,
+        "nondegraded_alert_rate": 1.0,
+        "events": 16,
+        "events_detected": 16,
+        "event_detection_rate": 1.0,
+        "median_detection_delay_windows": 0.0,
+        "high_confidence_errors": 424,
+        "high_confidence_errors_eligible": 424,
+        "high_confidence_error_capture": 1.0
+      },
+      "raw_shap": {
+        "windows": 64,
+        "eligible_windows": 64,
+        "availability": 1.0,
+        "alert_rate": 1.0,
+        "degradation_window_recall": 1.0,
+        "degradation_window_precision": 0.984375,
+        "nondegraded_alert_rate": 1.0,
+        "events": 16,
+        "events_detected": 16,
+        "event_detection_rate": 1.0,
+        "median_detection_delay_windows": 0.0,
+        "high_confidence_errors": 424,
+        "high_confidence_errors_eligible": 424,
+        "high_confidence_error_capture": 1.0
+      },
+      "class_shap": {
+        "windows": 64,
+        "eligible_windows": 64,
+        "availability": 1.0,
+        "alert_rate": 1.0,
+        "degradation_window_recall": 1.0,
+        "degradation_window_precision": 0.984375,
+        "nondegraded_alert_rate": 1.0,
+        "events": 16,
+        "events_detected": 16,
+        "event_detection_rate": 1.0,
+        "median_detection_delay_windows": 0.0,
+        "high_confidence_errors": 424,
+        "high_confidence_errors_eligible": 424,
+        "high_confidence_error_capture": 1.0
+      },
+      "u_plus_n": {
+        "windows": 64,
+        "eligible_windows": 64,
+        "availability": 1.0,
+        "alert_rate": 0.171875,
+        "degradation_window_recall": 0.1746031746031746,
+        "degradation_window_precision": 1.0,
+        "nondegraded_alert_rate": 0.0,
+        "events": 16,
+        "events_detected": 8,
+        "event_detection_rate": 0.5,
+        "median_detection_delay_windows": 2.0,
+        "high_confidence_errors": 424,
+        "high_confidence_errors_eligible": 424,
+        "high_confidence_error_capture": 0.20047169811320756
+      },
+      "u_n_raw_shap": {
+        "windows": 64,
+        "eligible_windows": 64,
+        "availability": 1.0,
+        "alert_rate": 0.609375,
+        "degradation_window_recall": 0.6190476190476191,
+        "degradation_window_precision": 1.0,
+        "nondegraded_alert_rate": 0.0,
+        "events": 16,
+        "events_detected": 15,
+        "event_detection_rate": 0.9375,
+        "median_detection_delay_windows": 1.0,
+        "high_confidence_errors": 424,
+        "high_confidence_errors_eligible": 424,
+        "high_confidence_error_capture": 0.6863207547169812
+      },
+      "ccred_only": {
+        "windows": 64,
+        "eligible_windows": 64,
+        "availability": 1.0,
+        "alert_rate": 1.0,
+        "degradation_window_recall": 1.0,
+        "degradation_window_precision": 0.984375,
+        "nondegraded_alert_rate": 1.0,
+        "events": 16,
+        "events_detected": 16,
+        "event_detection_rate": 1.0,
+        "median_detection_delay_windows": 0.0,
+        "high_confidence_errors": 424,
+        "high_confidence_errors_eligible": 424,
+        "high_confidence_error_capture": 1.0
+      },
+      "evox_ccred": {
+        "windows": 64,
+        "eligible_windows": 64,
+        "availability": 1.0,
+        "alert_rate": 0.484375,
+        "degradation_window_recall": 0.49206349206349204,
+        "degradation_window_precision": 1.0,
+        "nondegraded_alert_rate": 0.0,
+        "events": 16,
+        "events_detected": 14,
+        "event_detection_rate": 0.875,
+        "median_detection_delay_windows": 1.0,
+        "high_confidence_errors": 424,
+        "high_confidence_errors_eligible": 424,
+        "high_confidence_error_capture": 0.5542452830188679
+      }
+    },
+    "test_mixture": {
+      "uncertainty": {
+        "windows": 64,
+        "eligible_windows": 64,
+        "availability": 1.0,
+        "alert_rate": 0.0,
+        "degradation_window_recall": null,
+        "degradation_window_precision": null,
+        "nondegraded_alert_rate": 0.0,
+        "events": 0,
+        "events_detected": 0,
+        "event_detection_rate": null,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 7,
+        "high_confidence_errors_eligible": 7,
+        "high_confidence_error_capture": 0.0
+      },
+      "novelty": {
+        "windows": 64,
+        "eligible_windows": 64,
+        "availability": 1.0,
+        "alert_rate": 0.0625,
+        "degradation_window_recall": null,
+        "degradation_window_precision": 0.0,
+        "nondegraded_alert_rate": 0.0625,
+        "events": 0,
+        "events_detected": 0,
+        "event_detection_rate": null,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 7,
+        "high_confidence_errors_eligible": 7,
+        "high_confidence_error_capture": 0.0
+      },
+      "input_drift": {
+        "windows": 64,
+        "eligible_windows": 64,
+        "availability": 1.0,
+        "alert_rate": 0.59375,
+        "degradation_window_recall": null,
+        "degradation_window_precision": 0.0,
+        "nondegraded_alert_rate": 0.59375,
+        "events": 0,
+        "events_detected": 0,
+        "event_detection_rate": null,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 7,
+        "high_confidence_errors_eligible": 7,
+        "high_confidence_error_capture": 0.5714285714285714
+      },
+      "raw_shap": {
+        "windows": 64,
+        "eligible_windows": 64,
+        "availability": 1.0,
+        "alert_rate": 0.765625,
+        "degradation_window_recall": null,
+        "degradation_window_precision": 0.0,
+        "nondegraded_alert_rate": 0.765625,
+        "events": 0,
+        "events_detected": 0,
+        "event_detection_rate": null,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 7,
+        "high_confidence_errors_eligible": 7,
+        "high_confidence_error_capture": 0.7142857142857143
+      },
+      "class_shap": {
+        "windows": 64,
+        "eligible_windows": 64,
+        "availability": 1.0,
+        "alert_rate": 0.84375,
+        "degradation_window_recall": null,
+        "degradation_window_precision": 0.0,
+        "nondegraded_alert_rate": 0.84375,
+        "events": 0,
+        "events_detected": 0,
+        "event_detection_rate": null,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 7,
+        "high_confidence_errors_eligible": 7,
+        "high_confidence_error_capture": 0.8571428571428571
+      },
+      "u_plus_n": {
+        "windows": 64,
+        "eligible_windows": 64,
+        "availability": 1.0,
+        "alert_rate": 0.0,
+        "degradation_window_recall": null,
+        "degradation_window_precision": null,
+        "nondegraded_alert_rate": 0.0,
+        "events": 0,
+        "events_detected": 0,
+        "event_detection_rate": null,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 7,
+        "high_confidence_errors_eligible": 7,
+        "high_confidence_error_capture": 0.0
+      },
+      "u_n_raw_shap": {
+        "windows": 64,
+        "eligible_windows": 64,
+        "availability": 1.0,
+        "alert_rate": 0.09375,
+        "degradation_window_recall": null,
+        "degradation_window_precision": 0.0,
+        "nondegraded_alert_rate": 0.09375,
+        "events": 0,
+        "events_detected": 0,
+        "event_detection_rate": null,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 7,
+        "high_confidence_errors_eligible": 7,
+        "high_confidence_error_capture": 0.0
+      },
+      "ccred_only": {
+        "windows": 64,
+        "eligible_windows": 64,
+        "availability": 1.0,
+        "alert_rate": 0.78125,
+        "degradation_window_recall": null,
+        "degradation_window_precision": 0.0,
+        "nondegraded_alert_rate": 0.78125,
+        "events": 0,
+        "events_detected": 0,
+        "event_detection_rate": null,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 7,
+        "high_confidence_errors_eligible": 7,
+        "high_confidence_error_capture": 0.8571428571428571
+      },
+      "evox_ccred": {
+        "windows": 64,
+        "eligible_windows": 64,
+        "availability": 1.0,
+        "alert_rate": 0.0625,
+        "degradation_window_recall": null,
+        "degradation_window_precision": 0.0,
+        "nondegraded_alert_rate": 0.0625,
+        "events": 0,
+        "events_detected": 0,
+        "event_detection_rate": null,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 7,
+        "high_confidence_errors_eligible": 7,
+        "high_confidence_error_capture": 0.0
+      }
+    }
+  },
+  "paired_comparisons": {
+    "test_known__vs__u_plus_n": {
+      "status": "computed",
+      "estimand": "capture-weighted alert rate: evox_ccred minus u_plus_n",
+      "captures": 16,
+      "paired_difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "resamples": 1000,
+      "note": "An alert-rate difference is not evidence of better degradation detection."
+    },
+    "test_known__vs__u_n_raw_shap": {
+      "status": "computed",
+      "estimand": "capture-weighted alert rate: evox_ccred minus u_n_raw_shap",
+      "captures": 16,
+      "paired_difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "resamples": 1000,
+      "note": "An alert-rate difference is not evidence of better degradation detection."
+    },
+    "test_known__vs__class_shap": {
+      "status": "computed",
+      "estimand": "capture-weighted alert rate: evox_ccred minus class_shap",
+      "captures": 16,
+      "paired_difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "resamples": 1000,
+      "note": "An alert-rate difference is not evidence of better degradation detection."
+    },
+    "test_unseen__vs__u_plus_n": {
+      "status": "computed",
+      "estimand": "capture-weighted alert rate: evox_ccred minus u_plus_n",
+      "captures": 16,
+      "paired_difference": 0.375,
+      "ci95": [
+        0.28125,
+        0.46875
+      ],
+      "resamples": 1000,
+      "note": "An alert-rate difference is not evidence of better degradation detection."
+    },
+    "test_unseen__vs__u_n_raw_shap": {
+      "status": "computed",
+      "estimand": "capture-weighted alert rate: evox_ccred minus u_n_raw_shap",
+      "captures": 16,
+      "paired_difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "resamples": 1000,
+      "note": "An alert-rate difference is not evidence of better degradation detection."
+    },
+    "test_unseen__vs__class_shap": {
+      "status": "computed",
+      "estimand": "capture-weighted alert rate: evox_ccred minus class_shap",
+      "captures": 16,
+      "paired_difference": -0.125,
+      "ci95": [
+        -0.1875,
+        -0.0625
+      ],
+      "resamples": 1000,
+      "note": "An alert-rate difference is not evidence of better degradation detection."
+    },
+    "test_shift__vs__u_plus_n": {
+      "status": "computed",
+      "estimand": "capture-weighted alert rate: evox_ccred minus u_plus_n",
+      "captures": 16,
+      "paired_difference": 0.3125,
+      "ci95": [
+        0.203125,
+        0.421875
+      ],
+      "resamples": 1000,
+      "note": "An alert-rate difference is not evidence of better degradation detection."
+    },
+    "test_shift__vs__u_n_raw_shap": {
+      "status": "computed",
+      "estimand": "capture-weighted alert rate: evox_ccred minus u_n_raw_shap",
+      "captures": 16,
+      "paired_difference": -0.125,
+      "ci95": [
+        -0.21875,
+        -0.046875
+      ],
+      "resamples": 1000,
+      "note": "An alert-rate difference is not evidence of better degradation detection."
+    },
+    "test_shift__vs__class_shap": {
+      "status": "computed",
+      "estimand": "capture-weighted alert rate: evox_ccred minus class_shap",
+      "captures": 16,
+      "paired_difference": -0.515625,
+      "ci95": [
+        -0.640625,
+        -0.390625
+      ],
+      "resamples": 1000,
+      "note": "An alert-rate difference is not evidence of better degradation detection."
+    },
+    "test_mixture__vs__u_plus_n": {
+      "status": "computed",
+      "estimand": "capture-weighted alert rate: evox_ccred minus u_plus_n",
+      "captures": 16,
+      "paired_difference": 0.0625,
+      "ci95": [
+        0.015625,
+        0.125
+      ],
+      "resamples": 1000,
+      "note": "An alert-rate difference is not evidence of better degradation detection."
+    },
+    "test_mixture__vs__u_n_raw_shap": {
+      "status": "computed",
+      "estimand": "capture-weighted alert rate: evox_ccred minus u_n_raw_shap",
+      "captures": 16,
+      "paired_difference": -0.03125,
+      "ci95": [
+        -0.078125,
+        0.0
+      ],
+      "resamples": 1000,
+      "note": "An alert-rate difference is not evidence of better degradation detection."
+    },
+    "test_mixture__vs__class_shap": {
+      "status": "computed",
+      "estimand": "capture-weighted alert rate: evox_ccred minus class_shap",
+      "captures": 16,
+      "paired_difference": -0.78125,
+      "ci95": [
+        -0.875,
+        -0.6875
+      ],
+      "resamples": 1000,
+      "note": "An alert-rate difference is not evidence of better degradation detection."
+    }
+  },
+  "performance": {
+    "test_known": {
+      "rows": 4096,
+      "scoring_and_window_seconds": 1.7225120049997713,
+      "flows_per_second": 2377.922469109609,
+      "shap_seconds": 0.21735455199996068,
+      "base_seconds": 0.31411097899990637,
+      "residual_seconds": 0.002853426000001491,
+      "dropped_tail_rows": 0
+    },
+    "test_unseen": {
+      "rows": 4096,
+      "scoring_and_window_seconds": 2.3145790509997823,
+      "flows_per_second": 1769.652239024082,
+      "shap_seconds": 0.32875759799981097,
+      "base_seconds": 0.7705426689999513,
+      "residual_seconds": 0.002876818999993702,
+      "dropped_tail_rows": 0
+    },
+    "test_shift": {
+      "rows": 4096,
+      "scoring_and_window_seconds": 1.3274816119997013,
+      "flows_per_second": 3085.541798074203,
+      "shap_seconds": 0.24768406700013657,
+      "base_seconds": 0.40010450899990246,
+      "residual_seconds": 0.0032631209996907273,
+      "dropped_tail_rows": 0
+    },
+    "test_mixture": {
+      "rows": 4096,
+      "scoring_and_window_seconds": 1.2916600409998864,
+      "flows_per_second": 3171.11304057161,
+      "shap_seconds": 0.20798292200015567,
+      "base_seconds": 0.3163739959995837,
+      "residual_seconds": 0.0025826299997788738,
+      "dropped_tail_rows": 0
+    }
+  },
+  "software": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "xgboost": "3.4.1",
+    "shap": "0.54.1",
+    "streamlit": "1.67.0",
+    "pytest": "9.2.0"
+  },
+  "environment": {
+    "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "cpu_count": 9,
+    "device": "CPU"
+  },
+  "experiments": {
+    "E1": "synthetic only",
+    "E2": "synthetic family holdout",
+    "E3": "NOT RUN: no authenticated temporal protocol",
+    "E4": "synthetic mixture control",
+    "E5": "NOT RUN: cross-dataset harmonization not validated",
+    "E6": "nine internal baselines executed",
+    "E7": "CPU batch timing and process peak memory recorded"
+  },
+  "limitations": [
+    "Risk/trust indices are not calibrated probabilities of model correctness.",
+    "Nominal 1% per-window calibration does not guarantee a deployment or sequential false-alarm rate.",
+    "Marginal Wasserstein distances do not detect every joint-distribution shift.",
+    "Published external drift detectors are not reproduced by these internal baselines.",
+    "No real-dataset efficacy or novelty claim is supported by the synthetic demonstration."
+  ],
+  "fit_seconds": 0.9266964970001936,
+  "total_seconds_before_plots": 11.975151952000033,
+  "process_peak_rss_mib": 286.24609375
+}

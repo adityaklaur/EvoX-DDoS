@@ -1,0 +1,48 @@
+{
+  "conformal_cal": {
+    "size": 11638,
+    "mean": 0.6147963567623302
+  },
+  "fusion_scale": {
+    "size": 11638,
+    "mean": 0.6147963567623302
+  },
+  "model_val": {
+    "size": 11638,
+    "mean": 0.6147963567623302
+  },
+  "reference_eval": {
+    "size": 9309,
+    "mean": 0.6147813943495541
+  },
+  "reference_fit": {
+    "size": 9309,
+    "mean": 0.6147813943495541
+  },
+  "test_known": {
+    "size": 10000,
+    "mean": 0.5
+  },
+  "test_mixture": {
+    "size": 6000,
+    "mean": 0.9
+  },
+  "test_unseen": {
+    "size": 10000,
+    "mean": 0.5
+  },
+  "threshold_cal": {
+    "size": 20979,
+    "mean": 0.6150912817579485
+  },
+  "train": {
+    "size": 20000,
+    "mean": 0.61915
+  }
+}
+Validated 120,511 rows; fitting training and reference stages
+Evaluating test_known: 10,000 rows
+Evaluating test_unseen: 10,000 rows
+Evaluating test_mixture: 6,000 rows
+RUN COMPLETE: /workspace/scratch/26005e8baf50/work/evox-ddos/results/seed44
+Source: supplied_exploratory; evidence: SUPPLIED DATA; PROVENANCE AND CAPTURE INDEPENDENCE REQUIRE REVIEW

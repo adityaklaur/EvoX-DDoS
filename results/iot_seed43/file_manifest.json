@@ -1,0 +1,127 @@
+[
+  {
+    "path": "classification_metrics.csv",
+    "bytes": 633,
+    "sha256": "a60944cd6c63a0bd67fca35916c7bdfe67cac28e867aef6522f74de78472db02"
+  },
+  {
+    "path": "config.json",
+    "bytes": 396,
+    "sha256": "fff3eeaba6b07bdd5b63c4457cdcd91ae6f54201ef1b8822ce9f55a3110aded9"
+  },
+  {
+    "path": "feature_schema.json",
+    "bytes": 718,
+    "sha256": "b6d7a3c1b842d725384f90a6a6c23732bc516af58c107e8946dbc7c237f296af"
+  },
+  {
+    "path": "figures/classification_curves.png",
+    "bytes": 51060,
+    "sha256": "6b92b906780bafd1d8ad28b55f2d3b119e545cf0d3f606de3ccc330390be6bc5"
+  },
+  {
+    "path": "figures/confusion_matrix.png",
+    "bytes": 36526,
+    "sha256": "1f0f06a6d81a57cc11f35dbb55eb98daa04c9fc998045fd2b18863bf0edd77c3"
+  },
+  {
+    "path": "figures/global_shap.png",
+    "bytes": 76337,
+    "sha256": "00885d169d9b5746d621ee52e62fdbf733e675084dc0ee3e2a6254135ab13d2c"
+  },
+  {
+    "path": "figures/monitor_comparison.png",
+    "bytes": 86605,
+    "sha256": "c4282ffba4fcfb6c29e5578736f20651ea59fcf764e480f9034b4fed08afdc70"
+  },
+  {
+    "path": "figures/risk_windows.png",
+    "bytes": 133931,
+    "sha256": "d7f2b151822a66d778336e3b0093460180c4707a1a37299df7c96b0f5707b266"
+  },
+  {
+    "path": "global_importance.csv",
+    "bytes": 863,
+    "sha256": "cd16fd392049f5a3e7f0202423c8660debe93e50a29c585ce95b4a17a199be67"
+  },
+  {
+    "path": "model_bundle.joblib",
+    "bytes": 862723,
+    "sha256": "d53f86bb54a40d1bb0aad3a4c7f5676394321f5e7863ac61d69b2cdabd166df7"
+  },
+  {
+    "path": "monitor_comparison.csv",
+    "bytes": 2020,
+    "sha256": "92e21e79a529e88597556456b0ac14204f38ed34c52674b57b42274f0ae64f3c"
+  },
+  {
+    "path": "paired_comparisons.csv",
+    "bytes": 1150,
+    "sha256": "d266c937d48dff7cd96593ae10abb5f80baecb001947a3264a72555291694af3"
+  },
+  {
+    "path": "partition_assignments.parquet",
+    "bytes": 1087208,
+    "sha256": "bed69a6eda748f4a605cced753976eca7352dd01102cf7d2349b23d7701bf8e1"
+  },
+  {
+    "path": "reference_distributions.npz",
+    "bytes": 264915,
+    "sha256": "1d308973e035dc98abba9234e622963fb80f7291c55841f33fe73cceb82a0f35"
+  },
+  {
+    "path": "summary.json",
+    "bytes": 72707,
+    "sha256": "6a2af7a9a5dcf3088adf9155b3920cb0562a62c4ce5118a228b028bac6eb8dac"
+  },
+  {
+    "path": "test_known_explanations.npz",
+    "bytes": 1376200,
+    "sha256": "7dd41155a447d6d0d48bc092b63ae153e539abd569ac1d31683ea39333ac46df"
+  },
+  {
+    "path": "test_known_predictions.parquet",
+    "bytes": 1928663,
+    "sha256": "1b509bd11026ecf83bd70f78faa13fba2f1116efbc9a7c1888abd7204d6a46ea"
+  },
+  {
+    "path": "test_known_windows.csv",
+    "bytes": 79080,
+    "sha256": "ab7b5785260250ecc512908750a11ba7d914b8bf0154a6eab0ce1747a363d68b"
+  },
+  {
+    "path": "test_mixture_explanations.npz",
+    "bytes": 673150,
+    "sha256": "555ec285f7ba40daeb698bbe56cf9e291518373723dc83193c8582df3029c001"
+  },
+  {
+    "path": "test_mixture_predictions.parquet",
+    "bytes": 982702,
+    "sha256": "72a0f35e976cee4dca0bf61c4a9e7372895c799a4e7e0cd0317fe43af0e2ecd1"
+  },
+  {
+    "path": "test_mixture_windows.csv",
+    "bytes": 38418,
+    "sha256": "8ccf37905b40f8e32d6a19555af7bfbbc3bbaca344e198d1dc9ad77da72a62d5"
+  },
+  {
+    "path": "test_unseen_explanations.npz",
+    "bytes": 699626,
+    "sha256": "038547a2fb10c473e9c23700341a85b95baeab302259712ea4a437285cdb6611"
+  },
+  {
+    "path": "test_unseen_predictions.parquet",
+    "bytes": 982868,
+    "sha256": "a8b7c4a4233064494d8e5d0879447d879f180cdc6fc93afca0f5a529d70ca6be"
+  },
+  {
+    "path": "test_unseen_windows.csv",
+    "bytes": 40607,
+    "sha256": "b5713471a4def0b80e58272b4b957228ab2070eb06ae9f0ec1dc4f6c602aee08"
+  },
+  {
+    "path": "xgboost_model.json",
+    "bytes": 74904,
+    "sha256": "e5be54fbda11b570d65f76a13a964dc342aab6fffd1e9f2275b408c85e3b2615"
+  }
+]

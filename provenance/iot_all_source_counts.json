@@ -1,0 +1,1547 @@
+[
+  {
+    "source_file": "Benign_Final/BenignTraffic.pcap.csv",
+    "label": "BenignTraffic",
+    "rows": 362361
+  },
+  {
+    "source_file": "Benign_Final/BenignTraffic1.pcap.csv",
+    "label": "BenignTraffic",
+    "rows": 295585
+  },
+  {
+    "source_file": "Benign_Final/BenignTraffic3.pcap.csv",
+    "label": "BenignTraffic",
+    "rows": 129832
+  },
+  {
+    "source_file": "DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation.pcap.csv",
+    "label": "DDoS-ACK_Fragmentation",
+    "rows": 25090
+  },
+  {
+    "source_file": "DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation10.pcap.csv",
+    "label": "DDoS-ACK_Fragmentation",
+    "rows": 22750
+  },
+  {
+    "source_file": "DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation6.pcap.csv",
+    "label": "DDoS-ACK_Fragmentation",
+    "rows": 22144
+  },
+  {
+    "source_file": "DDoS-ICMP_Flood/DDoS-ICMP_Flood11.pcap.csv",
+    "label": "DDoS-ICMP_Flood",
+    "rows": 268373
+  },
+  {
+    "source_file": "Benign_Final/BenignTraffic2.pcap.csv",
+    "label": "BenignTraffic",
+    "rows": 310413
+  },
+  {
+    "source_file": "CommandInjection/CommandInjection.pcap.csv",
+    "label": "CommandInjection",
+    "rows": 5409
+  },
+  {
+    "source_file": "DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation11.pcap.csv",
+    "label": "DDoS-ACK_Fragmentation",
+    "rows": 22761
+  },
+  {
+    "source_file": "DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation2.pcap.csv",
+    "label": "DDoS-ACK_Fragmentation",
+    "rows": 22550
+  },
+  {
+    "source_file": "DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation3.pcap.csv",
+    "label": "DDoS-ACK_Fragmentation",
+    "rows": 22820
+  },
+  {
+    "source_file": "DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation9.pcap.csv",
+    "label": "DDoS-ACK_Fragmentation",
+    "rows": 25880
+  },
+  {
+    "source_file": "DDoS-HTTP_Flood/DDoS-HTTP_Flood-.pcap.csv",
+    "label": "DDoS-HTTP_Flood",
+    "rows": 28790
+  },
+  {
+    "source_file": "DDoS-ICMP_Flood/DDoS-ICMP_Flood.pcap.csv",
+    "label": "DDoS-ICMP_Flood",
+    "rows": 268010
+  },
+  {
+    "source_file": "DDoS-ICMP_Flood/DDoS-ICMP_Flood12.pcap.csv",
+    "label": "DDoS-ICMP_Flood",
+    "rows": 268218
+  },
+  {
+    "source_file": "DDoS-ICMP_Flood/DDoS-ICMP_Flood15.pcap.csv",
+    "label": "DDoS-ICMP_Flood",
+    "rows": 263840
+  },
+  {
+    "source_file": "Backdoor_Malware/Backdoor_Malware.pcap.csv",
+    "label": "Backdoor_Malware",
+    "rows": 3218
+  },
+  {
+    "source_file": "BrowserHijacking/BrowserHijacking.pcap.csv",
+    "label": "BrowserHijacking",
+    "rows": 5859
+  },
+  {
+    "source_file": "DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation1.pcap.csv",
+    "label": "DDoS-ACK_Fragmentation",
+    "rows": 22416
+  },
+  {
+    "source_file": "DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation12.pcap.csv",
+    "label": "DDoS-ACK_Fragmentation",
+    "rows": 9482
+  },
+  {
+    "source_file": "DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation4.pcap.csv",
+    "label": "DDoS-ACK_Fragmentation",
+    "rows": 22483
+  },
+  {
+    "source_file": "DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation5.pcap.csv",
+    "label": "DDoS-ACK_Fragmentation",
+    "rows": 21977
+  },
+  {
+    "source_file": "DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation7.pcap.csv",
+    "label": "DDoS-ACK_Fragmentation",
+    "rows": 22253
+  },
+  {
+    "source_file": "DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation8.pcap.csv",
+    "label": "DDoS-ACK_Fragmentation",
+    "rows": 22469
+  },
+  {
+    "source_file": "DDoS-ICMP_Flood/DDoS-ICMP_Flood1.pcap.csv",
+    "label": "DDoS-ICMP_Flood",
+    "rows": 268903
+  },
+  {
+    "source_file": "DDoS-ICMP_Flood/DDoS-ICMP_Flood10.pcap.csv",
+    "label": "DDoS-ICMP_Flood",
+    "rows": 268527
+  },
+  {
+    "source_file": "DDoS-ICMP_Flood/DDoS-ICMP_Flood13.pcap.csv",
+    "label": "DDoS-ICMP_Flood",
+    "rows": 266839
+  },
+  {
+    "source_file": "DDoS-ICMP_Flood/DDoS-ICMP_Flood14.pcap.csv",
+    "label": "DDoS-ICMP_Flood",
+    "rows": 266548
+  },
+  {
+    "source_file": "DDoS-ICMP_Flood/DDoS-ICMP_Flood16.pcap.csv",
+    "label": "DDoS-ICMP_Flood",
+    "rows": 249338
+  },
+  {
+    "source_file": "DDoS-ICMP_Flood/DDoS-ICMP_Flood17.pcap.csv",
+    "label": "DDoS-ICMP_Flood",
+    "rows": 267895
+  },
+  {
+    "source_file": "DDoS-ICMP_Flood/DDoS-ICMP_Flood18.pcap.csv",
+    "label": "DDoS-ICMP_Flood",
+    "rows": 269201
+  },
+  {
+    "source_file": "DDoS-ICMP_Flood/DDoS-ICMP_Flood2.pcap.csv",
+    "label": "DDoS-ICMP_Flood",
+    "rows": 264070
+  },
+  {
+    "source_file": "DDoS-ICMP_Flood/DDoS-ICMP_Flood19.pcap.csv",
+    "label": "DDoS-ICMP_Flood",
+    "rows": 268311
+  },
+  {
+    "source_file": "DDoS-ICMP_Flood/DDoS-ICMP_Flood20.pcap.csv",
+    "label": "DDoS-ICMP_Flood",
+    "rows": 265195
+  },
+  {
+    "source_file": "DDoS-ICMP_Flood/DDoS-ICMP_Flood21.pcap.csv",
+    "label": "DDoS-ICMP_Flood",
+    "rows": 268530
+  },
+  {
+    "source_file": "DDoS-ICMP_Flood/DDoS-ICMP_Flood23.pcap.csv",
+    "label": "DDoS-ICMP_Flood",
+    "rows": 268450
+  },
+  {
+    "source_file": "DDoS-ICMP_Flood/DDoS-ICMP_Flood22.pcap.csv",
+    "label": "DDoS-ICMP_Flood",
+    "rows": 266941
+  },
+  {
+    "source_file": "DDoS-ICMP_Flood/DDoS-ICMP_Flood24.pcap.csv",
+    "label": "DDoS-ICMP_Flood",
+    "rows": 267505
+  },
+  {
+    "source_file": "DDoS-ICMP_Flood/DDoS-ICMP_Flood26.pcap.csv",
+    "label": "DDoS-ICMP_Flood",
+    "rows": 268424
+  },
+  {
+    "source_file": "DDoS-ICMP_Flood/DDoS-ICMP_Flood3.pcap.csv",
+    "label": "DDoS-ICMP_Flood",
+    "rows": 261484
+  },
+  {
+    "source_file": "DDoS-ICMP_Flood/DDoS-ICMP_Flood25.pcap.csv",
+    "label": "DDoS-ICMP_Flood",
+    "rows": 266632
+  },
+  {
+    "source_file": "DDoS-ICMP_Flood/DDoS-ICMP_Flood4.pcap.csv",
+    "label": "DDoS-ICMP_Flood",
+    "rows": 267814
+  },
+  {
+    "source_file": "DDoS-ICMP_Flood/DDoS-ICMP_Flood5.pcap.csv",
+    "label": "DDoS-ICMP_Flood",
+    "rows": 268142
+  },
+  {
+    "source_file": "DDoS-ICMP_Flood/DDoS-ICMP_Flood6.pcap.csv",
+    "label": "DDoS-ICMP_Flood",
+    "rows": 268788
+  },
+  {
+    "source_file": "DDoS-ICMP_Flood/DDoS-ICMP_Flood7.pcap.csv",
+    "label": "DDoS-ICMP_Flood",
+    "rows": 268462
+  },
+  {
+    "source_file": "DDoS-ICMP_Flood/DDoS-ICMP_Flood8.pcap.csv",
+    "label": "DDoS-ICMP_Flood",
+    "rows": 267907
+  },
+  {
+    "source_file": "DDoS-ICMP_Flood/DDoS-ICMP_Flood9.pcap.csv",
+    "label": "DDoS-ICMP_Flood",
+    "rows": 268154
+  },
+  {
+    "source_file": "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation.pcap.csv",
+    "label": "DDoS-ICMP_Fragmentation",
+    "rows": 20696
+  },
+  {
+    "source_file": "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation1.pcap.csv",
+    "label": "DDoS-ICMP_Fragmentation",
+    "rows": 22527
+  },
+  {
+    "source_file": "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation10.pcap.csv",
+    "label": "DDoS-ICMP_Fragmentation",
+    "rows": 22742
+  },
+  {
+    "source_file": "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation11.pcap.csv",
+    "label": "DDoS-ICMP_Fragmentation",
+    "rows": 22529
+  },
+  {
+    "source_file": "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation12.pcap.csv",
+    "label": "DDoS-ICMP_Fragmentation",
+    "rows": 22931
+  },
+  {
+    "source_file": "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation14.pcap.csv",
+    "label": "DDoS-ICMP_Fragmentation",
+    "rows": 22717
+  },
+  {
+    "source_file": "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation15.pcap.csv",
+    "label": "DDoS-ICMP_Fragmentation",
+    "rows": 22276
+  },
+  {
+    "source_file": "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation16.pcap.csv",
+    "label": "DDoS-ICMP_Fragmentation",
+    "rows": 23046
+  },
+  {
+    "source_file": "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation13.pcap.csv",
+    "label": "DDoS-ICMP_Fragmentation",
+    "rows": 22574
+  },
+  {
+    "source_file": "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation17.pcap.csv",
+    "label": "DDoS-ICMP_Fragmentation",
+    "rows": 25135
+  },
+  {
+    "source_file": "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation18.pcap.csv",
+    "label": "DDoS-ICMP_Fragmentation",
+    "rows": 22521
+  },
+  {
+    "source_file": "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation2.pcap.csv",
+    "label": "DDoS-ICMP_Fragmentation",
+    "rows": 22617
+  },
+  {
+    "source_file": "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation5.pcap.csv",
+    "label": "DDoS-ICMP_Fragmentation",
+    "rows": 22421
+  },
+  {
+    "source_file": "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation19.pcap.csv",
+    "label": "DDoS-ICMP_Fragmentation",
+    "rows": 19866
+  },
+  {
+    "source_file": "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation3.pcap.csv",
+    "label": "DDoS-ICMP_Fragmentation",
+    "rows": 23381
+  },
+  {
+    "source_file": "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation6.pcap.csv",
+    "label": "DDoS-ICMP_Fragmentation",
+    "rows": 22335
+  },
+  {
+    "source_file": "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation7.pcap.csv",
+    "label": "DDoS-ICMP_Fragmentation",
+    "rows": 22783
+  },
+  {
+    "source_file": "DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood1.pcap.csv",
+    "label": "DDoS-PSHACK_Flood",
+    "rows": 269067
+  },
+  {
+    "source_file": "DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood10.pcap.csv",
+    "label": "DDoS-PSHACK_Flood",
+    "rows": 265553
+  },
+  {
+    "source_file": "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation4.pcap.csv",
+    "label": "DDoS-ICMP_Fragmentation",
+    "rows": 23567
+  },
+  {
+    "source_file": "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation8.pcap.csv",
+    "label": "DDoS-ICMP_Fragmentation",
+    "rows": 22537
+  },
+  {
+    "source_file": "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation9.pcap.csv",
+    "label": "DDoS-ICMP_Fragmentation",
+    "rows": 23289
+  },
+  {
+    "source_file": "DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood.pcap.csv",
+    "label": "DDoS-PSHACK_Flood",
+    "rows": 267811
+  },
+  {
+    "source_file": "DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood11.pcap.csv",
+    "label": "DDoS-PSHACK_Flood",
+    "rows": 267192
+  },
+  {
+    "source_file": "DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood12.pcap.csv",
+    "label": "DDoS-PSHACK_Flood",
+    "rows": 266453
+  },
+  {
+    "source_file": "DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood14.pcap.csv",
+    "label": "DDoS-PSHACK_Flood",
+    "rows": 267545
+  },
+  {
+    "source_file": "DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood13.pcap.csv",
+    "label": "DDoS-PSHACK_Flood",
+    "rows": 268539
+  },
+  {
+    "source_file": "DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood15.pcap.csv",
+    "label": "DDoS-PSHACK_Flood",
+    "rows": 78907
+  },
+  {
+    "source_file": "DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood2.pcap.csv",
+    "label": "DDoS-PSHACK_Flood",
+    "rows": 268128
+  },
+  {
+    "source_file": "DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood3.pcap.csv",
+    "label": "DDoS-PSHACK_Flood",
+    "rows": 268033
+  },
+  {
+    "source_file": "DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood4.pcap.csv",
+    "label": "DDoS-PSHACK_Flood",
+    "rows": 268329
+  },
+  {
+    "source_file": "DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood5.pcap.csv",
+    "label": "DDoS-PSHACK_Flood",
+    "rows": 268533
+  },
+  {
+    "source_file": "DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood6.pcap.csv",
+    "label": "DDoS-PSHACK_Flood",
+    "rows": 268242
+  },
+  {
+    "source_file": "DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood8.pcap.csv",
+    "label": "DDoS-PSHACK_Flood",
+    "rows": 268783
+  },
+  {
+    "source_file": "DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood9.pcap.csv",
+    "label": "DDoS-PSHACK_Flood",
+    "rows": 265956
+  },
+  {
+    "source_file": "DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood7.pcap.csv",
+    "label": "DDoS-PSHACK_Flood",
+    "rows": 267701
+  },
+  {
+    "source_file": "DDoS-RSTFINFLOOD/DDoS-RSTFINFlood.pcap.csv",
+    "label": "DDoS-RSTFINFlood",
+    "rows": 266934
+  },
+  {
+    "source_file": "DDoS-RSTFINFLOOD/DDoS-RSTFINFlood10.pcap.csv",
+    "label": "DDoS-RSTFINFlood",
+    "rows": 268564
+  },
+  {
+    "source_file": "DDoS-RSTFINFLOOD/DDoS-RSTFINFlood1.pcap.csv",
+    "label": "DDoS-RSTFINFlood",
+    "rows": 265364
+  },
+  {
+    "source_file": "DDoS-RSTFINFLOOD/DDoS-RSTFINFlood12.pcap.csv",
+    "label": "DDoS-RSTFINFlood",
+    "rows": 266782
+  },
+  {
+    "source_file": "DDoS-RSTFINFLOOD/DDoS-RSTFINFlood11.pcap.csv",
+    "label": "DDoS-RSTFINFlood",
+    "rows": 265702
+  },
+  {
+    "source_file": "DDoS-RSTFINFLOOD/DDoS-RSTFINFlood14.pcap.csv",
+    "label": "DDoS-RSTFINFlood",
+    "rows": 268668
+  },
+  {
+    "source_file": "DDoS-RSTFINFLOOD/DDoS-RSTFINFlood13.pcap.csv",
+    "label": "DDoS-RSTFINFlood",
+    "rows": 268730
+  },
+  {
+    "source_file": "DDoS-RSTFINFLOOD/DDoS-RSTFINFlood2.pcap.csv",
+    "label": "DDoS-RSTFINFlood",
+    "rows": 265781
+  },
+  {
+    "source_file": "DDoS-RSTFINFLOOD/DDoS-RSTFINFlood15.pcap.csv",
+    "label": "DDoS-RSTFINFlood",
+    "rows": 62551
+  },
+  {
+    "source_file": "DDoS-RSTFINFLOOD/DDoS-RSTFINFlood3.pcap.csv",
+    "label": "DDoS-RSTFINFlood",
+    "rows": 265518
+  },
+  {
+    "source_file": "DDoS-RSTFINFLOOD/DDoS-RSTFINFlood5.pcap.csv",
+    "label": "DDoS-RSTFINFlood",
+    "rows": 268563
+  },
+  {
+    "source_file": "DDoS-RSTFINFLOOD/DDoS-RSTFINFlood6.pcap.csv",
+    "label": "DDoS-RSTFINFlood",
+    "rows": 242421
+  },
+  {
+    "source_file": "DDoS-RSTFINFLOOD/DDoS-RSTFINFlood4.pcap.csv",
+    "label": "DDoS-RSTFINFlood",
+    "rows": 268357
+  },
+  {
+    "source_file": "DDoS-RSTFINFLOOD/DDoS-RSTFINFlood9.pcap.csv",
+    "label": "DDoS-RSTFINFlood",
+    "rows": 267317
+  },
+  {
+    "source_file": "DDoS-RSTFINFLOOD/DDoS-RSTFINFlood7.pcap.csv",
+    "label": "DDoS-RSTFINFlood",
+    "rows": 265297
+  },
+  {
+    "source_file": "DDoS-RSTFINFLOOD/DDoS-RSTFINFlood8.pcap.csv",
+    "label": "DDoS-RSTFINFlood",
+    "rows": 268730
+  },
+  {
+    "source_file": "DDoS-SYN_Flood/DDoS-SYN_Flood.pcap.csv",
+    "label": "DDoS-SYN_Flood",
+    "rows": 266024
+  },
+  {
+    "source_file": "DDoS-SYN_Flood/DDoS-SYN_Flood1.pcap.csv",
+    "label": "DDoS-SYN_Flood",
+    "rows": 267197
+  },
+  {
+    "source_file": "DDoS-SYN_Flood/DDoS-SYN_Flood10.pcap.csv",
+    "label": "DDoS-SYN_Flood",
+    "rows": 267692
+  },
+  {
+    "source_file": "DDoS-SYN_Flood/DDoS-SYN_Flood11.pcap.csv",
+    "label": "DDoS-SYN_Flood",
+    "rows": 266507
+  },
+  {
+    "source_file": "DDoS-SYN_Flood/DDoS-SYN_Flood12.pcap.csv",
+    "label": "DDoS-SYN_Flood",
+    "rows": 268242
+  },
+  {
+    "source_file": "DDoS-SYN_Flood/DDoS-SYN_Flood13.pcap.csv",
+    "label": "DDoS-SYN_Flood",
+    "rows": 268015
+  },
+  {
+    "source_file": "DDoS-SYN_Flood/DDoS-SYN_Flood14.pcap.csv",
+    "label": "DDoS-SYN_Flood",
+    "rows": 264392
+  },
+  {
+    "source_file": "DDoS-SYN_Flood/DDoS-SYN_Flood2.pcap.csv",
+    "label": "DDoS-SYN_Flood",
+    "rows": 268427
+  },
+  {
+    "source_file": "DDoS-SYN_Flood/DDoS-SYN_Flood3.pcap.csv",
+    "label": "DDoS-SYN_Flood",
+    "rows": 268354
+  },
+  {
+    "source_file": "DDoS-SYN_Flood/DDoS-SYN_Flood15.pcap.csv",
+    "label": "DDoS-SYN_Flood",
+    "rows": 137254
+  },
+  {
+    "source_file": "DDoS-SYN_Flood/DDoS-SYN_Flood4.pcap.csv",
+    "label": "DDoS-SYN_Flood",
+    "rows": 191158
+  },
+  {
+    "source_file": "DDoS-SYN_Flood/DDoS-SYN_Flood5.pcap.csv",
+    "label": "DDoS-SYN_Flood",
+    "rows": 267275
+  },
+  {
+    "source_file": "DDoS-SYN_Flood/DDoS-SYN_Flood6.pcap.csv",
+    "label": "DDoS-SYN_Flood",
+    "rows": 267846
+  },
+  {
+    "source_file": "DDoS-SYN_Flood/DDoS-SYN_Flood7.pcap.csv",
+    "label": "DDoS-SYN_Flood",
+    "rows": 265072
+  },
+  {
+    "source_file": "DDoS-SYN_Flood/DDoS-SYN_Flood8.pcap.csv",
+    "label": "DDoS-SYN_Flood",
+    "rows": 260194
+  },
+  {
+    "source_file": "DDoS-SYN_Flood/DDoS-SYN_Flood9.pcap.csv",
+    "label": "DDoS-SYN_Flood",
+    "rows": 265530
+  },
+  {
+    "source_file": "DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood1.pcap.csv",
+    "label": "DDoS-SynonymousIP_Flood",
+    "rows": 268318
+  },
+  {
+    "source_file": "DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood10.pcap.csv",
+    "label": "DDoS-SynonymousIP_Flood",
+    "rows": 265192
+  },
+  {
+    "source_file": "DDoS-SlowLoris/DDoS-SlowLoris.pcap.csv",
+    "label": "DDoS-SlowLoris",
+    "rows": 23426
+  },
+  {
+    "source_file": "DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood.pcap.csv",
+    "label": "DDoS-SynonymousIP_Flood",
+    "rows": 268626
+  },
+  {
+    "source_file": "DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood11.pcap.csv",
+    "label": "DDoS-SynonymousIP_Flood",
+    "rows": 268395
+  },
+  {
+    "source_file": "DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood13.pcap.csv",
+    "label": "DDoS-SynonymousIP_Flood",
+    "rows": 127048
+  },
+  {
+    "source_file": "DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood2.pcap.csv",
+    "label": "DDoS-SynonymousIP_Flood",
+    "rows": 268216
+  },
+  {
+    "source_file": "DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood12.pcap.csv",
+    "label": "DDoS-SynonymousIP_Flood",
+    "rows": 267995
+  },
+  {
+    "source_file": "DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood5.pcap.csv",
+    "label": "DDoS-SynonymousIP_Flood",
+    "rows": 265152
+  },
+  {
+    "source_file": "DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood3.pcap.csv",
+    "label": "DDoS-SynonymousIP_Flood",
+    "rows": 268323
+  },
+  {
+    "source_file": "DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood4.pcap.csv",
+    "label": "DDoS-SynonymousIP_Flood",
+    "rows": 268511
+  },
+  {
+    "source_file": "DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood6.pcap.csv",
+    "label": "DDoS-SynonymousIP_Flood",
+    "rows": 262517
+  },
+  {
+    "source_file": "DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood7.pcap.csv",
+    "label": "DDoS-SynonymousIP_Flood",
+    "rows": 267650
+  },
+  {
+    "source_file": "DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood8.pcap.csv",
+    "label": "DDoS-SynonymousIP_Flood",
+    "rows": 267851
+  },
+  {
+    "source_file": "DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood9.pcap.csv",
+    "label": "DDoS-SynonymousIP_Flood",
+    "rows": 264339
+  },
+  {
+    "source_file": "DDoS-TCP_Flood/DDoS-TCP_Flood.pcap.csv",
+    "label": "DDoS-TCP_Flood",
+    "rows": 265776
+  },
+  {
+    "source_file": "DDoS-TCP_Flood/DDoS-TCP_Flood1.pcap.csv",
+    "label": "DDoS-TCP_Flood",
+    "rows": 267364
+  },
+  {
+    "source_file": "DDoS-TCP_Flood/DDoS-TCP_Flood10.pcap.csv",
+    "label": "DDoS-TCP_Flood",
+    "rows": 264404
+  },
+  {
+    "source_file": "DDoS-TCP_Flood/DDoS-TCP_Flood11.pcap.csv",
+    "label": "DDoS-TCP_Flood",
+    "rows": 260145
+  },
+  {
+    "source_file": "DDoS-TCP_Flood/DDoS-TCP_Flood13.pcap.csv",
+    "label": "DDoS-TCP_Flood",
+    "rows": 268365
+  },
+  {
+    "source_file": "DDoS-TCP_Flood/DDoS-TCP_Flood12.pcap.csv",
+    "label": "DDoS-TCP_Flood",
+    "rows": 267983
+  },
+  {
+    "source_file": "DDoS-TCP_Flood/DDoS-TCP_Flood14.pcap.csv",
+    "label": "DDoS-TCP_Flood",
+    "rows": 265920
+  },
+  {
+    "source_file": "DDoS-TCP_Flood/DDoS-TCP_Flood15.pcap.csv",
+    "label": "DDoS-TCP_Flood",
+    "rows": 267289
+  },
+  {
+    "source_file": "DDoS-TCP_Flood/DDoS-TCP_Flood16.pcap.csv",
+    "label": "DDoS-TCP_Flood",
+    "rows": 267718
+  },
+  {
+    "source_file": "DDoS-TCP_Flood/DDoS-TCP_Flood17.pcap.csv",
+    "label": "DDoS-TCP_Flood",
+    "rows": 92792
+  },
+  {
+    "source_file": "DDoS-TCP_Flood/DDoS-TCP_Flood2.pcap.csv",
+    "label": "DDoS-TCP_Flood",
+    "rows": 268248
+  },
+  {
+    "source_file": "DDoS-TCP_Flood/DDoS-TCP_Flood3.pcap.csv",
+    "label": "DDoS-TCP_Flood",
+    "rows": 267384
+  },
+  {
+    "source_file": "DDoS-TCP_Flood/DDoS-TCP_Flood4.pcap.csv",
+    "label": "DDoS-TCP_Flood",
+    "rows": 196253
+  },
+  {
+    "source_file": "DDoS-TCP_Flood/DDoS-TCP_Flood5.pcap.csv",
+    "label": "DDoS-TCP_Flood",
+    "rows": 215399
+  },
+  {
+    "source_file": "DDoS-TCP_Flood/DDoS-TCP_Flood6.pcap.csv",
+    "label": "DDoS-TCP_Flood",
+    "rows": 262386
+  },
+  {
+    "source_file": "DDoS-TCP_Flood/DDoS-TCP_Flood7.pcap.csv",
+    "label": "DDoS-TCP_Flood",
+    "rows": 267755
+  },
+  {
+    "source_file": "DDoS-TCP_Flood/DDoS-TCP_Flood8.pcap.csv",
+    "label": "DDoS-TCP_Flood",
+    "rows": 267999
+  },
+  {
+    "source_file": "DDoS-UDP_Flood/DDoS-UDP_Flood.pcap.csv",
+    "label": "DDoS-UDP_Flood",
+    "rows": 266605
+  },
+  {
+    "source_file": "DDoS-TCP_Flood/DDoS-TCP_Flood9.pcap.csv",
+    "label": "DDoS-TCP_Flood",
+    "rows": 264469
+  },
+  {
+    "source_file": "DDoS-UDP_Flood/DDoS-UDP_Flood1.pcap.csv",
+    "label": "DDoS-UDP_Flood",
+    "rows": 266848
+  },
+  {
+    "source_file": "DDoS-UDP_Flood/DDoS-UDP_Flood10.pcap.csv",
+    "label": "DDoS-UDP_Flood",
+    "rows": 261898
+  },
+  {
+    "source_file": "DDoS-UDP_Flood/DDoS-UDP_Flood11.pcap.csv",
+    "label": "DDoS-UDP_Flood",
+    "rows": 266080
+  },
+  {
+    "source_file": "DDoS-UDP_Flood/DDoS-UDP_Flood13.pcap.csv",
+    "label": "DDoS-UDP_Flood",
+    "rows": 267714
+  },
+  {
+    "source_file": "DDoS-UDP_Flood/DDoS-UDP_Flood12.pcap.csv",
+    "label": "DDoS-UDP_Flood",
+    "rows": 265580
+  },
+  {
+    "source_file": "DDoS-UDP_Flood/DDoS-UDP_Flood14.pcap.csv",
+    "label": "DDoS-UDP_Flood",
+    "rows": 268391
+  },
+  {
+    "source_file": "DDoS-UDP_Flood/DDoS-UDP_Flood15.pcap.csv",
+    "label": "DDoS-UDP_Flood",
+    "rows": 266491
+  },
+  {
+    "source_file": "DDoS-UDP_Flood/DDoS-UDP_Flood16.pcap.csv",
+    "label": "DDoS-UDP_Flood",
+    "rows": 267262
+  },
+  {
+    "source_file": "DDoS-UDP_Flood/DDoS-UDP_Flood17.pcap.csv",
+    "label": "DDoS-UDP_Flood",
+    "rows": 266050
+  },
+  {
+    "source_file": "DDoS-UDP_Flood/DDoS-UDP_Flood18.pcap.csv",
+    "label": "DDoS-UDP_Flood",
+    "rows": 266620
+  },
+  {
+    "source_file": "DDoS-UDP_Flood/DDoS-UDP_Flood19.pcap.csv",
+    "label": "DDoS-UDP_Flood",
+    "rows": 267985
+  },
+  {
+    "source_file": "DDoS-UDP_Flood/DDoS-UDP_Flood2.pcap.csv",
+    "label": "DDoS-UDP_Flood",
+    "rows": 265667
+  },
+  {
+    "source_file": "DDoS-UDP_Flood/DDoS-UDP_Flood20.pcap.csv",
+    "label": "DDoS-UDP_Flood",
+    "rows": 79331
+  },
+  {
+    "source_file": "DDoS-UDP_Flood/DDoS-UDP_Flood3.pcap.csv",
+    "label": "DDoS-UDP_Flood",
+    "rows": 267399
+  },
+  {
+    "source_file": "DDoS-UDP_Flood/DDoS-UDP_Flood4.pcap.csv",
+    "label": "DDoS-UDP_Flood",
+    "rows": 266899
+  },
+  {
+    "source_file": "DDoS-UDP_Flood/DDoS-UDP_Flood5.pcap.csv",
+    "label": "DDoS-UDP_Flood",
+    "rows": 267530
+  },
+  {
+    "source_file": "DDoS-UDP_Flood/DDoS-UDP_Flood8.pcap.csv",
+    "label": "DDoS-UDP_Flood",
+    "rows": 268068
+  },
+  {
+    "source_file": "DDoS-UDP_Flood/DDoS-UDP_Flood6.pcap.csv",
+    "label": "DDoS-UDP_Flood",
+    "rows": 265495
+  },
+  {
+    "source_file": "DDoS-UDP_Flood/DDoS-UDP_Flood9.pcap.csv",
+    "label": "DDoS-UDP_Flood",
+    "rows": 265944
+  },
+  {
+    "source_file": "DDoS-UDP_Flood/DDoS-UDP_Flood7.pcap.csv",
+    "label": "DDoS-UDP_Flood",
+    "rows": 268374
+  },
+  {
+    "source_file": "DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation.pcap.csv",
+    "label": "DDoS-UDP_Fragmentation",
+    "rows": 22542
+  },
+  {
+    "source_file": "DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation1.pcap.csv",
+    "label": "DDoS-UDP_Fragmentation",
+    "rows": 22541
+  },
+  {
+    "source_file": "DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation10.pcap.csv",
+    "label": "DDoS-UDP_Fragmentation",
+    "rows": 22361
+  },
+  {
+    "source_file": "DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation11.pcap.csv",
+    "label": "DDoS-UDP_Fragmentation",
+    "rows": 22908
+  },
+  {
+    "source_file": "DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation12.pcap.csv",
+    "label": "DDoS-UDP_Fragmentation",
+    "rows": 15532
+  },
+  {
+    "source_file": "DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation2.pcap.csv",
+    "label": "DDoS-UDP_Fragmentation",
+    "rows": 22368
+  },
+  {
+    "source_file": "DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation3.pcap.csv",
+    "label": "DDoS-UDP_Fragmentation",
+    "rows": 23167
+  },
+  {
+    "source_file": "DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation4.pcap.csv",
+    "label": "DDoS-UDP_Fragmentation",
+    "rows": 22715
+  },
+  {
+    "source_file": "DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation5.pcap.csv",
+    "label": "DDoS-UDP_Fragmentation",
+    "rows": 23117
+  },
+  {
+    "source_file": "DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation6.pcap.csv",
+    "label": "DDoS-UDP_Fragmentation",
+    "rows": 22254
+  },
+  {
+    "source_file": "DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation8.pcap.csv",
+    "label": "DDoS-UDP_Fragmentation",
+    "rows": 22630
+  },
+  {
+    "source_file": "DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation7.pcap.csv",
+    "label": "DDoS-UDP_Fragmentation",
+    "rows": 22669
+  },
+  {
+    "source_file": "DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation9.pcap.csv",
+    "label": "DDoS-UDP_Fragmentation",
+    "rows": 22121
+  },
+  {
+    "source_file": "DNS_Spoofing/DNS_Spoofing.pcap.csv",
+    "label": "DNS_Spoofing",
+    "rows": 178898
+  },
+  {
+    "source_file": "DictionaryBruteForce/DictionaryBruteForce.pcap.csv",
+    "label": "DictionaryBruteForce",
+    "rows": 13064
+  },
+  {
+    "source_file": "DoS-HTTP_Flood/DoS-HTTP_Flood.pcap.csv",
+    "label": "DoS-HTTP_Flood",
+    "rows": 40686
+  },
+  {
+    "source_file": "DoS-SYN_Flood/DoS-SYN_Flood.pcap.csv",
+    "label": "DoS-SYN_Flood",
+    "rows": 262691
+  },
+  {
+    "source_file": "DoS-SYN_Flood/DoS-SYN_Flood1.pcap.csv",
+    "label": "DoS-SYN_Flood",
+    "rows": 264126
+  },
+  {
+    "source_file": "DoS-SYN_Flood/DoS-SYN_Flood2.pcap.csv",
+    "label": "DoS-SYN_Flood",
+    "rows": 251970
+  },
+  {
+    "source_file": "DoS-HTTP_Flood/DoS-HTTP_Flood1.pcap.csv",
+    "label": "DoS-HTTP_Flood",
+    "rows": 31175
+  },
+  {
+    "source_file": "DoS-SYN_Flood/DoS-SYN_Flood3.pcap.csv",
+    "label": "DoS-SYN_Flood",
+    "rows": 257402
+  },
+  {
+    "source_file": "DoS-SYN_Flood/DoS-SYN_Flood4.pcap.csv",
+    "label": "DoS-SYN_Flood",
+    "rows": 258219
+  },
+  {
+    "source_file": "DoS-SYN_Flood/DoS-SYN_Flood5.pcap.csv",
+    "label": "DoS-SYN_Flood",
+    "rows": 265519
+  },
+  {
+    "source_file": "DoS-SYN_Flood/DoS-SYN_Flood6.pcap.csv",
+    "label": "DoS-SYN_Flood",
+    "rows": 262979
+  },
+  {
+    "source_file": "DoS-SYN_Flood/DoS-SYN_Flood7.pcap.csv",
+    "label": "DoS-SYN_Flood",
+    "rows": 205930
+  },
+  {
+    "source_file": "DoS-TCP_Flood/DoS-TCP_Flood.pcap.csv",
+    "label": "DoS-TCP_Flood",
+    "rows": 260129
+  },
+  {
+    "source_file": "DoS-TCP_Flood/DoS-TCP_Flood10.pcap.csv",
+    "label": "DoS-TCP_Flood",
+    "rows": 83023
+  },
+  {
+    "source_file": "DoS-TCP_Flood/DoS-TCP_Flood1.pcap.csv",
+    "label": "DoS-TCP_Flood",
+    "rows": 246026
+  },
+  {
+    "source_file": "DoS-TCP_Flood/DoS-TCP_Flood2.pcap.csv",
+    "label": "DoS-TCP_Flood",
+    "rows": 263675
+  },
+  {
+    "source_file": "DoS-TCP_Flood/DoS-TCP_Flood3.pcap.csv",
+    "label": "DoS-TCP_Flood",
+    "rows": 266238
+  },
+  {
+    "source_file": "DoS-TCP_Flood/DoS-TCP_Flood4.pcap.csv",
+    "label": "DoS-TCP_Flood",
+    "rows": 265480
+  },
+  {
+    "source_file": "DoS-TCP_Flood/DoS-TCP_Flood5.pcap.csv",
+    "label": "DoS-TCP_Flood",
+    "rows": 266316
+  },
+  {
+    "source_file": "DoS-TCP_Flood/DoS-TCP_Flood6.pcap.csv",
+    "label": "DoS-TCP_Flood",
+    "rows": 261903
+  },
+  {
+    "source_file": "DoS-TCP_Flood/DoS-TCP_Flood8.pcap.csv",
+    "label": "DoS-TCP_Flood",
+    "rows": 259664
+  },
+  {
+    "source_file": "DoS-TCP_Flood/DoS-TCP_Flood9.pcap.csv",
+    "label": "DoS-TCP_Flood",
+    "rows": 233647
+  },
+  {
+    "source_file": "DoS-UDP_Flood/DoS-UDP_Flood.pcap.csv",
+    "label": "DoS-UDP_Flood",
+    "rows": 166838
+  },
+  {
+    "source_file": "DoS-UDP_Flood/DoS-UDP_Flood10.pcap.csv",
+    "label": "DoS-UDP_Flood",
+    "rows": 262163
+  },
+  {
+    "source_file": "DoS-TCP_Flood/DoS-TCP_Flood7.pcap.csv",
+    "label": "DoS-TCP_Flood",
+    "rows": 265329
+  },
+  {
+    "source_file": "DoS-UDP_Flood/DoS-UDP_Flood1.pcap.csv",
+    "label": "DoS-UDP_Flood",
+    "rows": 141854
+  },
+  {
+    "source_file": "DoS-UDP_Flood/DoS-UDP_Flood11.pcap.csv",
+    "label": "DoS-UDP_Flood",
+    "rows": 253306
+  },
+  {
+    "source_file": "DoS-UDP_Flood/DoS-UDP_Flood12.pcap.csv",
+    "label": "DoS-UDP_Flood",
+    "rows": 247718
+  },
+  {
+    "source_file": "DoS-UDP_Flood/DoS-UDP_Flood13.pcap.csv",
+    "label": "DoS-UDP_Flood",
+    "rows": 261752
+  },
+  {
+    "source_file": "DoS-UDP_Flood/DoS-UDP_Flood14.pcap.csv",
+    "label": "DoS-UDP_Flood",
+    "rows": 255526
+  },
+  {
+    "source_file": "DoS-UDP_Flood/DoS-UDP_Flood15.pcap.csv",
+    "label": "DoS-UDP_Flood",
+    "rows": 265157
+  },
+  {
+    "source_file": "DoS-UDP_Flood/DoS-UDP_Flood16.pcap.csv",
+    "label": "DoS-UDP_Flood",
+    "rows": 180914
+  },
+  {
+    "source_file": "DoS-UDP_Flood/DoS-UDP_Flood2.pcap.csv",
+    "label": "DoS-UDP_Flood",
+    "rows": 102879
+  },
+  {
+    "source_file": "DoS-UDP_Flood/DoS-UDP_Flood3.pcap.csv",
+    "label": "DoS-UDP_Flood",
+    "rows": 108557
+  },
+  {
+    "source_file": "DoS-UDP_Flood/DoS-UDP_Flood4.pcap.csv",
+    "label": "DoS-UDP_Flood",
+    "rows": 131975
+  },
+  {
+    "source_file": "DoS-UDP_Flood/DoS-UDP_Flood6.pcap.csv",
+    "label": "DoS-UDP_Flood",
+    "rows": 117839
+  },
+  {
+    "source_file": "DoS-UDP_Flood/DoS-UDP_Flood5.pcap.csv",
+    "label": "DoS-UDP_Flood",
+    "rows": 114208
+  },
+  {
+    "source_file": "DoS-UDP_Flood/DoS-UDP_Flood9.pcap.csv",
+    "label": "DoS-UDP_Flood",
+    "rows": 125551
+  },
+  {
+    "source_file": "DoS-UDP_Flood/DoS-UDP_Flood7.pcap.csv",
+    "label": "DoS-UDP_Flood",
+    "rows": 175919
+  },
+  {
+    "source_file": "DoS-UDP_Flood/DoS-UDP_Flood8.pcap.csv",
+    "label": "DoS-UDP_Flood",
+    "rows": 160834
+  },
+  {
+    "source_file": "MITM-ArpSpoofing/MITM-ArpSpoofing.pcap.csv",
+    "label": "MITM-ArpSpoofing",
+    "rows": 247706
+  },
+  {
+    "source_file": "MITM-ArpSpoofing/MITM-ArpSpoofing1.pcap.csv",
+    "label": "MITM-ArpSpoofing",
+    "rows": 59854
+  },
+  {
+    "source_file": "Mirai-greeth_flood/Mirai-greeth_flood.pcap.csv",
+    "label": "Mirai-greeth_flood",
+    "rows": 33597
+  },
+  {
+    "source_file": "Mirai-greeth_flood/Mirai-greeth_flood1.pcap.csv",
+    "label": "Mirai-greeth_flood",
+    "rows": 34113
+  },
+  {
+    "source_file": "Mirai-greeth_flood/Mirai-greeth_flood10.pcap.csv",
+    "label": "Mirai-greeth_flood",
+    "rows": 34499
+  },
+  {
+    "source_file": "Mirai-greeth_flood/Mirai-greeth_flood11.pcap.csv",
+    "label": "Mirai-greeth_flood",
+    "rows": 34551
+  },
+  {
+    "source_file": "Mirai-greeth_flood/Mirai-greeth_flood12.pcap.csv",
+    "label": "Mirai-greeth_flood",
+    "rows": 34240
+  },
+  {
+    "source_file": "Mirai-greeth_flood/Mirai-greeth_flood13.pcap.csv",
+    "label": "Mirai-greeth_flood",
+    "rows": 34451
+  },
+  {
+    "source_file": "Mirai-greeth_flood/Mirai-greeth_flood16.pcap.csv",
+    "label": "Mirai-greeth_flood",
+    "rows": 34081
+  },
+  {
+    "source_file": "Mirai-greeth_flood/Mirai-greeth_flood18.pcap.csv",
+    "label": "Mirai-greeth_flood",
+    "rows": 34101
+  },
+  {
+    "source_file": "Mirai-greeth_flood/Mirai-greeth_flood19.pcap.csv",
+    "label": "Mirai-greeth_flood",
+    "rows": 34136
+  },
+  {
+    "source_file": "Mirai-greeth_flood/Mirai-greeth_flood14.pcap.csv",
+    "label": "Mirai-greeth_flood",
+    "rows": 34058
+  },
+  {
+    "source_file": "Mirai-greeth_flood/Mirai-greeth_flood15.pcap.csv",
+    "label": "Mirai-greeth_flood",
+    "rows": 34137
+  },
+  {
+    "source_file": "Mirai-greeth_flood/Mirai-greeth_flood17.pcap.csv",
+    "label": "Mirai-greeth_flood",
+    "rows": 34054
+  },
+  {
+    "source_file": "Mirai-greeth_flood/Mirai-greeth_flood2.pcap.csv",
+    "label": "Mirai-greeth_flood",
+    "rows": 34054
+  },
+  {
+    "source_file": "Mirai-greeth_flood/Mirai-greeth_flood20.pcap.csv",
+    "label": "Mirai-greeth_flood",
+    "rows": 34235
+  },
+  {
+    "source_file": "Mirai-greeth_flood/Mirai-greeth_flood21.pcap.csv",
+    "label": "Mirai-greeth_flood",
+    "rows": 34752
+  },
+  {
+    "source_file": "Mirai-greeth_flood/Mirai-greeth_flood23.pcap.csv",
+    "label": "Mirai-greeth_flood",
+    "rows": 34493
+  },
+  {
+    "source_file": "Mirai-greeth_flood/Mirai-greeth_flood22.pcap.csv",
+    "label": "Mirai-greeth_flood",
+    "rows": 34247
+  },
+  {
+    "source_file": "Mirai-greeth_flood/Mirai-greeth_flood24.pcap.csv",
+    "label": "Mirai-greeth_flood",
+    "rows": 34071
+  },
+  {
+    "source_file": "Mirai-greeth_flood/Mirai-greeth_flood25.pcap.csv",
+    "label": "Mirai-greeth_flood",
+    "rows": 34080
+  },
+  {
+    "source_file": "Mirai-greeth_flood/Mirai-greeth_flood26.pcap.csv",
+    "label": "Mirai-greeth_flood",
+    "rows": 34518
+  },
+  {
+    "source_file": "Mirai-greeth_flood/Mirai-greeth_flood27.pcap.csv",
+    "label": "Mirai-greeth_flood",
+    "rows": 34201
+  },
+  {
+    "source_file": "Mirai-greeth_flood/Mirai-greeth_flood28.pcap.csv",
+    "label": "Mirai-greeth_flood",
+    "rows": 33979
+  },
+  {
+    "source_file": "Mirai-greeth_flood/Mirai-greeth_flood5.pcap.csv",
+    "label": "Mirai-greeth_flood",
+    "rows": 34016
+  },
+  {
+    "source_file": "Mirai-greeth_flood/Mirai-greeth_flood8.pcap.csv",
+    "label": "Mirai-greeth_flood",
+    "rows": 34067
+  },
+  {
+    "source_file": "Mirai-greeth_flood/Mirai-greeth_flood9.pcap.csv",
+    "label": "Mirai-greeth_flood",
+    "rows": 34680
+  },
+  {
+    "source_file": "Mirai-greeth_flood/Mirai-greeth_flood3.pcap.csv",
+    "label": "Mirai-greeth_flood",
+    "rows": 34066
+  },
+  {
+    "source_file": "Mirai-greeth_flood/Mirai-greeth_flood4.pcap.csv",
+    "label": "Mirai-greeth_flood",
+    "rows": 34025
+  },
+  {
+    "source_file": "Mirai-greeth_flood/Mirai-greeth_flood6.pcap.csv",
+    "label": "Mirai-greeth_flood",
+    "rows": 34146
+  },
+  {
+    "source_file": "Mirai-greeth_flood/Mirai-greeth_flood7.pcap.csv",
+    "label": "Mirai-greeth_flood",
+    "rows": 34186
+  },
+  {
+    "source_file": "Mirai-greip_flood/Mirai-greip_flood1.pcap.csv",
+    "label": "Mirai-greip_flood",
+    "rows": 35128
+  },
+  {
+    "source_file": "Mirai-greip_flood/Mirai-greip_flood10.pcap.csv",
+    "label": "Mirai-greip_flood",
+    "rows": 35292
+  },
+  {
+    "source_file": "Mirai-greip_flood/Mirai-greip_flood11.pcap.csv",
+    "label": "Mirai-greip_flood",
+    "rows": 35019
+  },
+  {
+    "source_file": "Mirai-greip_flood/Mirai-greip_flood12.pcap.csv",
+    "label": "Mirai-greip_flood",
+    "rows": 35339
+  },
+  {
+    "source_file": "Mirai-greip_flood/Mirai-greip_flood13.pcap.csv",
+    "label": "Mirai-greip_flood",
+    "rows": 35251
+  },
+  {
+    "source_file": "Mirai-greip_flood/Mirai-greip_flood16.pcap.csv",
+    "label": "Mirai-greip_flood",
+    "rows": 34920
+  },
+  {
+    "source_file": "Mirai-greip_flood/Mirai-greip_flood17.pcap.csv",
+    "label": "Mirai-greip_flood",
+    "rows": 35948
+  },
+  {
+    "source_file": "Mirai-greip_flood/Mirai-greip_flood2.pcap.csv",
+    "label": "Mirai-greip_flood",
+    "rows": 34846
+  },
+  {
+    "source_file": "Mirai-greip_flood/Mirai-greip_flood21.pcap.csv",
+    "label": "Mirai-greip_flood",
+    "rows": 11991
+  },
+  {
+    "source_file": "Mirai-greip_flood/Mirai-greip_flood.pcap.csv",
+    "label": "Mirai-greip_flood",
+    "rows": 35073
+  },
+  {
+    "source_file": "Mirai-greip_flood/Mirai-greip_flood14.pcap.csv",
+    "label": "Mirai-greip_flood",
+    "rows": 35098
+  },
+  {
+    "source_file": "Mirai-greip_flood/Mirai-greip_flood15.pcap.csv",
+    "label": "Mirai-greip_flood",
+    "rows": 35105
+  },
+  {
+    "source_file": "Mirai-greip_flood/Mirai-greip_flood18.pcap.csv",
+    "label": "Mirai-greip_flood",
+    "rows": 33982
+  },
+  {
+    "source_file": "Mirai-greip_flood/Mirai-greip_flood20.pcap.csv",
+    "label": "Mirai-greip_flood",
+    "rows": 35089
+  },
+  {
+    "source_file": "Mirai-greip_flood/Mirai-greip_flood3.pcap.csv",
+    "label": "Mirai-greip_flood",
+    "rows": 35168
+  },
+  {
+    "source_file": "Mirai-greip_flood/Mirai-greip_flood4.pcap.csv",
+    "label": "Mirai-greip_flood",
+    "rows": 35784
+  },
+  {
+    "source_file": "Mirai-greip_flood/Mirai-greip_flood7.pcap.csv",
+    "label": "Mirai-greip_flood",
+    "rows": 35462
+  },
+  {
+    "source_file": "Mirai-greip_flood/Mirai-greip_flood9.pcap.csv",
+    "label": "Mirai-greip_flood",
+    "rows": 35044
+  },
+  {
+    "source_file": "Mirai-udpplain/Mirai-udpplain.pcap.csv",
+    "label": "Mirai-udpplain",
+    "rows": 36481
+  },
+  {
+    "source_file": "Mirai-udpplain/Mirai-udpplain1.pcap.csv",
+    "label": "Mirai-udpplain",
+    "rows": 36431
+  },
+  {
+    "source_file": "Mirai-udpplain/Mirai-udpplain13.pcap.csv",
+    "label": "Mirai-udpplain",
+    "rows": 36408
+  },
+  {
+    "source_file": "Mirai-udpplain/Mirai-udpplain17.pcap.csv",
+    "label": "Mirai-udpplain",
+    "rows": 36443
+  },
+  {
+    "source_file": "Mirai-greip_flood/Mirai-greip_flood19.pcap.csv",
+    "label": "Mirai-greip_flood",
+    "rows": 34844
+  },
+  {
+    "source_file": "Mirai-greip_flood/Mirai-greip_flood5.pcap.csv",
+    "label": "Mirai-greip_flood",
+    "rows": 35456
+  },
+  {
+    "source_file": "Mirai-greip_flood/Mirai-greip_flood6.pcap.csv",
+    "label": "Mirai-greip_flood",
+    "rows": 36052
+  },
+  {
+    "source_file": "Mirai-greip_flood/Mirai-greip_flood8.pcap.csv",
+    "label": "Mirai-greip_flood",
+    "rows": 35755
+  },
+  {
+    "source_file": "Mirai-udpplain/Mirai-udpplain10.pcap.csv",
+    "label": "Mirai-udpplain",
+    "rows": 36603
+  },
+  {
+    "source_file": "Mirai-udpplain/Mirai-udpplain11.pcap.csv",
+    "label": "Mirai-udpplain",
+    "rows": 36272
+  },
+  {
+    "source_file": "Mirai-udpplain/Mirai-udpplain12.pcap.csv",
+    "label": "Mirai-udpplain",
+    "rows": 36270
+  },
+  {
+    "source_file": "Mirai-udpplain/Mirai-udpplain14.pcap.csv",
+    "label": "Mirai-udpplain",
+    "rows": 36346
+  },
+  {
+    "source_file": "Mirai-udpplain/Mirai-udpplain15.pcap.csv",
+    "label": "Mirai-udpplain",
+    "rows": 36329
+  },
+  {
+    "source_file": "Mirai-udpplain/Mirai-udpplain16.pcap.csv",
+    "label": "Mirai-udpplain",
+    "rows": 36333
+  },
+  {
+    "source_file": "Mirai-udpplain/Mirai-udpplain19.pcap.csv",
+    "label": "Mirai-udpplain",
+    "rows": 36515
+  },
+  {
+    "source_file": "Mirai-udpplain/Mirai-udpplain20.pcap.csv",
+    "label": "Mirai-udpplain",
+    "rows": 36305
+  },
+  {
+    "source_file": "Mirai-udpplain/Mirai-udpplain22.pcap.csv",
+    "label": "Mirai-udpplain",
+    "rows": 36611
+  },
+  {
+    "source_file": "Mirai-udpplain/Mirai-udpplain23.pcap.csv",
+    "label": "Mirai-udpplain",
+    "rows": 36785
+  },
+  {
+    "source_file": "Mirai-udpplain/Mirai-udpplain24.pcap.csv",
+    "label": "Mirai-udpplain",
+    "rows": 15090
+  },
+  {
+    "source_file": "Mirai-udpplain/Mirai-udpplain7.pcap.csv",
+    "label": "Mirai-udpplain",
+    "rows": 36573
+  },
+  {
+    "source_file": "Mirai-udpplain/Mirai-udpplain18.pcap.csv",
+    "label": "Mirai-udpplain",
+    "rows": 36410
+  },
+  {
+    "source_file": "Mirai-udpplain/Mirai-udpplain2.pcap.csv",
+    "label": "Mirai-udpplain",
+    "rows": 36214
+  },
+  {
+    "source_file": "Mirai-udpplain/Mirai-udpplain21.pcap.csv",
+    "label": "Mirai-udpplain",
+    "rows": 36469
+  },
+  {
+    "source_file": "Mirai-udpplain/Mirai-udpplain3.pcap.csv",
+    "label": "Mirai-udpplain",
+    "rows": 36699
+  },
+  {
+    "source_file": "Mirai-udpplain/Mirai-udpplain5.pcap.csv",
+    "label": "Mirai-udpplain",
+    "rows": 36503
+  },
+  {
+    "source_file": "Mirai-udpplain/Mirai-udpplain6.pcap.csv",
+    "label": "Mirai-udpplain",
+    "rows": 36503
+  },
+  {
+    "source_file": "Mirai-udpplain/Mirai-udpplain8.pcap.csv",
+    "label": "Mirai-udpplain",
+    "rows": 36679
+  },
+  {
+    "source_file": "Mirai-udpplain/Mirai-udpplain9.pcap.csv",
+    "label": "Mirai-udpplain",
+    "rows": 36987
+  },
+  {
+    "source_file": "Recon-HostDiscovery/Recon-HostDiscovery.pcap.csv",
+    "label": "Recon-HostDiscovery",
+    "rows": 134378
+  },
+  {
+    "source_file": "Recon-OSScan/Recon-OSScan.pcap.csv",
+    "label": "Recon-OSScan",
+    "rows": 98259
+  },
+  {
+    "source_file": "SqlInjection/SqlInjection.pcap.csv",
+    "label": "SqlInjection",
+    "rows": 5245
+  },
+  {
+    "source_file": "XSS/XSS.pcap.csv",
+    "label": "XSS",
+    "rows": 3846
+  },
+  {
+    "source_file": "Mirai-udpplain/Mirai-udpplain4.pcap.csv",
+    "label": "Mirai-udpplain",
+    "rows": 36315
+  },
+  {
+    "source_file": "Recon-PingSweep/Recon-PingSweep.pcap.csv",
+    "label": "Recon-PingSweep",
+    "rows": 2262
+  },
+  {
+    "source_file": "Recon-PortScan/Recon-PortScan.pcap.csv",
+    "label": "Recon-PortScan",
+    "rows": 82284
+  },
+  {
+    "source_file": "Uploading_Attack/Uploading_Attack.pcap.csv",
+    "label": "Uploading_Attack",
+    "rows": 1252
+  },
+  {
+    "source_file": "VulnerabilityScan/VulnerabilityScan.pcap.csv",
+    "label": "VulnerabilityScan",
+    "rows": 373351
+  }
+]

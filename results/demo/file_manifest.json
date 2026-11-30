@@ -1,0 +1,142 @@
+[
+  {
+    "path": "classification_metrics.csv",
+    "bytes": 1154,
+    "sha256": "de5447cdf95d6bef00de2952c6ec93e2ab784b4094db0781daa83967586d718a"
+  },
+  {
+    "path": "config.json",
+    "bytes": 396,
+    "sha256": "3d5ca2b22ce3194a01f1069a2534ceef8d8d6cdac4fa23f0218dd8cf1e9b1006"
+  },
+  {
+    "path": "feature_schema.json",
+    "bytes": 326,
+    "sha256": "c48375c2dd97f8c10f358f9c6b53e6853f8ec626a3e9fc59e9c3a188231d964b"
+  },
+  {
+    "path": "figures/classification_curves.png",
+    "bytes": 60163,
+    "sha256": "f3d68857f54193c8f8710a02c93339be56efe7ab4bc1f1ec58ba1853c67d5d9a"
+  },
+  {
+    "path": "figures/confusion_matrix.png",
+    "bytes": 36763,
+    "sha256": "23b61b84d564c30aff13a98650d580c5b75eb99a5a7a9e3fe1a5802d9f815790"
+  },
+  {
+    "path": "figures/global_shap.png",
+    "bytes": 69414,
+    "sha256": "84aeff556e116c870e87bee3e0d5ce0c8beeab4afff402a8cc29b8b988262999"
+  },
+  {
+    "path": "figures/monitor_comparison.png",
+    "bytes": 87478,
+    "sha256": "04652ed91e19eb8c9837bba12f5518051ca754be7be9e597a89d60520ef7c1ef"
+  },
+  {
+    "path": "figures/risk_windows.png",
+    "bytes": 84828,
+    "sha256": "8a080ef32146fbd606eab4acf0d39a21f7ca42eeeb303e9fe18ca8e2de7415d6"
+  },
+  {
+    "path": "global_importance.csv",
+    "bytes": 438,
+    "sha256": "84e7f425ba8835971e78e630485dc8b02eb3ddcde28d478044a7a3f4aa6fb550"
+  },
+  {
+    "path": "model_bundle.joblib",
+    "bytes": 774163,
+    "sha256": "62c09ad10e785f09ba13b67b6deed3390f997da2ae73eb0a9d172d1af1fc3866"
+  },
+  {
+    "path": "monitor_comparison.csv",
+    "bytes": 2900,
+    "sha256": "5eba0749fdf2e6122e9277836c706c7ec0b7aff5c9f2c21440309fe3618b9f30"
+  },
+  {
+    "path": "paired_comparisons.csv",
+    "bytes": 2486,
+    "sha256": "913e2eaee0b63f537b653fe94c070beb3ed1bed3ff5cb42e6eb6e06b1f92747d"
+  },
+  {
+    "path": "partition_assignments.parquet",
+    "bytes": 271080,
+    "sha256": "8484eec35debeb1b4caf15e615ec80c186bd0628d86467f5cffd89cf98b05ffe"
+  },
+  {
+    "path": "reference_distributions.npz",
+    "bytes": 292052,
+    "sha256": "41bf4c48d686c806cad25801b8ebf3015899461805615bb25c3c2d92a20a957c"
+  },
+  {
+    "path": "summary.json",
+    "bytes": 35480,
+    "sha256": "6b30cf7f35d9d1b3b85d205f888dd271af145e9f0924035890a2bb5c0b3f56dc"
+  },
+  {
+    "path": "test_known_explanations.npz",
+    "bytes": 592628,
+    "sha256": "12ecce41e22d164d4d886376677905ea7394d1ecb2b6705d3eef894e332626b3"
+  },
+  {
+    "path": "test_known_predictions.parquet",
+    "bytes": 1064942,
+    "sha256": "764317a361e1d44b8b38574689cd130f33ee72b9205410c1290b8baee0b53c18"
+  },
+  {
+    "path": "test_known_windows.csv",
+    "bytes": 37651,
+    "sha256": "d82595c594a2d1c87e9d29f913b6b4a9043d77287bf8d627969e0ea7404957a3"
+  },
+  {
+    "path": "test_mixture_explanations.npz",
+    "bytes": 592633,
+    "sha256": "052c8996b8329a68b25aa12ffb4283ac8d12880db491c0c720d04aeaea0f8e74"
+  },
+  {
+    "path": "test_mixture_predictions.parquet",
+    "bytes": 1061192,
+    "sha256": "472e51c6c56eed3e5b40aeeef4b7b184a2f79be18bcb1284269a79e30ac78b68"
+  },
+  {
+    "path": "test_mixture_windows.csv",
+    "bytes": 38092,
+    "sha256": "f3ea811298faae542bf89c3b62a575abfddbbd76333a6d6e62dccae8254c6442"
+  },
+  {
+    "path": "test_shift_explanations.npz",
+    "bytes": 592633,
+    "sha256": "2fb25bee50ecc3bec78b8491a291d87e90bc5562df52251f6c7cfaf9f87d7f8a"
+  },
+  {
+    "path": "test_shift_predictions.parquet",
+    "bytes": 1052569,
+    "sha256": "74e76933fb2444e0f77dea1d77a9877f3328bbbf8e4105f0aa7530cbd9fb302b"
+  },
+  {
+    "path": "test_shift_windows.csv",
+    "bytes": 39844,
+    "sha256": "42cc018aa4f6488723b6ff4ed1eabcf7e8ecd36d6ffca5f25af2f6bab53dc025"
+  },
+  {
+    "path": "test_unseen_explanations.npz",
+    "bytes": 593092,
+    "sha256": "14158bbd2ad47cfe09aad89e6fcaaed225bb85ed902819dce9a93f96c21f6051"
+  },
+  {
+    "path": "test_unseen_predictions.parquet",
+    "bytes": 1064564,
+    "sha256": "59dae5d6fa6aa7173cd59ebe11e0bd639a39c541ba600797516b43e36e10addf"
+  },
+  {
+    "path": "test_unseen_windows.csv",
+    "bytes": 38498,
+    "sha256": "9a887dce512e9d6e9805b4d30958a83929ff7691fcf2d110ace849e66b1e87c4"
+  },
+  {
+    "path": "xgboost_model.json",
+    "bytes": 170207,
+    "sha256": "f493469307feef4ddf9308d3e047a6f9bfbb9252f00efd16f94fcb32cb647a77"
+  }
+]

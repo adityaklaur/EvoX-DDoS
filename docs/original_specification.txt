@@ -1,0 +1,970 @@
+# **EvoX-DDoS — Complete Project Description and Technical Specification**
+
+Research + Machine Learning + Cybersecurity
+
+**Full project title:** EvoX-DDoS: An Explainable, Uncertainty-Aware Framework for DDoS Detection and Model Reliability Monitoring Using Class-Conditioned Residual Explanation Drift
+
+**Project type:** Machine Learning, Cybersecurity, Explainable Artificial Intelligence (XAI), and Research-Oriented Software Development.
+
+The project is not just a DDoS attack detector. It is a system designed to **detect attacks and continuously evaluate whether the AI model making those predictions remains reliable**.
+
+The key research component is our proposed **Class-Conditioned Residual Explanation Drift (CCRED)** algorithm.
+
+Below is a complete project specification suitable for sharing with Claude for implementation.
+
+## **1. Overall project architecture**
+
+EVOX-DDOS — END-TO-END SYSTEM FLOW
+
+**Network Traffic Data**
+
+CIC-DDoS2019 / CICIoT2023 / compatible network flows
+
+**Data Preprocessing**
+
+Cleaning • Features • Validation • Leakage-safe splits
+
+**XGBoost DDoS Classifier**
+
+Benign / DDoS + prediction probability
+
+Conformal
+
+Uncertainty U
+
+OOD
+
+Novelty N
+
+SHAP + CCRED
+
+Residual Drift E
+
+**Calibrated Joint Trust / Risk Score**
+
+\\(R_t=g(U_t,N_t,E_t^{\mathrm{res}})\\)
+
+Normal
+
+Warning
+
+Escalate
+
+**Interactive Dashboard + Logs + Results**
+
+Predictions • Risk monitoring • SHAP plots • Alerts
+
+## **2. Full project description for Claude**
+
+The following is a self-contained technical description, including the functional requirements, algorithms, experimental protocol, software architecture, and expected output.
+
+# EvoX-DDoS: Complete Project Description
+
+## 1. Project Introduction
+
+EvoX-DDoS is a research-oriented machine learning framework that combines Distributed Denial of Service (DDoS) attack detection with explainable artificial intelligence, uncertainty estimation, out-of-distribution detection, and model reliability monitoring.
+
+Traditional machine-learning-based intrusion detection systems classify network traffic as normal or malicious. However, even highly accurate models may become unreliable when network conditions change, unseen attacks emerge, or the statistical characteristics of traffic differ from the original training dataset.
+
+A model can produce a highly confident prediction despite being incorrect.
+
+The EvoX-DDoS project addresses this limitation by building a machine learning system that not only detects DDoS attacks but also estimates whether its predictions and decision patterns remain trustworthy.
+
+The system uses XGBoost as its primary classification algorithm and introduces a monitoring architecture consisting of conformal prediction, OOD novelty estimation, SHAP explanation analysis, and a proposed residual explanation-drift algorithm.
+
+The proposed research contribution is called **Class-Conditioned Residual Explanation Drift (CCRED)**.
+
+CCRED investigates whether monitoring changes in residual SHAP explanations provides additional information about model deterioration beyond conventional uncertainty and novelty monitoring.
+
+A calibrated fusion mechanism combines these monitoring signals into a Joint Trust Score, allowing the system to generate warnings or escalation recommendations.
+
+The complete project includes a functioning Python implementation, dataset preprocessing pipeline, trained classifier, monitoring algorithms, experimental evaluation, visualization dashboard, and accompanying research manuscript.
+
+## 2. Problem Statement
+
+Distributed Denial of Service attacks attempt to disrupt the availability of networks, servers, applications, or services by overwhelming their resources with excessive malicious traffic.
+
+Machine learning models are widely investigated for identifying suspicious traffic patterns. However, these models often assume that deployment traffic will resemble their training data.
+
+This assumption can fail because of:
+
+- Previously unseen DDoS attack families.
+- Changes in traffic volume and flow characteristics.
+- New network configurations and applications.
+- Changes in the proportion of benign and malicious traffic.
+- Differences between network environments.
+- Data distribution shift and concept drift.
+- Incorrect predictions made with high model confidence.
+
+Conventional classification systems generally report a predicted label and a probability score. They do not necessarily provide a comprehensive mechanism for determining whether the classifier itself is experiencing reliability problems.
+
+Existing monitoring methods address parts of this issue through uncertainty estimation, distribution shift detection, novelty detection, and feature-attribution analysis.
+
+Nevertheless, these signals may be redundant or may respond to changes that do not genuinely damage classification performance.
+
+The central research problem is:
+
+**Can class-conditioned residual explanation drift provide useful additional information for detecting model degradation when uncertainty, novelty, and conventional explanation shift are already monitored?**
+
+## 3. Main Project Objectives
+
+The system has six primary objectives.
+
+**Objective 1 — Reliable DDoS classification**
+
+Develop a reproducible binary classifier using XGBoost that distinguishes benign traffic from DDoS attack traffic.
+
+**Objective 2 — Prediction uncertainty monitoring**
+
+Measure uncertainty using conformal prediction and identify observations for which classification reliability may be questionable.
+
+**Objective 3 — Unfamiliar traffic detection**
+
+Identify out-of-distribution observations that differ significantly from the reference network traffic.
+
+**Objective 4 — Explainability and drift monitoring**
+
+Calculate SHAP feature-attribution vectors and monitor changes in the model's decision explanations.
+
+**Objective 5 — Proposed CCRED algorithm**
+
+Investigate class-conditioned explanation changes that remain after accounting for changes expected from uncertainty and novelty.
+
+**Objective 6 — Integrated trust monitoring**
+
+Combine uncertainty, novelty, and residual explanation drift into a calibrated monitoring score for early warnings and escalation recommendations.
+
+The research objective is to determine whether the integrated approach offers measurable advantages over existing monitoring techniques at matched false-alarm rates.
+
+## 4. Scope of the System
+
+EvoX-DDoS is primarily a network-flow classification and model-monitoring framework.
+
+Its input is structured network-flow feature data, normally supplied through CSV files or a compatible stream of preprocessed network-flow records.
+
+Its primary output consists of:
+
+1. Predicted class: Benign or DDoS.
+2. Predicted attack probability.
+3. Conformal uncertainty information.
+4. OOD novelty score.
+5. SHAP feature explanations.
+6. CCRED residual-drift score.
+7. Calibrated monitoring risk score.
+8. Warning or escalation status.
+9. Saved logs, reports, and visualizations.
+
+The framework is intended for offline experiments and simulated streaming analysis.
+
+Direct integration with a live packet-capture system, firewall, software-defined network controller, or intrusion prevention appliance is outside the minimum prototype scope.
+
+The system should not automatically block real production traffic without separate deployment and safety validation.
+
+## 5. Datasets
+
+### 5.1 CIC-DDoS2019 — Primary Dataset
+
+Source: [https://www.unb.ca/cic/datasets/ddos-2019.html](https://www.unb.ca/cic/datasets/ddos-2019.html)
+
+CIC-DDoS2019 is the primary dataset used for model training, validation, monitoring experiments, and attack-family evaluation.
+
+It contains labeled benign and DDoS network traffic with different attack categories.
+
+The dataset is suitable for evaluating whether models trained on selected attack families remain reliable when exposed to unfamiliar traffic.
+
+The preprocessing pipeline must preserve useful metadata such as source file, capture group, attack family, and timestamps where available.
+
+The primary machine-learning task is binary classification:
+
+- Benign traffic = 0.
+- DDoS attack traffic = 1.
+
+Original attack-family information must also be preserved separately for evaluation.
+
+### 5.2 CICIoT2023 — Secondary Dataset
+
+Source: [https://www.unb.ca/cic/datasets/iotdataset-2023.html](https://www.unb.ca/cic/datasets/iotdataset-2023.html)
+
+CICIoT2023 provides an independent network environment for investigating generalization to IoT traffic.
+
+The dataset contains 33 attacks organized into seven attack categories.
+
+For binary DDoS classification, select the appropriate benign and DDoS observations. Do not silently treat every other attack category as DDoS.
+
+Before cross-dataset inference, validate the compatibility of feature definitions, measurement units, data processing, and label mappings.
+
+If a reliable common feature representation cannot be established, report the limitation rather than presenting an invalid cross-dataset comparison.
+
+## 6. Data Preprocessing and Quality Control
+
+The preprocessing pipeline must:
+
+1. Read input CSV files efficiently.
+2. Standardize column names and data types.
+3. Identify missing, infinite, and invalid numeric values.
+4. Investigate duplicates and repeated observations.
+5. Remove identifiers that could introduce label leakage.
+6. Preserve the original attack-family labels as metadata.
+7. Map supported labels into the binary classification target.
+8. Separate metadata fields from predictive features.
+9. Apply consistent feature transformation.
+10. Save a reusable preprocessing pipeline.
+11. Produce dataset statistics and audit logs.
+
+Feature preprocessing must be fitted exclusively using training data whenever it involves learned parameters.
+
+The project must prevent training and test leakage.
+
+Where possible, use capture-aware or session-aware splitting rather than randomly mixing highly correlated network flows across partitions.
+
+Create separate logical partitions for:
+
+- Classifier training.
+- Model tuning and early stopping.
+- Conformal calibration.
+- Drift-reference estimation.
+- Fusion and alert-threshold validation.
+- Final testing.
+
+Additional grouping, cross-fitting, or nested validation may be required depending on the available independent data.
+
+Unseen attack-family experiments must exclude the held-out attack family from training and all tuning processes.
+
+## 7. XGBoost Classification Model
+
+XGBoost is the primary machine learning classifier.
+
+It receives a feature vector representing a network flow and produces a binary classification probability.
+
+Let:
+
+X = network-flow feature vector.
+
+The trained model computes:
+
+p = P(DDoS | X)
+
+The predicted class is determined using a threshold calibrated on development data.
+
+For example:
+
+- A lower probability may be classified as benign.
+- A higher probability may be classified as DDoS.
+
+The actual decision threshold should be chosen through validation rather than assumed to be universally optimal.
+
+XGBoost is selected because it performs effectively on tabular datasets, supports nonlinear feature interactions, and is compatible with efficient TreeSHAP explanations.
+
+The implementation must include:
+
+- Model training.
+- Hyperparameter configuration.
+- Validation.
+- Serialized model saving and loading.
+- Batch inference.
+- Prediction probability generation.
+- Classification reports.
+- Feature importance analysis.
+- Reproducibility through random seeds and version control.
+
+Classification should be evaluated using precision, recall, F1-score, PR-AUC, ROC-AUC, false-positive rate, and per-attack-family detection performance.
+
+Probability calibration should also be examined.
+
+High classification accuracy alone is not sufficient to establish the proposed research contribution.
+
+## 8. Conformal Prediction Module
+
+The conformal module estimates classification uncertainty.
+
+Rather than relying only on an ordinary model probability, conformal prediction uses a separate calibration dataset to construct prediction sets or conformity statistics.
+
+For a held-out calibration observation:
+
+s_i = 1 − p(y_i | x_i)
+
+where p(y_i | x_i) is the model-assigned probability of the true class.
+
+A calibrated quantile of the nonconformity scores is used to construct prediction sets for new observations.
+
+The module can return:
+
+- Prediction-set membership.
+- Prediction-set size.
+- Class-wise conformal p-values.
+- A defined uncertainty statistic derived from these quantities.
+
+The exact method and uncertainty score must be documented mathematically.
+
+Under the required exchangeability assumptions, conformal prediction can provide marginal coverage guarantees.
+
+These guarantees do not automatically remain valid during significant distribution shift.
+
+Therefore, the system must evaluate empirical coverage and uncertainty behavior under changed network conditions.
+
+The monitoring statistic from this module is denoted U.
+
+## 9. Out-of-Distribution Detection Module
+
+The OOD module measures how different an incoming network-flow observation is from the reference training environment.
+
+A model may be highly confident about an observation even when it falls outside the distribution of its training examples.
+
+The novelty detector provides a complementary signal.
+
+A practical first implementation uses k-nearest-neighbor distances in a validated feature representation.
+
+For each input record:
+
+1. Transform its features using the fitted preprocessing pipeline.
+2. Represent it in the defined novelty-detection space.
+3. Calculate its distance from reference observations.
+4. Convert the distance into a calibrated novelty statistic.
+5. Flag observations whose novelty scores exceed selected thresholds.
+
+The OOD score is denoted N.
+
+High novelty does not automatically mean that traffic is malicious or that the classifier has made an error.
+
+It indicates that the observation is unfamiliar relative to the reference distribution.
+
+The project should distinguish between OOD detection accuracy and actual classifier degradation.
+
+## 10. SHAP Explainability Module
+
+SHAP, or Shapley Additive Explanations, attributes a model prediction to the contributions of individual input features.
+
+For the XGBoost model, TreeSHAP is used to calculate explanation vectors.
+
+For each network-flow observation:
+
+φ(x) = [φ1, φ2, ..., φd]
+
+Each value represents a feature's contribution to the model output in the chosen explanation space.
+
+The project must use a consistent output scale, such as raw model margin, across reference and evaluation explanations.
+
+The SHAP module must provide:
+
+- Global feature importance.
+- Local explanations for selected predictions.
+- Summary plots.
+- Feature contribution plots.
+- Class-conditioned explanation distributions.
+- Comparison between current and reference explanations.
+
+Explanation drift occurs when the distribution or characteristics of SHAP explanations change.
+
+The system should implement a conventional SHAP drift baseline before implementing CCRED.
+
+An explanation shift does not necessarily imply reduced model accuracy.
+
+That distinction is central to the research design.
+
+## 11. Proposed CCRED Algorithm
+
+### 11.1 Full Name
+
+Class-Conditioned Residual Explanation Drift.
+
+### 11.2 Purpose
+
+The purpose of CCRED is to investigate whether unexpected explanation changes provide additional information about classifier degradation.
+
+Ordinary explanation-drift monitoring compares observed SHAP distributions against reference distributions.
+
+However, explanation changes may occur because of shifts in uncertainty, novelty, or predicted class composition.
+
+CCRED attempts to model expected explanation behavior under these conditions and inspect what remains unexplained.
+
+### 11.3 Mathematical Formulation
+
+Let:
+
+- φ(x) be the SHAP explanation vector.
+- U(x) be the uncertainty statistic.
+- N(x) be the OOD novelty statistic.
+- c be the predicted class.
+
+Estimate the conditional expected explanation:
+
+m_c(u,n) = E_ref[φ(X) | predicted class = c, U = u, N = n]
+
+This estimator is fitted using suitable reference data.
+
+For a new observation, calculate:
+
+r(x) = φ(x) − m_c(U(x), N(x))
+
+Here r(x) is the residual explanation vector.
+
+Residual drift is measured by comparing a recent collection of these residuals against the corresponding reference residual distribution.
+
+The proposed residual-drift score is:
+
+E_res = D(P_current(r | c), P_reference(r | c))
+
+where D is a prespecified statistical distance or discrepancy function.
+
+Possible initial choices include regularized Mahalanobis distance or a suitable distribution-level discrepancy statistic.
+
+The implementation must clearly distinguish per-observation residual anomaly scores from monitoring-window drift statistics.
+
+### 11.4 CCRED Processing Steps
+
+1. Generate XGBoost predictions.
+2. Calculate uncertainty scores.
+3. Calculate novelty scores.
+4. Calculate SHAP explanations.
+5. Identify the predicted class.
+6. Estimate the expected SHAP explanation conditional on class, uncertainty, and novelty.
+7. Subtract the expected explanation from the observed explanation.
+8. Compare current residual behavior against reference residual behavior.
+9. Generate a calibrated residual-drift score.
+10. Send this score to the fusion module.
+
+The estimator must not be fitted using final test observations.
+
+Where residual estimation may overfit the reference data, use suitable cross-fitting or another defensible out-of-sample reference estimation procedure.
+
+Class-conditional monitoring should also reduce sensitivity to benign changes in predicted class proportions, where the data supports that behavior.
+
+That benefit must be tested rather than assumed.
+
+### 11.5 Research Significance
+
+CCRED is intended to answer whether residual explanation monitoring provides information that cannot be adequately captured by uncertainty and novelty alone.
+
+Its originality and usefulness depend on rigorous comparisons with existing explanation-drift research.
+
+It is not sufficient simply to assign a new name to class-conditioned SHAP monitoring.
+
+## 12. Calibrated Joint Trust Score
+
+The Joint Trust Score combines three monitoring signals:
+
+U = Uncertainty.
+
+N = Novelty.
+
+E_res = Residual Explanation Drift.
+
+The fusion mechanism is:
+
+R = g(U, N, E_res)
+
+A simple baseline uses a normalized weighted combination:
+
+R = w1U + w2N + w3E_res
+
+All signals must be transformed onto appropriately comparable scales before fusion.
+
+A learned fusion method can also be evaluated if sufficient independent validation data exists.
+
+The fusion mechanism and thresholds must be determined using development or validation data, not final test data.
+
+For consistency, define R as a risk score:
+
+- Higher R indicates increased monitoring concern.
+- Lower R indicates relatively stable monitored behavior.
+
+The complementary trust score can be defined as:
+
+T = 1 − R
+
+if R has been appropriately normalized into the interval [0,1].
+
+The system should support three monitoring statuses:
+
+**Normal:** The monitored behavior remains within its calibrated operating range.
+
+**Warning:** Some evidence suggests an unfamiliar or potentially unreliable model state.
+
+**Escalate:** The monitoring risk exceeds a more severe threshold and further review is recommended.
+
+The prototype may also support abstention or rejection recommendations, but these must be distinguished from automatic production network blocking.
+
+## 13. End-to-End Prediction and Monitoring Workflow
+
+When a new network-flow record enters EvoX-DDoS, the following processing sequence occurs.
+
+Step 1: Validate the input schema.
+
+Step 2: Apply the saved preprocessing transformations.
+
+Step 3: Generate the XGBoost classification probability.
+
+Step 4: Determine the predicted class.
+
+Step 5: Calculate the conformal uncertainty information.
+
+Step 6: Calculate the OOD novelty score.
+
+Step 7: Calculate SHAP explanations.
+
+Step 8: Calculate expected class-conditioned explanations.
+
+Step 9: Calculate CCRED residual explanations and residual anomaly information.
+
+Step 10: Aggregate recent observations into monitoring windows.
+
+Step 11: Calculate window-level explanation drift and other monitoring signals.
+
+Step 12: Calculate the calibrated Joint Trust/Risk Score.
+
+Step 13: Determine Normal, Warning, or Escalate status.
+
+Step 14: Save all relevant results and timestamps.
+
+Step 15: Update the visualization dashboard.
+
+The system should keep the per-flow attack-classification result distinct from the window-level model-health result.
+
+A DDoS prediction is not necessarily a model reliability alert, and a model reliability alert is not necessarily a DDoS prediction.
+
+## 14. Experimental Research Design
+
+Seven experiments are proposed.
+
+### Experiment E1 — Known DDoS Detection
+
+Train and evaluate the XGBoost model on properly separated known attack families.
+
+Purpose:
+
+Evaluate basic classification performance and establish the primary machine-learning baseline.
+
+Metrics:
+
+Precision, recall, F1-score, PR-AUC, ROC-AUC, confusion matrix, and false-positive rate.
+
+### Experiment E2 — Unknown Attack Families
+
+Hold out one DDoS attack family from training and all calibration/tuning stages.
+
+Evaluate the trained system on that previously unseen family.
+
+Purpose:
+
+Determine whether unfamiliar attack traffic creates meaningful uncertainty, novelty, or residual explanation-drift signals.
+
+### Experiment E3 — Temporal or Capture Shift
+
+Evaluate model reliability across genuine capture or time-ordered traffic sequences where reliable ordering information is available.
+
+Purpose:
+
+Study whether monitoring statistics detect deterioration after changes in traffic conditions.
+
+Artificially concatenated files must not be presented as an authentic temporal progression.
+
+### Experiment E4 — Class-Mixture Shift
+
+Change the relative proportions of benign and DDoS examples in controlled evaluation scenarios.
+
+Purpose:
+
+Determine whether CCRED avoids unnecessary alerts associated with changing class proportions.
+
+### Experiment E5 — Cross-Dataset Validation
+
+Investigate transfer from CIC-DDoS2019 to suitable CICIoT2023 traffic.
+
+Purpose:
+
+Evaluate behavior in a different network environment.
+
+This experiment requires validated feature harmonization.
+
+### Experiment E6 — Ablation Study
+
+Compare individual modules and combinations.
+
+Required comparisons:
+
+- Uncertainty alone.
+- Novelty alone.
+- Conventional input-feature drift.
+- Raw SHAP drift.
+- Class-conditioned SHAP drift.
+- Uncertainty + novelty.
+- Uncertainty + novelty + ordinary SHAP drift.
+- CCRED alone.
+- Full CCRED Joint Trust Score.
+
+Purpose:
+
+Determine whether CCRED contributes measurable additional value.
+
+### Experiment E7 — Computational Efficiency
+
+Measure execution time, throughput, memory consumption, SHAP computation cost, and monitoring overhead.
+
+Purpose:
+
+Determine whether the proposed approach is practical for network-monitoring applications.
+
+## 15. Experimental Metrics and Statistical Validation
+
+The monitoring system should be evaluated using:
+
+- True degradation-event detection rate.
+- False-alarm rate.
+- Detection delay.
+- Early-warning lead time where meaningful.
+- High-confidence classification error capture.
+- Drift-detection precision and recall where appropriate.
+- Computational latency.
+- Memory usage.
+- Throughput.
+
+The key comparison must be performed at the same false-alarm budget across monitoring methods.
+
+An initial target may be 1% empirical false alarms on stable validation windows.
+
+The actual operating point and its unit must be stated explicitly.
+
+For temporal experiments, a degradation event must be defined objectively, for example as a sustained reduction in classification recall or increase in error rate.
+
+Ground-truth attack labels may be used retrospectively to identify and measure degradation events.
+
+However, the deployed monitor must operate without access to future labels or performance outcomes.
+
+Where sufficient independent scenarios are available, calculate confidence intervals for paired differences between methods.
+
+Repeated traffic flows from the same capture should not be treated as independent research replicates.
+
+Results must be recorded even when the proposed algorithm performs worse than competing methods.
+
+## 16. Dashboard Requirements
+
+The project should include an interactive dashboard, preferably built with Streamlit.
+
+The dashboard should have the following functional pages.
+
+### Overview Dashboard
+
+Display:
+
+- Total processed network flows.
+- Benign and DDoS prediction counts.
+- Current model status.
+- Current risk score.
+- Number of warnings and escalations.
+- Historical monitoring behavior.
+
+### Classification Results
+
+Display:
+
+- Prediction probabilities.
+- Predicted labels.
+- Confusion matrix when labels are available.
+- Precision, recall and F1-score.
+- ROC and precision-recall curves.
+
+### Uncertainty Monitoring
+
+Display:
+
+- Conformal prediction information.
+- Uncertainty-score distribution.
+- Calibration information.
+- Examples of uncertain observations.
+
+### OOD Detection
+
+Display:
+
+- Novelty-score distribution.
+- OOD thresholds.
+- Unfamiliar observation counts.
+- Novelty changes across monitoring windows.
+
+### SHAP Explainability
+
+Display:
+
+- Global feature importance.
+- Selected local explanations.
+- Explanation distribution comparisons.
+- Most influential features.
+
+### CCRED Monitoring
+
+Display:
+
+- Residual explanation scores.
+- Reference versus current residual behavior.
+- Class-conditioned drift.
+- CCRED alert indicators.
+
+### Joint Trust Monitoring
+
+Display:
+
+- Individual monitoring signals.
+- Fused risk score.
+- Monitoring thresholds.
+- Normal, warning and escalation status.
+- Historical alert timeline.
+
+### Experiment Results
+
+Display:
+
+- Baseline comparisons.
+- Ablation results.
+- False-alarm comparisons.
+- Detection delays.
+- Efficiency measurements.
+- Available confidence intervals.
+
+All charts must come from actual executed outputs or be explicitly identified as demonstrations.
+
+## 17. Software Architecture
+
+The implementation should use Python with modular components.
+
+Recommended technologies:
+
+- Python.
+- XGBoost.
+- Pandas and NumPy.
+- Scikit-learn.
+- SHAP.
+- SciPy.
+- Matplotlib.
+- Streamlit.
+- Pytest.
+- Joblib.
+- YAML configuration files.
+
+The repository should have separate modules for:
+
+- Dataset loading.
+- Dataset auditing.
+- Preprocessing.
+- Data splitting.
+- Classifier training.
+- Classification evaluation.
+- Conformal monitoring.
+- OOD monitoring.
+- SHAP explanations.
+- CCRED.
+- Joint Trust Score.
+- Threshold calibration.
+- Monitoring-window management.
+- Alerts.
+- Experiment execution.
+- Visualization.
+- Automated testing.
+
+The complete system must be executable through documented terminal commands.
+
+It should support an offline demonstration mode even when the original large datasets are not available.
+
+## 18. Reproducibility Requirements
+
+The project must maintain:
+
+- Pinned dependency versions.
+- Recorded random seeds.
+- Hardware and Python environment information.
+- Dataset source and version information.
+- Dataset file hashes or manifests.
+- Preprocessing configuration.
+- Partition assignments.
+- Trained-model artifacts.
+- Monitoring calibration artifacts.
+- Experiment configurations.
+- Saved numerical results.
+- Reproducible plots.
+- Automated tests.
+
+A user should be able to install the required dependencies, provide the supported datasets, and rerun the documented experimental pipeline.
+
+Any experiment that cannot be reproduced because required data or code is unavailable must be described accurately.
+
+## 19. Research Paper Requirements
+
+The companion research paper should present the technical system and scientifically evaluate the proposed monitoring algorithm.
+
+Suggested title:
+
+**EvoX-DDoS: Class-Conditioned Residual Explanation Drift for Reliability Monitoring of DDoS Classifiers**
+
+The manuscript should contain:
+
+1. Abstract.
+2. Introduction.
+3. Research Problem and Motivation.
+4. Related Work.
+5. Research Gap and Contributions.
+6. Proposed System Architecture.
+7. XGBoost Classification Method.
+8. Conformal Uncertainty Monitoring.
+9. OOD Detection.
+10. SHAP Explanation Monitoring.
+11. Proposed CCRED Algorithm.
+12. Joint Trust Score.
+13. Dataset Preparation and Evaluation Protocol.
+14. Experiments and Results.
+15. Statistical Analysis and Ablations.
+16. Discussion.
+17. Limitations and Threats to Validity.
+18. Conclusion and Future Work.
+19. Verified References.
+
+The manuscript should include original figures and technical diagrams.
+
+Numerical claims must come from executed experiments.
+
+Synthetic demonstrations must be clearly separated from authentic dataset evaluations.
+
+The final manuscript must not claim that CCRED has been proven superior unless the experiments support that conclusion.
+
+## 20. Final Deliverables
+
+### Deliverable 1 — Working Python Project
+
+Complete source code with modular components, executable commands, automated tests, and a local demonstration mode.
+
+### Deliverable 2 — Machine Learning Artifacts
+
+Saved classifier, feature schema, preprocessing pipeline, calibration parameters, monitoring reference information, and configurations.
+
+### Deliverable 3 — Interactive Dashboard
+
+A functioning dashboard for classification, explanations, drift monitoring, trust scoring, and results visualization.
+
+### Deliverable 4 — Experimental Results
+
+Actual execution logs, numerical result files, comparison tables, figures, and statistical analyses.
+
+### Deliverable 5 — Research Manuscript
+
+A properly structured technical research paper in DOCX or the selected venue's template.
+
+### Deliverable 6 — Reproducibility Package
+
+README, dependency files, documented commands, dataset instructions, tests, configurations, and completion report.
+
+## 21. Scientific Contribution and Success Criteria
+
+The scientific success of EvoX-DDoS is not determined by whether the XGBoost classifier reaches a high accuracy score.
+
+The important question is whether CCRED contributes useful monitoring information beyond existing methods.
+
+The proposed method will be considered promising if independent experiments demonstrate that it improves degradation detection, warning timeliness, or false-alarm behavior under comparable experimental conditions.
+
+Any gain must also be considered alongside increased implementation complexity and computation cost.
+
+If CCRED provides little or no improvement, those findings should be reported accurately.
+
+## 22. Minimum Working Project for Immediate Submission
+
+When development time or computing resources are limited, the minimum working project should include:
+
+- A functioning XGBoost classifier.
+- A reproducible dataset or demonstration pipeline.
+- Conformal uncertainty monitoring.
+- OOD novelty estimation.
+- SHAP explanations.
+- Working CCRED implementation.
+- Calibrated trust-score fusion.
+- Alert generation.
+- Basic Streamlit dashboard.
+- Automated tests.
+- Saved execution results.
+- Complete installation and usage instructions.
+- An accurately documented technical paper.
+
+Real-dataset experiments should be prioritized over advanced dashboard customization.
+
+If authentic large-scale experiments cannot be completed before the deadline, the submission must clearly describe the existing implementation as a research prototype rather than a fully empirically validated published contribution.
+
+## 23. Final Project Vision
+
+EvoX-DDoS aims to advance DDoS intrusion-detection research by investigating a new method for monitoring the reliability of machine-learning predictions.
+
+The framework integrates conventional machine-learning classification with uncertainty quantification, OOD novelty detection, and explainable AI monitoring.
+
+Its proposed CCRED component attempts to identify unexpected explanation changes after adjusting for other monitored statistical conditions.
+
+The ultimate objective is a reproducible framework capable of detecting DDoS traffic, recognizing potentially unreliable model behavior, and providing interpretable monitoring signals that help security researchers and analysts understand when a model may require investigation or retraining.
+
+The project must be evaluated against existing research using reproducible experiments, appropriate controls, statistical analysis, and transparent reporting.
+
+**The intended final outcome is both a working cybersecurity machine-learning system and a defensible research contribution—not merely a high-accuracy classifier or a collection of unrelated monitoring techniques.**
+
+## **3. How the system behaves in practice**
+
+To make the distinction between attack detection and reliability monitoring concrete, consider this hypothetical example.
+
+ILLUSTRATIVE SCENARIO — NOT AN EXPERIMENTAL RESULT
+
+XGBoost prediction
+
+## **DDoS Attack**
+
+Attack probability
+
+# **97%**
+
+**Uncertainty**
+
+Low
+
+**OOD novelty**
+
+High
+
+**CCRED residual anomaly**
+
+High
+
+**Example monitoring decision: Escalate**
+
+The model predicts DDoS with high confidence, but novelty and residual explanation behavior may indicate that its prediction should be reviewed. The actual alert depends on validated fusion and threshold settings.
+
+The research value comes from testing whether decisions like this reliably correspond to actual classification deterioration—not simply from displaying multiple risk indicators.
+
+## **4. Research positioning and novelty**
+
+The closest published work already includes cybersecurity SHAP drift detection, explanation-shift detection, and explanation-based monitoring of model deterioration. For example, Lee et al. (2023) investigated SHAP-based drift monitoring in cybersecurity, and Mougan and colleagues published work on monitoring shifts in feature-attribution distributions.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.techscience.com\&sz=32)
+
+Tech Science+2
+
+
+
+Thus, the appropriate proposed contribution is **conditional residualization of explanation behavior and its independently measured incremental value**, rather than claiming that SHAP drift or multi-signal monitoring itself is entirely new.
+
+The primary data sources are the University of New Brunswick's [CIC-DDoS2019](https://www.unb.ca/cic/datasets/ddos-2019.html?utm_source=chatgpt.com) and [CICIoT2023](https://www.unb.ca/cic/datasets/iotdataset-2023.html?utm_source=chatgpt.com) datasets.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.unb.ca\&sz=32)
+
+University of New Brunswick+1
+
+
+
+## **5. What Claude should deliver first**
+
+Because your immediate goal is a working project and research paper, I recommend enforcing the following order:
+
+| Priority | Output                 | Completion requirement                               |
+| -------- | ---------------------- | ---------------------------------------------------- |
+| 1        | Working backend        | Code executes and automated tests pass               |
+| 2        | CIC-DDoS2019 pipeline  | Actual CSVs are processed with leakage controls      |
+| 3        | XGBoost experiments    | Genuine metrics are generated and saved              |
+| 4        | Monitoring and CCRED   | All algorithms execute and produce testable scores   |
+| 5        | Comparison experiments | At least the major ablations are evaluated fairly    |
+| 6        | Streamlit dashboard    | Genuine outputs are displayed correctly              |
+| 7        | Research paper         | Results correspond to executed experiments           |
+| 8        | Final ZIP              | Source, results, models, figures and README included |
+
+**My recommendation:** Send the complete specification above to Claude along with your existing EvoX-DDoS project ZIP and research-paper draft. Ask Claude to treat this as the authoritative project requirements document, inspect the existing implementation, and prioritize a tested end-to-end system over writing more theoretical content.
+
+For your deadline, the decisive distinction is between **a project that has working code** and **a project whose proposed research contribution has been proven on real data**. Aim to achieve both, but report their status separately and accurately.

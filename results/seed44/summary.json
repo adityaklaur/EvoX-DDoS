@@ -1,0 +1,1325 @@
+{
+  "project_version": "0.3.0",
+  "created_at_utc": "2026-11-17T21:41:24.347851+00:00",
+  "source": "supplied_exploratory",
+  "research_status": "SUPPLIED DATA; PROVENANCE AND CAPTURE INDEPENDENCE REQUIRE REVIEW",
+  "config": {
+    "seed": 44,
+    "window_size": 64,
+    "min_class_count": 5,
+    "alpha": 0.1,
+    "warning_alpha": 0.05,
+    "escalation_alpha": 0.01,
+    "n_estimators": 100,
+    "max_depth": 4,
+    "learning_rate": 0.08,
+    "knn_k": 5,
+    "knn_reference_cap": 1500,
+    "reference_cap_per_class": 512,
+    "ridge_alpha": 10.0,
+    "n_jobs": 2,
+    "degradation_delta": 0.1,
+    "degradation_sustain": 2,
+    "bootstrap_repeats": 1000
+  },
+  "features": [
+    "protocol",
+    "flow_duration",
+    "total_fwd_packets",
+    "total_backward_packets",
+    "fwd_packets_length_total",
+    "bwd_packets_length_total",
+    "fwd_packet_length_max",
+    "fwd_packet_length_min",
+    "fwd_packet_length_mean",
+    "fwd_packet_length_std",
+    "bwd_packet_length_max",
+    "bwd_packet_length_min",
+    "bwd_packet_length_mean",
+    "bwd_packet_length_std",
+    "flow_bytes_s",
+    "flow_packets_s",
+    "flow_iat_mean",
+    "flow_iat_std",
+    "flow_iat_max",
+    "flow_iat_min",
+    "fwd_iat_total",
+    "fwd_iat_mean",
+    "fwd_iat_std",
+    "fwd_iat_max",
+    "fwd_iat_min",
+    "bwd_iat_total",
+    "bwd_iat_mean",
+    "bwd_iat_std",
+    "bwd_iat_max",
+    "bwd_iat_min",
+    "fwd_psh_flags",
+    "fwd_header_length",
+    "bwd_header_length",
+    "fwd_packets_s",
+    "bwd_packets_s",
+    "packet_length_min",
+    "packet_length_max",
+    "packet_length_mean",
+    "packet_length_std",
+    "packet_length_variance",
+    "syn_flag_count",
+    "rst_flag_count",
+    "ack_flag_count",
+    "urg_flag_count",
+    "cwe_flag_count",
+    "down_up_ratio",
+    "avg_packet_size",
+    "avg_fwd_segment_size",
+    "avg_bwd_segment_size",
+    "subflow_fwd_packets",
+    "subflow_fwd_bytes",
+    "subflow_bwd_packets",
+    "subflow_bwd_bytes",
+    "init_fwd_win_bytes",
+    "init_bwd_win_bytes",
+    "fwd_act_data_packets",
+    "fwd_seg_size_min",
+    "active_mean",
+    "active_std",
+    "active_max",
+    "active_min",
+    "idle_mean",
+    "idle_std",
+    "idle_max",
+    "idle_min"
+  ],
+  "data_audit": {
+    "rows": 120511,
+    "features": [
+      "protocol",
+      "flow_duration",
+      "total_fwd_packets",
+      "total_backward_packets",
+      "fwd_packets_length_total",
+      "bwd_packets_length_total",
+      "fwd_packet_length_max",
+      "fwd_packet_length_min",
+      "fwd_packet_length_mean",
+      "fwd_packet_length_std",
+      "bwd_packet_length_max",
+      "bwd_packet_length_min",
+      "bwd_packet_length_mean",
+      "bwd_packet_length_std",
+      "flow_bytes_s",
+      "flow_packets_s",
+      "flow_iat_mean",
+      "flow_iat_std",
+      "flow_iat_max",
+      "flow_iat_min",
+      "fwd_iat_total",
+      "fwd_iat_mean",
+      "fwd_iat_std",
+      "fwd_iat_max",
+      "fwd_iat_min",
+      "bwd_iat_total",
+      "bwd_iat_mean",
+      "bwd_iat_std",
+      "bwd_iat_max",
+      "bwd_iat_min",
+      "fwd_psh_flags",
+      "fwd_header_length",
+      "bwd_header_length",
+      "fwd_packets_s",
+      "bwd_packets_s",
+      "packet_length_min",
+      "packet_length_max",
+      "packet_length_mean",
+      "packet_length_std",
+      "packet_length_variance",
+      "syn_flag_count",
+      "rst_flag_count",
+      "ack_flag_count",
+      "urg_flag_count",
+      "cwe_flag_count",
+      "down_up_ratio",
+      "avg_packet_size",
+      "avg_fwd_segment_size",
+      "avg_bwd_segment_size",
+      "subflow_fwd_packets",
+      "subflow_fwd_bytes",
+      "subflow_bwd_packets",
+      "subflow_bwd_bytes",
+      "init_fwd_win_bytes",
+      "init_bwd_win_bytes",
+      "fwd_act_data_packets",
+      "fwd_seg_size_min",
+      "active_mean",
+      "active_std",
+      "active_max",
+      "active_min",
+      "idle_mean",
+      "idle_std",
+      "idle_max",
+      "idle_min"
+    ],
+    "held_out_families": [
+      "dns",
+      "ntp",
+      "snmp",
+      "tftp"
+    ],
+    "nonfinite_cells": 0,
+    "duplicate_rows": 0,
+    "partitions": {
+      "conformal_cal": {
+        "rows": 11638,
+        "captures": 1,
+        "families": {
+          "syn": 4721,
+          "benign": 4483,
+          "udp": 1685,
+          "mssql": 583,
+          "ldap": 101,
+          "portmap": 40,
+          "netbios": 22,
+          "udplag": 3
+        }
+      },
+      "fusion_scale": {
+        "rows": 11638,
+        "captures": 1,
+        "families": {
+          "syn": 4721,
+          "benign": 4483,
+          "udp": 1685,
+          "mssql": 583,
+          "ldap": 101,
+          "portmap": 40,
+          "netbios": 22,
+          "udplag": 3
+        }
+      },
+      "model_val": {
+        "rows": 11638,
+        "captures": 1,
+        "families": {
+          "syn": 4721,
+          "benign": 4483,
+          "udp": 1685,
+          "mssql": 583,
+          "ldap": 101,
+          "portmap": 40,
+          "netbios": 22,
+          "udplag": 3
+        }
+      },
+      "reference_eval": {
+        "rows": 9309,
+        "captures": 1,
+        "families": {
+          "syn": 3777,
+          "benign": 3586,
+          "udp": 1348,
+          "mssql": 466,
+          "ldap": 80,
+          "portmap": 32,
+          "netbios": 18,
+          "udplag": 2
+        }
+      },
+      "reference_fit": {
+        "rows": 9309,
+        "captures": 1,
+        "families": {
+          "syn": 3777,
+          "benign": 3586,
+          "udp": 1348,
+          "mssql": 466,
+          "ldap": 80,
+          "portmap": 32,
+          "netbios": 18,
+          "udplag": 2
+        }
+      },
+      "test_known": {
+        "rows": 10000,
+        "captures": 1,
+        "families": {
+          "benign": 5000,
+          "udp": 2151,
+          "udplag": 1781,
+          "mssql": 783,
+          "ldap": 137,
+          "syn": 115,
+          "netbios": 33
+        }
+      },
+      "test_mixture": {
+        "rows": 6000,
+        "captures": 1,
+        "families": {
+          "udp": 2266,
+          "udplag": 1986,
+          "mssql": 829,
+          "benign": 600,
+          "ldap": 153,
+          "syn": 125,
+          "netbios": 41
+        }
+      },
+      "test_unseen": {
+        "rows": 10000,
+        "captures": 1,
+        "families": {
+          "benign": 5000,
+          "ntp": 2676,
+          "tftp": 2218,
+          "dns": 61,
+          "snmp": 45
+        }
+      },
+      "threshold_cal": {
+        "rows": 20979,
+        "captures": 1,
+        "families": {
+          "syn": 8504,
+          "benign": 8075,
+          "udp": 3038,
+          "mssql": 1053,
+          "ldap": 185,
+          "portmap": 72,
+          "netbios": 44,
+          "udplag": 8
+        }
+      },
+      "train": {
+        "rows": 20000,
+        "captures": 1,
+        "families": {
+          "syn": 8132,
+          "benign": 7617,
+          "udp": 2987,
+          "mssql": 989,
+          "ldap": 167,
+          "portmap": 63,
+          "netbios": 41,
+          "udplag": 4
+        }
+      }
+    }
+  },
+  "input_provenance": {
+    "files": [
+      {
+        "file": "DNS-testing.parquet",
+        "sha256": "a7083f6802cf25450b0552f24fce48a2d7083f67ad02db590b75ffeb45b2e668",
+        "rows": 6703,
+        "labels": {
+          "DrDoS_DNS": 3669,
+          "Benign": 3034
+        }
+      },
+      {
+        "file": "LDAP-testing.parquet",
+        "sha256": "166026caa6df805d4cdfb5398d49f9a2d1b166d4f1a730410a27ae197d78ac5a",
+        "rows": 2831,
+        "labels": {
+          "DrDoS_LDAP": 1440,
+          "Benign": 1391
+        }
+      },
+      {
+        "file": "LDAP-training.parquet",
+        "sha256": "46d83c573763106ddd12c12fcc62d0d0969a681afd8ea77c8db7ad7c118f7939",
+        "rows": 6715,
+        "labels": {
+          "Benign": 4585,
+          "LDAP": 1884,
+          "NetBIOS": 246
+        }
+      },
+      {
+        "file": "MSSQL-testing.parquet",
+        "sha256": "e957fa4e0018b5e4f5c5bca384bd39b5d7a5e3fa1f75bf5a811f31b90c60b0cb",
+        "rows": 8083,
+        "labels": {
+          "DrDoS_MSSQL": 6212,
+          "Benign": 1871
+        }
+      },
+      {
+        "file": "MSSQL-training.parquet",
+        "sha256": "8a914264139819944b8a9e6cb0629a00d49d7bfe84c8bfd944473d236e072dda",
+        "rows": 10974,
+        "labels": {
+          "MSSQL": 8378,
+          "Benign": 2574,
+          "LDAP": 22
+        }
+      },
+      {
+        "file": "NTP-testing.parquet",
+        "sha256": "dfc492a5b8529197f1b0af95974d2ff44b3ff28c54b5f2387617ff96d1d6e933",
+        "rows": 134674,
+        "labels": {
+          "DrDoS_NTP": 121368,
+          "Benign": 13306
+        }
+      },
+      {
+        "file": "NetBIOS-testing.parquet",
+        "sha256": "f4025dfb9b536e66bb61e9f0dbea704bd3be97861cbf77da23f217f54f61a56e",
+        "rows": 2225,
+        "labels": {
+          "Benign": 1627,
+          "DrDoS_NetBIOS": 598
+        }
+      },
+      {
+        "file": "NetBIOS-training.parquet",
+        "sha256": "4ae45526273c75b2e952aacb4c6697ecf8d28ec48253585643c371d87ed15b4e",
+        "rows": 1631,
+        "labels": {
+          "Benign": 1233,
+          "NetBIOS": 398
+        }
+      },
+      {
+        "file": "Portmap-training.parquet",
+        "sha256": "c6752b53a3fe76c05f5e50187b4903142ad3ef400a347dc82eed8be8b7dacc0c",
+        "rows": 5105,
+        "labels": {
+          "Benign": 4420,
+          "Portmap": 685
+        }
+      },
+      {
+        "file": "SNMP-testing.parquet",
+        "sha256": "db2d02107eeaff243b1855d95866bae413926f131078f18f172910b061b9e0b4",
+        "rows": 4018,
+        "labels": {
+          "DrDoS_SNMP": 2717,
+          "Benign": 1301
+        }
+      },
+      {
+        "file": "Syn-testing.parquet",
+        "sha256": "5b45d05031abfdb01a24c01d5cd8b02865cf0955ecc27ef8b994543ced8a543d",
+        "rows": 907,
+        "labels": {
+          "Syn": 533,
+          "Benign": 374
+        }
+      },
+      {
+        "file": "Syn-training.parquet",
+        "sha256": "7423ec55f42ee81fd60d2e8596bed4eb6a9be6c7ce0f107934f45b27ca68e5e6",
+        "rows": 70336,
+        "labels": {
+          "Syn": 43302,
+          "Benign": 27034
+        }
+      },
+      {
+        "file": "TFTP-testing.parquet",
+        "sha256": "5395c8c41625bd622bfbb9fa19e024894088964e4390108ae233a27ccb3720c8",
+        "rows": 121833,
+        "labels": {
+          "TFTP": 98917,
+          "Benign": 22916
+        }
+      },
+      {
+        "file": "UDP-testing.parquet",
+        "sha256": "41e9c1c677d117f0622443b360c804cacf006e9a22f73b733e44bf9401db654b",
+        "rows": 12462,
+        "labels": {
+          "DrDoS_UDP": 10420,
+          "Benign": 2042
+        }
+      },
+      {
+        "file": "UDP-training.parquet",
+        "sha256": "4ca5ff30e4a5ae6dd1ef850fc5c3a36e7640d3fc8b63ed33c71f89209dbc5034",
+        "rows": 17770,
+        "labels": {
+          "UDP": 14792,
+          "Benign": 2833,
+          "MSSQL": 145
+        }
+      },
+      {
+        "file": "UDPLag-testing.parquet",
+        "sha256": "704b9f1969f00d7bb4200ae27966a22a19958c26a8a2fd5992975db08551fd08",
+        "rows": 12465,
+        "labels": {
+          "UDP-lag": 8872,
+          "Benign": 3542,
+          "WebDDoS": 51
+        }
+      },
+      {
+        "file": "UDPLag-training.parquet",
+        "sha256": "4cfc02ae5b654b8d840102a9827300c2f1deaa4162f799a765c65c029aa35cc9",
+        "rows": 12639,
+        "labels": {
+          "Syn": 5538,
+          "Benign": 3748,
+          "UDP": 3298,
+          "UDPLag": 55
+        }
+      }
+    ],
+    "input_rows": 431371,
+    "conflicting_binary_label_rows_removed": 88,
+    "cross_role_overlap_rows_removed": 11735,
+    "other_duplicate_rows_removed": 5342,
+    "retained_unique_rows": 414206,
+    "executed_rows": 120511,
+    "seed": 44,
+    "features": [
+      "protocol",
+      "flow_duration",
+      "total_fwd_packets",
+      "total_backward_packets",
+      "fwd_packets_length_total",
+      "bwd_packets_length_total",
+      "fwd_packet_length_max",
+      "fwd_packet_length_min",
+      "fwd_packet_length_mean",
+      "fwd_packet_length_std",
+      "bwd_packet_length_max",
+      "bwd_packet_length_min",
+      "bwd_packet_length_mean",
+      "bwd_packet_length_std",
+      "flow_bytes_s",
+      "flow_packets_s",
+      "flow_iat_mean",
+      "flow_iat_std",
+      "flow_iat_max",
+      "flow_iat_min",
+      "fwd_iat_total",
+      "fwd_iat_mean",
+      "fwd_iat_std",
+      "fwd_iat_max",
+      "fwd_iat_min",
+      "bwd_iat_total",
+      "bwd_iat_mean",
+      "bwd_iat_std",
+      "bwd_iat_max",
+      "bwd_iat_min",
+      "fwd_psh_flags",
+      "fwd_header_length",
+      "bwd_header_length",
+      "fwd_packets_s",
+      "bwd_packets_s",
+      "packet_length_min",
+      "packet_length_max",
+      "packet_length_mean",
+      "packet_length_std",
+      "packet_length_variance",
+      "syn_flag_count",
+      "rst_flag_count",
+      "ack_flag_count",
+      "urg_flag_count",
+      "cwe_flag_count",
+      "down_up_ratio",
+      "avg_packet_size",
+      "avg_fwd_segment_size",
+      "avg_bwd_segment_size",
+      "subflow_fwd_packets",
+      "subflow_fwd_bytes",
+      "subflow_bwd_packets",
+      "subflow_bwd_bytes",
+      "init_fwd_win_bytes",
+      "init_bwd_win_bytes",
+      "fwd_act_data_packets",
+      "fwd_seg_size_min",
+      "active_mean",
+      "active_std",
+      "active_max",
+      "active_min",
+      "idle_mean",
+      "idle_std",
+      "idle_max",
+      "idle_min"
+    ],
+    "known_families": [
+      "ldap",
+      "mssql",
+      "netbios",
+      "portmap",
+      "syn",
+      "udp",
+      "udplag"
+    ],
+    "unseen_families": [
+      "dns",
+      "ntp",
+      "snmp",
+      "tftp",
+      "webddos"
+    ],
+    "protocol": "Original filename roles preserved. Stratified random development rows, disjoint sampled test rows. Simulated shuffled windows. No independent captures or verified chronology.",
+    "partitions": {
+      "conformal_cal": {
+        "size": 11638,
+        "mean": 0.6147963567623302
+      },
+      "fusion_scale": {
+        "size": 11638,
+        "mean": 0.6147963567623302
+      },
+      "model_val": {
+        "size": 11638,
+        "mean": 0.6147963567623302
+      },
+      "reference_eval": {
+        "size": 9309,
+        "mean": 0.6147813943495541
+      },
+      "reference_fit": {
+        "size": 9309,
+        "mean": 0.6147813943495541
+      },
+      "test_known": {
+        "size": 10000,
+        "mean": 0.5
+      },
+      "test_mixture": {
+        "size": 6000,
+        "mean": 0.9
+      },
+      "test_unseen": {
+        "size": 10000,
+        "mean": 0.5
+      },
+      "threshold_cal": {
+        "size": 20979,
+        "mean": 0.6150912817579485
+      },
+      "train": {
+        "size": 20000,
+        "mean": 0.61915
+      }
+    }
+  },
+  "thresholds": {
+    "uncertainty": {
+      "warning": 0.9593532892458794,
+      "escalation": 0.9927391521094325
+    },
+    "novelty": {
+      "warning": 0.9398886506515589,
+      "escalation": 0.9981848183872822
+    },
+    "input_drift": {
+      "warning": 0.9643824269974216,
+      "escalation": 0.9991361369503359
+    },
+    "raw_shap": {
+      "warning": 0.9502789739261757,
+      "escalation": 0.9793709744365159
+    },
+    "class_shap": {
+      "warning": 0.9412897433027586,
+      "escalation": 0.993918426819933
+    },
+    "u_plus_n": {
+      "warning": 0.8893016118312578,
+      "escalation": 0.9559915970517012
+    },
+    "u_n_raw_shap": {
+      "warning": 0.8522214210385677,
+      "escalation": 0.950161453654963
+    },
+    "ccred_only": {
+      "warning": 0.9700590743329202,
+      "escalation": 0.9968814820786464
+    },
+    "evox_ccred": {
+      "warning": 0.8627846886339609,
+      "escalation": 0.9515275468697894
+    }
+  },
+  "calibration_window_counts": {
+    "uncertainty": 327,
+    "novelty": 327,
+    "input_drift": 327,
+    "raw_shap": 327,
+    "class_shap": 327,
+    "u_plus_n": 327,
+    "u_n_raw_shap": 327,
+    "ccred_only": 327,
+    "evox_ccred": 327
+  },
+  "calibration_escalation_rates": {
+    "uncertainty": 0.0061162079510703364,
+    "novelty": 0.0061162079510703364,
+    "input_drift": 0.0061162079510703364,
+    "raw_shap": 0.0061162079510703364,
+    "class_shap": 0.0061162079510703364,
+    "u_plus_n": 0.0061162079510703364,
+    "u_n_raw_shap": 0.0061162079510703364,
+    "ccred_only": 0.0061162079510703364,
+    "evox_ccred": 0.0061162079510703364
+  },
+  "excluded_calibration_windows": 0,
+  "threshold_tail_rows": 51,
+  "novelty_threshold": 13.274884379644295,
+  "classification_threshold": 0.61,
+  "conformal_quantile": 0.002155258087441325,
+  "conformal_alpha": 0.1,
+  "validation_error": 0.000945179584120983,
+  "reference_fit_counts": {
+    "0": 3601,
+    "1": 5708
+  },
+  "reference_eval_counts": {
+    "0": 512,
+    "1": 512
+  },
+  "classification": {
+    "test_known": {
+      "n": 10000,
+      "accuracy": 0.8739,
+      "precision": 0.9991989319092123,
+      "recall": 0.7484,
+      "f1": 0.8558033161806746,
+      "roc_auc": 0.9997246,
+      "average_precision": 0.9997152627544998,
+      "false_positive_rate": 0.0006,
+      "brier_score": 0.029252088999005388,
+      "ece_10": 0.06000407613713763,
+      "log_loss": 0.08856928251069866,
+      "confusion_matrix": [
+        [
+          4997,
+          3
+        ],
+        [
+          1258,
+          3742
+        ]
+      ],
+      "conformal_coverage": 0.6932,
+      "mean_set_size": 0.6932,
+      "empty_set_rate": 0.3068,
+      "family_recall": {
+        "benign": 0.9994,
+        "ldap": 0.9927007299270073,
+        "mssql": 0.9974457215836526,
+        "netbios": 0.9696969696969697,
+        "syn": 0.4260869565217391,
+        "udp": 1.0,
+        "udplag": 0.3329590117911286
+      }
+    },
+    "test_unseen": {
+      "n": 10000,
+      "accuracy": 0.987,
+      "precision": 0.9989754098360656,
+      "recall": 0.975,
+      "f1": 0.9868421052631579,
+      "roc_auc": 0.9995649600000001,
+      "average_precision": 0.9996116082600754,
+      "false_positive_rate": 0.001,
+      "brier_score": 0.007070355580934723,
+      "ece_10": 0.01587033834960311,
+      "log_loss": 0.030541226824502218,
+      "confusion_matrix": [
+        [
+          4995,
+          5
+        ],
+        [
+          125,
+          4875
+        ]
+      ],
+      "conformal_coverage": 0.7385,
+      "mean_set_size": 0.7386,
+      "empty_set_rate": 0.2614,
+      "family_recall": {
+        "benign": 0.999,
+        "dns": 0.8688524590163934,
+        "ntp": 0.9581464872944694,
+        "snmp": 0.9777777777777777,
+        "tftp": 0.9981965734896303
+      }
+    },
+    "test_mixture": {
+      "n": 6000,
+      "accuracy": 0.7611666666666667,
+      "precision": 1.0,
+      "recall": 0.7346296296296296,
+      "f1": 0.8470161204227608,
+      "roc_auc": 0.9997802469135801,
+      "average_precision": 0.9999760910748244,
+      "false_positive_rate": 0.0,
+      "brier_score": 0.05528385972979146,
+      "ece_10": 0.11346046607213792,
+      "log_loss": 0.16299564843402656,
+      "confusion_matrix": [
+        [
+          600,
+          0
+        ],
+        [
+          1433,
+          3967
+        ]
+      ],
+      "conformal_coverage": 0.678,
+      "mean_set_size": 0.6781666666666667,
+      "empty_set_rate": 0.32183333333333336,
+      "family_recall": {
+        "benign": 1.0,
+        "ldap": 1.0,
+        "mssql": 1.0,
+        "netbios": 0.975609756097561,
+        "syn": 0.44,
+        "udp": 0.999117387466902,
+        "udplag": 0.3152064451158107
+      }
+    }
+  },
+  "monitoring": {
+    "test_known": {
+      "uncertainty": {
+        "windows": 156,
+        "eligible_windows": 156,
+        "availability": 1.0,
+        "alert_rate": 1.0,
+        "degradation_window_recall": 1.0,
+        "degradation_window_precision": 0.5705128205128205,
+        "nondegraded_alert_rate": 1.0,
+        "events": 27,
+        "events_detected": 27,
+        "event_detection_rate": 1.0,
+        "median_detection_delay_windows": 0.0,
+        "high_confidence_errors": 6,
+        "high_confidence_errors_eligible": 6,
+        "high_confidence_error_capture": 1.0
+      },
+      "novelty": {
+        "windows": 156,
+        "eligible_windows": 156,
+        "availability": 1.0,
+        "alert_rate": 0.02564102564102564,
+        "degradation_window_recall": 0.02247191011235955,
+        "degradation_window_precision": 0.5,
+        "nondegraded_alert_rate": 0.029850746268656716,
+        "events": 27,
+        "events_detected": 2,
+        "event_detection_rate": 0.07407407407407407,
+        "median_detection_delay_windows": 3.0,
+        "high_confidence_errors": 6,
+        "high_confidence_errors_eligible": 6,
+        "high_confidence_error_capture": 0.0
+      },
+      "input_drift": {
+        "windows": 156,
+        "eligible_windows": 156,
+        "availability": 1.0,
+        "alert_rate": 0.03205128205128205,
+        "degradation_window_recall": 0.02247191011235955,
+        "degradation_window_precision": 0.4,
+        "nondegraded_alert_rate": 0.04477611940298507,
+        "events": 27,
+        "events_detected": 2,
+        "event_detection_rate": 0.07407407407407407,
+        "median_detection_delay_windows": 3.0,
+        "high_confidence_errors": 6,
+        "high_confidence_errors_eligible": 6,
+        "high_confidence_error_capture": 0.0
+      },
+      "raw_shap": {
+        "windows": 156,
+        "eligible_windows": 156,
+        "availability": 1.0,
+        "alert_rate": 1.0,
+        "degradation_window_recall": 1.0,
+        "degradation_window_precision": 0.5705128205128205,
+        "nondegraded_alert_rate": 1.0,
+        "events": 27,
+        "events_detected": 27,
+        "event_detection_rate": 1.0,
+        "median_detection_delay_windows": 0.0,
+        "high_confidence_errors": 6,
+        "high_confidence_errors_eligible": 6,
+        "high_confidence_error_capture": 1.0
+      },
+      "class_shap": {
+        "windows": 156,
+        "eligible_windows": 156,
+        "availability": 1.0,
+        "alert_rate": 1.0,
+        "degradation_window_recall": 1.0,
+        "degradation_window_precision": 0.5705128205128205,
+        "nondegraded_alert_rate": 1.0,
+        "events": 27,
+        "events_detected": 27,
+        "event_detection_rate": 1.0,
+        "median_detection_delay_windows": 0.0,
+        "high_confidence_errors": 6,
+        "high_confidence_errors_eligible": 6,
+        "high_confidence_error_capture": 1.0
+      },
+      "u_plus_n": {
+        "windows": 156,
+        "eligible_windows": 156,
+        "availability": 1.0,
+        "alert_rate": 0.07051282051282051,
+        "degradation_window_recall": 0.0898876404494382,
+        "degradation_window_precision": 0.7272727272727273,
+        "nondegraded_alert_rate": 0.04477611940298507,
+        "events": 27,
+        "events_detected": 8,
+        "event_detection_rate": 0.2962962962962963,
+        "median_detection_delay_windows": 1.5,
+        "high_confidence_errors": 6,
+        "high_confidence_errors_eligible": 6,
+        "high_confidence_error_capture": 0.16666666666666666
+      },
+      "u_n_raw_shap": {
+        "windows": 156,
+        "eligible_windows": 156,
+        "availability": 1.0,
+        "alert_rate": 0.14102564102564102,
+        "degradation_window_recall": 0.15730337078651685,
+        "degradation_window_precision": 0.6363636363636364,
+        "nondegraded_alert_rate": 0.11940298507462686,
+        "events": 27,
+        "events_detected": 12,
+        "event_detection_rate": 0.4444444444444444,
+        "median_detection_delay_windows": 1.0,
+        "high_confidence_errors": 6,
+        "high_confidence_errors_eligible": 6,
+        "high_confidence_error_capture": 0.16666666666666666
+      },
+      "ccred_only": {
+        "windows": 156,
+        "eligible_windows": 156,
+        "availability": 1.0,
+        "alert_rate": 1.0,
+        "degradation_window_recall": 1.0,
+        "degradation_window_precision": 0.5705128205128205,
+        "nondegraded_alert_rate": 1.0,
+        "events": 27,
+        "events_detected": 27,
+        "event_detection_rate": 1.0,
+        "median_detection_delay_windows": 0.0,
+        "high_confidence_errors": 6,
+        "high_confidence_errors_eligible": 6,
+        "high_confidence_error_capture": 1.0
+      },
+      "evox_ccred": {
+        "windows": 156,
+        "eligible_windows": 156,
+        "availability": 1.0,
+        "alert_rate": 0.1282051282051282,
+        "degradation_window_recall": 0.15730337078651685,
+        "degradation_window_precision": 0.7,
+        "nondegraded_alert_rate": 0.08955223880597014,
+        "events": 27,
+        "events_detected": 12,
+        "event_detection_rate": 0.4444444444444444,
+        "median_detection_delay_windows": 1.0,
+        "high_confidence_errors": 6,
+        "high_confidence_errors_eligible": 6,
+        "high_confidence_error_capture": 0.16666666666666666
+      }
+    },
+    "test_unseen": {
+      "uncertainty": {
+        "windows": 156,
+        "eligible_windows": 156,
+        "availability": 1.0,
+        "alert_rate": 1.0,
+        "degradation_window_recall": null,
+        "degradation_window_precision": 0.0,
+        "nondegraded_alert_rate": 1.0,
+        "events": 0,
+        "events_detected": 0,
+        "event_detection_rate": null,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 17,
+        "high_confidence_errors_eligible": 17,
+        "high_confidence_error_capture": 1.0
+      },
+      "novelty": {
+        "windows": 156,
+        "eligible_windows": 156,
+        "availability": 1.0,
+        "alert_rate": 0.8846153846153846,
+        "degradation_window_recall": null,
+        "degradation_window_precision": 0.0,
+        "nondegraded_alert_rate": 0.8846153846153846,
+        "events": 0,
+        "events_detected": 0,
+        "event_detection_rate": null,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 17,
+        "high_confidence_errors_eligible": 17,
+        "high_confidence_error_capture": 1.0
+      },
+      "input_drift": {
+        "windows": 156,
+        "eligible_windows": 156,
+        "availability": 1.0,
+        "alert_rate": 0.75,
+        "degradation_window_recall": null,
+        "degradation_window_precision": 0.0,
+        "nondegraded_alert_rate": 0.75,
+        "events": 0,
+        "events_detected": 0,
+        "event_detection_rate": null,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 17,
+        "high_confidence_errors_eligible": 17,
+        "high_confidence_error_capture": 0.8235294117647058
+      },
+      "raw_shap": {
+        "windows": 156,
+        "eligible_windows": 156,
+        "availability": 1.0,
+        "alert_rate": 1.0,
+        "degradation_window_recall": null,
+        "degradation_window_precision": 0.0,
+        "nondegraded_alert_rate": 1.0,
+        "events": 0,
+        "events_detected": 0,
+        "event_detection_rate": null,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 17,
+        "high_confidence_errors_eligible": 17,
+        "high_confidence_error_capture": 1.0
+      },
+      "class_shap": {
+        "windows": 156,
+        "eligible_windows": 156,
+        "availability": 1.0,
+        "alert_rate": 1.0,
+        "degradation_window_recall": null,
+        "degradation_window_precision": 0.0,
+        "nondegraded_alert_rate": 1.0,
+        "events": 0,
+        "events_detected": 0,
+        "event_detection_rate": null,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 17,
+        "high_confidence_errors_eligible": 17,
+        "high_confidence_error_capture": 1.0
+      },
+      "u_plus_n": {
+        "windows": 156,
+        "eligible_windows": 156,
+        "availability": 1.0,
+        "alert_rate": 1.0,
+        "degradation_window_recall": null,
+        "degradation_window_precision": 0.0,
+        "nondegraded_alert_rate": 1.0,
+        "events": 0,
+        "events_detected": 0,
+        "event_detection_rate": null,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 17,
+        "high_confidence_errors_eligible": 17,
+        "high_confidence_error_capture": 1.0
+      },
+      "u_n_raw_shap": {
+        "windows": 156,
+        "eligible_windows": 156,
+        "availability": 1.0,
+        "alert_rate": 1.0,
+        "degradation_window_recall": null,
+        "degradation_window_precision": 0.0,
+        "nondegraded_alert_rate": 1.0,
+        "events": 0,
+        "events_detected": 0,
+        "event_detection_rate": null,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 17,
+        "high_confidence_errors_eligible": 17,
+        "high_confidence_error_capture": 1.0
+      },
+      "ccred_only": {
+        "windows": 156,
+        "eligible_windows": 156,
+        "availability": 1.0,
+        "alert_rate": 1.0,
+        "degradation_window_recall": null,
+        "degradation_window_precision": 0.0,
+        "nondegraded_alert_rate": 1.0,
+        "events": 0,
+        "events_detected": 0,
+        "event_detection_rate": null,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 17,
+        "high_confidence_errors_eligible": 17,
+        "high_confidence_error_capture": 1.0
+      },
+      "evox_ccred": {
+        "windows": 156,
+        "eligible_windows": 156,
+        "availability": 1.0,
+        "alert_rate": 1.0,
+        "degradation_window_recall": null,
+        "degradation_window_precision": 0.0,
+        "nondegraded_alert_rate": 1.0,
+        "events": 0,
+        "events_detected": 0,
+        "event_detection_rate": null,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 17,
+        "high_confidence_errors_eligible": 17,
+        "high_confidence_error_capture": 1.0
+      }
+    },
+    "test_mixture": {
+      "uncertainty": {
+        "windows": 93,
+        "eligible_windows": 93,
+        "availability": 1.0,
+        "alert_rate": 1.0,
+        "degradation_window_recall": 1.0,
+        "degradation_window_precision": 1.0,
+        "nondegraded_alert_rate": null,
+        "events": 1,
+        "events_detected": 1,
+        "event_detection_rate": 1.0,
+        "median_detection_delay_windows": 0.0,
+        "high_confidence_errors": 10,
+        "high_confidence_errors_eligible": 10,
+        "high_confidence_error_capture": 1.0
+      },
+      "novelty": {
+        "windows": 93,
+        "eligible_windows": 93,
+        "availability": 1.0,
+        "alert_rate": 0.0,
+        "degradation_window_recall": 0.0,
+        "degradation_window_precision": null,
+        "nondegraded_alert_rate": null,
+        "events": 1,
+        "events_detected": 0,
+        "event_detection_rate": 0.0,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 10,
+        "high_confidence_errors_eligible": 10,
+        "high_confidence_error_capture": 0.0
+      },
+      "input_drift": {
+        "windows": 93,
+        "eligible_windows": 93,
+        "availability": 1.0,
+        "alert_rate": 0.10752688172043011,
+        "degradation_window_recall": 0.10752688172043011,
+        "degradation_window_precision": 1.0,
+        "nondegraded_alert_rate": null,
+        "events": 1,
+        "events_detected": 1,
+        "event_detection_rate": 1.0,
+        "median_detection_delay_windows": 11.0,
+        "high_confidence_errors": 10,
+        "high_confidence_errors_eligible": 10,
+        "high_confidence_error_capture": 0.1
+      },
+      "raw_shap": {
+        "windows": 93,
+        "eligible_windows": 93,
+        "availability": 1.0,
+        "alert_rate": 1.0,
+        "degradation_window_recall": 1.0,
+        "degradation_window_precision": 1.0,
+        "nondegraded_alert_rate": null,
+        "events": 1,
+        "events_detected": 1,
+        "event_detection_rate": 1.0,
+        "median_detection_delay_windows": 0.0,
+        "high_confidence_errors": 10,
+        "high_confidence_errors_eligible": 10,
+        "high_confidence_error_capture": 1.0
+      },
+      "class_shap": {
+        "windows": 93,
+        "eligible_windows": 93,
+        "availability": 1.0,
+        "alert_rate": 1.0,
+        "degradation_window_recall": 1.0,
+        "degradation_window_precision": 1.0,
+        "nondegraded_alert_rate": null,
+        "events": 1,
+        "events_detected": 1,
+        "event_detection_rate": 1.0,
+        "median_detection_delay_windows": 0.0,
+        "high_confidence_errors": 10,
+        "high_confidence_errors_eligible": 10,
+        "high_confidence_error_capture": 1.0
+      },
+      "u_plus_n": {
+        "windows": 93,
+        "eligible_windows": 93,
+        "availability": 1.0,
+        "alert_rate": 0.0,
+        "degradation_window_recall": 0.0,
+        "degradation_window_precision": null,
+        "nondegraded_alert_rate": null,
+        "events": 1,
+        "events_detected": 0,
+        "event_detection_rate": 0.0,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 10,
+        "high_confidence_errors_eligible": 10,
+        "high_confidence_error_capture": 0.0
+      },
+      "u_n_raw_shap": {
+        "windows": 93,
+        "eligible_windows": 93,
+        "availability": 1.0,
+        "alert_rate": 0.0,
+        "degradation_window_recall": 0.0,
+        "degradation_window_precision": null,
+        "nondegraded_alert_rate": null,
+        "events": 1,
+        "events_detected": 0,
+        "event_detection_rate": 0.0,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 10,
+        "high_confidence_errors_eligible": 10,
+        "high_confidence_error_capture": 0.0
+      },
+      "ccred_only": {
+        "windows": 93,
+        "eligible_windows": 93,
+        "availability": 1.0,
+        "alert_rate": 1.0,
+        "degradation_window_recall": 1.0,
+        "degradation_window_precision": 1.0,
+        "nondegraded_alert_rate": null,
+        "events": 1,
+        "events_detected": 1,
+        "event_detection_rate": 1.0,
+        "median_detection_delay_windows": 0.0,
+        "high_confidence_errors": 10,
+        "high_confidence_errors_eligible": 10,
+        "high_confidence_error_capture": 1.0
+      },
+      "evox_ccred": {
+        "windows": 93,
+        "eligible_windows": 93,
+        "availability": 1.0,
+        "alert_rate": 0.0,
+        "degradation_window_recall": 0.0,
+        "degradation_window_precision": null,
+        "nondegraded_alert_rate": null,
+        "events": 1,
+        "events_detected": 0,
+        "event_detection_rate": 0.0,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 10,
+        "high_confidence_errors_eligible": 10,
+        "high_confidence_error_capture": 0.0
+      }
+    }
+  },
+  "paired_comparisons": {
+    "test_known__vs__u_plus_n": {
+      "status": "not_identifiable",
+      "reason": "No independent capture metadata; simulated windows are not research replicates."
+    },
+    "test_known__vs__u_n_raw_shap": {
+      "status": "not_identifiable",
+      "reason": "No independent capture metadata; simulated windows are not research replicates."
+    },
+    "test_known__vs__class_shap": {
+      "status": "not_identifiable",
+      "reason": "No independent capture metadata; simulated windows are not research replicates."
+    },
+    "test_unseen__vs__u_plus_n": {
+      "status": "not_identifiable",
+      "reason": "No independent capture metadata; simulated windows are not research replicates."
+    },
+    "test_unseen__vs__u_n_raw_shap": {
+      "status": "not_identifiable",
+      "reason": "No independent capture metadata; simulated windows are not research replicates."
+    },
+    "test_unseen__vs__class_shap": {
+      "status": "not_identifiable",
+      "reason": "No independent capture metadata; simulated windows are not research replicates."
+    },
+    "test_mixture__vs__u_plus_n": {
+      "status": "not_identifiable",
+      "reason": "No independent capture metadata; simulated windows are not research replicates."
+    },
+    "test_mixture__vs__u_n_raw_shap": {
+      "status": "not_identifiable",
+      "reason": "No independent capture metadata; simulated windows are not research replicates."
+    },
+    "test_mixture__vs__class_shap": {
+      "status": "not_identifiable",
+      "reason": "No independent capture metadata; simulated windows are not research replicates."
+    }
+  },
+  "performance": {
+    "test_known": {
+      "rows": 10000,
+      "scoring_and_window_seconds": 3.6066843940000126,
+      "flows_per_second": 2772.6296253245064,
+      "shap_seconds": 0.21621540099999947,
+      "base_seconds": 0.2718598750000183,
+      "residual_seconds": 0.009624360999850978,
+      "dropped_tail_rows": 16
+    },
+    "test_unseen": {
+      "rows": 10000,
+      "scoring_and_window_seconds": 3.682109189999892,
+      "flows_per_second": 2715.8347251511827,
+      "shap_seconds": 0.2723688309999943,
+      "base_seconds": 0.33550561300012305,
+      "residual_seconds": 0.010502332999976716,
+      "dropped_tail_rows": 16
+    },
+    "test_mixture": {
+      "rows": 6000,
+      "scoring_and_window_seconds": 2.2108899740001107,
+      "flows_per_second": 2713.839255032824,
+      "shap_seconds": 0.12415232200009996,
+      "base_seconds": 0.1608412819998648,
+      "residual_seconds": 0.005959232000122938,
+      "dropped_tail_rows": 48
+    }
+  },
+  "software": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "xgboost": "3.4.1",
+    "shap": "0.54.1",
+    "streamlit": "1.67.0",
+    "pytest": "9.2.0"
+  },
+  "environment": {
+    "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "cpu_count": 9,
+    "device": "CPU"
+  },
+  "experiments": {
+    "E1": "executed on supplied data; exploratory row partitions",
+    "E2": "executed supplied-family holdout; all test-only families excluded from development",
+    "E3": "NOT RUN: no authenticated temporal protocol",
+    "E4": "executed disjoint 90% attack simulated mixture",
+    "E5": "NOT RUN: cross-dataset harmonization not validated",
+    "E6": "nine internal baselines executed",
+    "E7": "CPU batch timing and process peak memory recorded"
+  },
+  "limitations": [
+    "Risk/trust indices are not calibrated probabilities of model correctness.",
+    "Nominal 1% per-window calibration does not guarantee a deployment or sequential false-alarm rate.",
+    "Marginal Wasserstein distances do not detect every joint-distribution shift.",
+    "Published external drift detectors are not reproduced by these internal baselines.",
+    "No real-dataset efficacy or novelty claim is supported by the synthetic demonstration."
+  ],
+  "fit_seconds": 1.7569287420001274,
+  "total_seconds_before_plots": 24.396595026000114,
+  "process_peak_rss_mib": 1083.78125
+}

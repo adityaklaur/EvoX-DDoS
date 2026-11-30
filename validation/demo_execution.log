@@ -1,0 +1,7 @@
+Validated 35,872 rows; fitting training and reference stages
+Evaluating test_known: 4,096 rows
+Evaluating test_unseen: 4,096 rows
+Evaluating test_shift: 4,096 rows
+Evaluating test_mixture: 4,096 rows
+RUN COMPLETE: /workspace/scratch/33a412da3c94/evox-ddos/results/demo
+Source: synthetic; evidence: SYNTHETIC SOFTWARE VERIFICATION ONLY

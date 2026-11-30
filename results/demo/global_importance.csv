@@ -1,0 +1,13 @@
+feature,mean_abs_shap
+flow_duration,0.6004879746832046
+flow_packets_s,2.439511186401319
+flow_bytes_s,1.0070500575255323
+fwd_packet_length_mean,0.2803961551597922
+bwd_packet_length_mean,0.9438048700687887
+syn_flag_count,0.3905793515673963
+ack_flag_count,0.2871646020444132
+packet_length_std,0.22202208781538957
+active_mean,0.4121537901252168
+idle_mean,0.11806966614622638
+bwd_packets_s,0.8327857951353508
+down_up_ratio,0.43717578810066016

@@ -1,0 +1,167 @@
+[
+  {
+    "caption": "Table 1. Separation of data roles",
+    "headers": [
+      "Role",
+      "Purpose"
+    ],
+    "rows": [
+      [
+        "train",
+        "Fit preprocessing, classifier and novelty reference"
+      ],
+      [
+        "model_val",
+        "Select classification threshold and reference error"
+      ],
+      [
+        "conformal_cal",
+        "Calibrate nonconformity and prediction sets"
+      ],
+      [
+        "reference_fit",
+        "Learn expected class-specific explanations"
+      ],
+      [
+        "reference_eval",
+        "Construct out-of-sample explanation and residual references"
+      ],
+      [
+        "fusion_scale",
+        "Fit fixed signal normalization"
+      ],
+      [
+        "threshold_cal",
+        "Calibrate warning and escalation thresholds"
+      ],
+      [
+        "test_known and test_unseen",
+        "Evaluate frozen models and monitors"
+      ],
+      [
+        "test_shift and test_mixture",
+        "Optional documented shift scenarios"
+      ]
+    ]
+  },
+  {
+    "caption": "Table A1. Synthetic classification and prediction-set coverage",
+    "headers": [
+      "Scenario",
+      "Rows",
+      "F1",
+      "FPR",
+      "AP",
+      "Coverage"
+    ],
+    "rows": [
+      [
+        "Known families",
+        "4096",
+        "0.9945",
+        "0.0079",
+        "0.9998",
+        "0.9080"
+      ],
+      [
+        "Withheld family",
+        "4096",
+        "0.9986",
+        "0.0025",
+        "1.0000",
+        "0.9045"
+      ],
+      [
+        "Artificial feature shift",
+        "4096",
+        "0.8581",
+        "0.4979",
+        "0.9985",
+        "0.6445"
+      ],
+      [
+        "Class mixture shift",
+        "4096",
+        "0.9959",
+        "0.0060",
+        "0.9999",
+        "0.9099"
+      ]
+    ]
+  },
+  {
+    "caption": "Table A2. Synthetic escalation rates among eligible windows",
+    "headers": [
+      "Method",
+      "Known",
+      "Withheld",
+      "Feature shift",
+      "Mixture"
+    ],
+    "rows": [
+      [
+        "Uncertainty",
+        "1.56%",
+        "32.81%",
+        "15.62%",
+        "0.00%"
+      ],
+      [
+        "Novelty",
+        "0.00%",
+        "100.00%",
+        "100.00%",
+        "6.25%"
+      ],
+      [
+        "Input drift",
+        "1.56%",
+        "100.00%",
+        "100.00%",
+        "59.38%"
+      ],
+      [
+        "Pooled SHAP",
+        "1.56%",
+        "100.00%",
+        "100.00%",
+        "76.56%"
+      ],
+      [
+        "Class-conditioned SHAP",
+        "0.00%",
+        "100.00%",
+        "100.00%",
+        "84.38%"
+      ],
+      [
+        "U + N",
+        "0.00%",
+        "50.00%",
+        "17.19%",
+        "0.00%"
+      ],
+      [
+        "U + N + pooled SHAP",
+        "0.00%",
+        "87.50%",
+        "60.94%",
+        "9.38%"
+      ],
+      [
+        "CCRED",
+        "1.56%",
+        "100.00%",
+        "100.00%",
+        "78.12%"
+      ],
+      [
+        "U + N + CCRED",
+        "0.00%",
+        "87.50%",
+        "48.44%",
+        "6.25%"
+      ]
+    ]
+  }
+]

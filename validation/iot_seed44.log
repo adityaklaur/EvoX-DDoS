@@ -1,0 +1,48 @@
+{
+  "conformal_cal": {
+    "size": 8000,
+    "mean": 0.5
+  },
+  "fusion_scale": {
+    "size": 6000,
+    "mean": 0.5
+  },
+  "model_val": {
+    "size": 8000,
+    "mean": 0.5
+  },
+  "reference_eval": {
+    "size": 8000,
+    "mean": 0.5
+  },
+  "reference_fit": {
+    "size": 8000,
+    "mean": 0.5
+  },
+  "test_known": {
+    "size": 8000,
+    "mean": 0.5
+  },
+  "test_mixture": {
+    "size": 4000,
+    "mean": 0.9
+  },
+  "test_unseen": {
+    "size": 4000,
+    "mean": 0.5
+  },
+  "threshold_cal": {
+    "size": 10000,
+    "mean": 0.5
+  },
+  "train": {
+    "size": 24000,
+    "mean": 0.5
+  }
+}
+Validated 88,000 rows; fitting training and reference stages
+Evaluating test_known: 8,000 rows
+Evaluating test_unseen: 4,000 rows
+Evaluating test_mixture: 4,000 rows
+RUN COMPLETE: /workspace/scratch/26005e8baf50/work/evox-ddos/results/iot_seed44
+Source: iot_exploratory; evidence: SUPPLIED DATA; PROVENANCE AND CAPTURE INDEPENDENCE REQUIRE REVIEW

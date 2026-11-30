@@ -1,0 +1,17 @@
+{
+  "document": "paper/EvoX_Consolidated_Research_Manuscript.docx",
+  "pages": 9,
+  "reviewed_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "method": "Rendered DOCX and visually reviewed every page in three contact sheets",
+  "result": "No clipped text, overflowing tables, blank pages or overlapping figures observed"
+}

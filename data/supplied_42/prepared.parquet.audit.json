@@ -1,0 +1,296 @@
+{
+  "files": [
+    {
+      "file": "DNS-testing.parquet",
+      "sha256": "a7083f6802cf25450b0552f24fce48a2d7083f67ad02db590b75ffeb45b2e668",
+      "rows": 6703,
+      "labels": {
+        "DrDoS_DNS": 3669,
+        "Benign": 3034
+      }
+    },
+    {
+      "file": "LDAP-testing.parquet",
+      "sha256": "166026caa6df805d4cdfb5398d49f9a2d1b166d4f1a730410a27ae197d78ac5a",
+      "rows": 2831,
+      "labels": {
+        "DrDoS_LDAP": 1440,
+        "Benign": 1391
+      }
+    },
+    {
+      "file": "LDAP-training.parquet",
+      "sha256": "46d83c573763106ddd12c12fcc62d0d0969a681afd8ea77c8db7ad7c118f7939",
+      "rows": 6715,
+      "labels": {
+        "Benign": 4585,
+        "LDAP": 1884,
+        "NetBIOS": 246
+      }
+    },
+    {
+      "file": "MSSQL-testing.parquet",
+      "sha256": "e957fa4e0018b5e4f5c5bca384bd39b5d7a5e3fa1f75bf5a811f31b90c60b0cb",
+      "rows": 8083,
+      "labels": {
+        "DrDoS_MSSQL": 6212,
+        "Benign": 1871
+      }
+    },
+    {
+      "file": "MSSQL-training.parquet",
+      "sha256": "8a914264139819944b8a9e6cb0629a00d49d7bfe84c8bfd944473d236e072dda",
+      "rows": 10974,
+      "labels": {
+        "MSSQL": 8378,
+        "Benign": 2574,
+        "LDAP": 22
+      }
+    },
+    {
+      "file": "NTP-testing.parquet",
+      "sha256": "dfc492a5b8529197f1b0af95974d2ff44b3ff28c54b5f2387617ff96d1d6e933",
+      "rows": 134674,
+      "labels": {
+        "DrDoS_NTP": 121368,
+        "Benign": 13306
+      }
+    },
+    {
+      "file": "NetBIOS-testing.parquet",
+      "sha256": "f4025dfb9b536e66bb61e9f0dbea704bd3be97861cbf77da23f217f54f61a56e",
+      "rows": 2225,
+      "labels": {
+        "Benign": 1627,
+        "DrDoS_NetBIOS": 598
+      }
+    },
+    {
+      "file": "NetBIOS-training.parquet",
+      "sha256": "4ae45526273c75b2e952aacb4c6697ecf8d28ec48253585643c371d87ed15b4e",
+      "rows": 1631,
+      "labels": {
+        "Benign": 1233,
+        "NetBIOS": 398
+      }
+    },
+    {
+      "file": "Portmap-training.parquet",
+      "sha256": "c6752b53a3fe76c05f5e50187b4903142ad3ef400a347dc82eed8be8b7dacc0c",
+      "rows": 5105,
+      "labels": {
+        "Benign": 4420,
+        "Portmap": 685
+      }
+    },
+    {
+      "file": "SNMP-testing.parquet",
+      "sha256": "db2d02107eeaff243b1855d95866bae413926f131078f18f172910b061b9e0b4",
+      "rows": 4018,
+      "labels": {
+        "DrDoS_SNMP": 2717,
+        "Benign": 1301
+      }
+    },
+    {
+      "file": "Syn-testing.parquet",
+      "sha256": "5b45d05031abfdb01a24c01d5cd8b02865cf0955ecc27ef8b994543ced8a543d",
+      "rows": 907,
+      "labels": {
+        "Syn": 533,
+        "Benign": 374
+      }
+    },
+    {
+      "file": "Syn-training.parquet",
+      "sha256": "7423ec55f42ee81fd60d2e8596bed4eb6a9be6c7ce0f107934f45b27ca68e5e6",
+      "rows": 70336,
+      "labels": {
+        "Syn": 43302,
+        "Benign": 27034
+      }
+    },
+    {
+      "file": "TFTP-testing.parquet",
+      "sha256": "5395c8c41625bd622bfbb9fa19e024894088964e4390108ae233a27ccb3720c8",
+      "rows": 121833,
+      "labels": {
+        "TFTP": 98917,
+        "Benign": 22916
+      }
+    },
+    {
+      "file": "UDP-testing.parquet",
+      "sha256": "41e9c1c677d117f0622443b360c804cacf006e9a22f73b733e44bf9401db654b",
+      "rows": 12462,
+      "labels": {
+        "DrDoS_UDP": 10420,
+        "Benign": 2042
+      }
+    },
+    {
+      "file": "UDP-training.parquet",
+      "sha256": "4ca5ff30e4a5ae6dd1ef850fc5c3a36e7640d3fc8b63ed33c71f89209dbc5034",
+      "rows": 17770,
+      "labels": {
+        "UDP": 14792,
+        "Benign": 2833,
+        "MSSQL": 145
+      }
+    },
+    {
+      "file": "UDPLag-testing.parquet",
+      "sha256": "704b9f1969f00d7bb4200ae27966a22a19958c26a8a2fd5992975db08551fd08",
+      "rows": 12465,
+      "labels": {
+        "UDP-lag": 8872,
+        "Benign": 3542,
+        "WebDDoS": 51
+      }
+    },
+    {
+      "file": "UDPLag-training.parquet",
+      "sha256": "4cfc02ae5b654b8d840102a9827300c2f1deaa4162f799a765c65c029aa35cc9",
+      "rows": 12639,
+      "labels": {
+        "Syn": 5538,
+        "Benign": 3748,
+        "UDP": 3298,
+        "UDPLag": 55
+      }
+    }
+  ],
+  "input_rows": 431371,
+  "conflicting_binary_label_rows_removed": 88,
+  "cross_role_overlap_rows_removed": 11735,
+  "other_duplicate_rows_removed": 5342,
+  "retained_unique_rows": 414206,
+  "executed_rows": 120511,
+  "seed": 42,
+  "features": [
+    "protocol",
+    "flow_duration",
+    "total_fwd_packets",
+    "total_backward_packets",
+    "fwd_packets_length_total",
+    "bwd_packets_length_total",
+    "fwd_packet_length_max",
+    "fwd_packet_length_min",
+    "fwd_packet_length_mean",
+    "fwd_packet_length_std",
+    "bwd_packet_length_max",
+    "bwd_packet_length_min",
+    "bwd_packet_length_mean",
+    "bwd_packet_length_std",
+    "flow_bytes_s",
+    "flow_packets_s",
+    "flow_iat_mean",
+    "flow_iat_std",
+    "flow_iat_max",
+    "flow_iat_min",
+    "fwd_iat_total",
+    "fwd_iat_mean",
+    "fwd_iat_std",
+    "fwd_iat_max",
+    "fwd_iat_min",
+    "bwd_iat_total",
+    "bwd_iat_mean",
+    "bwd_iat_std",
+    "bwd_iat_max",
+    "bwd_iat_min",
+    "fwd_psh_flags",
+    "fwd_header_length",
+    "bwd_header_length",
+    "fwd_packets_s",
+    "bwd_packets_s",
+    "packet_length_min",
+    "packet_length_max",
+    "packet_length_mean",
+    "packet_length_std",
+    "packet_length_variance",
+    "syn_flag_count",
+    "rst_flag_count",
+    "ack_flag_count",
+    "urg_flag_count",
+    "cwe_flag_count",
+    "down_up_ratio",
+    "avg_packet_size",
+    "avg_fwd_segment_size",
+    "avg_bwd_segment_size",
+    "subflow_fwd_packets",
+    "subflow_fwd_bytes",
+    "subflow_bwd_packets",
+    "subflow_bwd_bytes",
+    "init_fwd_win_bytes",
+    "init_bwd_win_bytes",
+    "fwd_act_data_packets",
+    "fwd_seg_size_min",
+    "active_mean",
+    "active_std",
+    "active_max",
+    "active_min",
+    "idle_mean",
+    "idle_std",
+    "idle_max",
+    "idle_min"
+  ],
+  "known_families": [
+    "ldap",
+    "mssql",
+    "netbios",
+    "portmap",
+    "syn",
+    "udp",
+    "udplag"
+  ],
+  "unseen_families": [
+    "dns",
+    "ntp",
+    "snmp",
+    "tftp",
+    "webddos"
+  ],
+  "protocol": "Original filename roles preserved. Stratified random development rows, disjoint sampled test rows. Simulated shuffled windows. No independent captures or verified chronology.",
+  "partitions": {
+    "conformal_cal": {
+      "size": 11638,
+      "mean": 0.6147963567623302
+    },
+    "fusion_scale": {
+      "size": 11638,
+      "mean": 0.6147963567623302
+    },
+    "model_val": {
+      "size": 11638,
+      "mean": 0.6147963567623302
+    },
+    "reference_eval": {
+      "size": 9309,
+      "mean": 0.6147813943495541
+    },
+    "reference_fit": {
+      "size": 9309,
+      "mean": 0.6147813943495541
+    },
+    "test_known": {
+      "size": 10000,
+      "mean": 0.5
+    },
+    "test_mixture": {
+      "size": 6000,
+      "mean": 0.9
+    },
+    "test_unseen": {
+      "size": 10000,
+      "mean": 0.5
+    },
+    "threshold_cal": {
+      "size": 20979,
+      "mean": 0.6150912817579485
+    },
+    "train": {
+      "size": 20000,
+      "mean": 0.61
+    }
+  }
+}

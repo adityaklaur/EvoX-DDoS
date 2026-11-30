@@ -1,0 +1,14 @@
+[
+  "flow_duration",
+  "flow_packets_s",
+  "flow_bytes_s",
+  "fwd_packet_length_mean",
+  "bwd_packet_length_mean",
+  "syn_flag_count",
+  "ack_flag_count",
+  "packet_length_std",
+  "active_mean",
+  "idle_mean",
+  "bwd_packets_s",
+  "down_up_ratio"
+]

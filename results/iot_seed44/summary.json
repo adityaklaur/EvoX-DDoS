@@ -1,0 +1,2190 @@
+{
+  "project_version": "0.3.0",
+  "created_at_utc": "2026-11-17T22:38:39.164991+00:00",
+  "source": "iot_exploratory",
+  "research_status": "SUPPLIED DATA; PROVENANCE AND CAPTURE INDEPENDENCE REQUIRE REVIEW",
+  "config": {
+    "seed": 44,
+    "window_size": 64,
+    "min_class_count": 5,
+    "alpha": 0.1,
+    "warning_alpha": 0.05,
+    "escalation_alpha": 0.01,
+    "n_estimators": 100,
+    "max_depth": 4,
+    "learning_rate": 0.08,
+    "knn_k": 5,
+    "knn_reference_cap": 1500,
+    "reference_cap_per_class": 512,
+    "ridge_alpha": 10.0,
+    "n_jobs": 2,
+    "degradation_delta": 0.1,
+    "degradation_sustain": 2,
+    "bootstrap_repeats": 1000
+  },
+  "features": [
+    "header_length",
+    "protocol_type",
+    "time_to_live",
+    "rate",
+    "fin_flag_number",
+    "syn_flag_number",
+    "rst_flag_number",
+    "psh_flag_number",
+    "ack_flag_number",
+    "ece_flag_number",
+    "cwr_flag_number",
+    "ack_count",
+    "syn_count",
+    "fin_count",
+    "rst_count",
+    "http",
+    "https",
+    "dns",
+    "telnet",
+    "smtp",
+    "ssh",
+    "irc",
+    "tcp",
+    "udp",
+    "dhcp",
+    "arp",
+    "icmp",
+    "igmp",
+    "ipv",
+    "llc",
+    "total_sum",
+    "min_packet_size",
+    "max_packet_size",
+    "mean_packet_size",
+    "std_packet_size",
+    "inter_arrival_time",
+    "packet_count",
+    "packet_size_variance"
+  ],
+  "data_audit": {
+    "rows": 88000,
+    "features": [
+      "header_length",
+      "protocol_type",
+      "time_to_live",
+      "rate",
+      "fin_flag_number",
+      "syn_flag_number",
+      "rst_flag_number",
+      "psh_flag_number",
+      "ack_flag_number",
+      "ece_flag_number",
+      "cwr_flag_number",
+      "ack_count",
+      "syn_count",
+      "fin_count",
+      "rst_count",
+      "http",
+      "https",
+      "dns",
+      "telnet",
+      "smtp",
+      "ssh",
+      "irc",
+      "tcp",
+      "udp",
+      "dhcp",
+      "arp",
+      "icmp",
+      "igmp",
+      "ipv",
+      "llc",
+      "total_sum",
+      "min_packet_size",
+      "max_packet_size",
+      "mean_packet_size",
+      "std_packet_size",
+      "inter_arrival_time",
+      "packet_count",
+      "packet_size_variance"
+    ],
+    "held_out_families": [
+      "ddos_http_flood",
+      "ddos_slowloris"
+    ],
+    "nonfinite_cells": 0,
+    "duplicate_rows": 0,
+    "partitions": {
+      "conformal_cal": {
+        "rows": 8000,
+        "captures": 1,
+        "families": {
+          "benign": 4000,
+          "ddos_icmp_fragmentation": 575,
+          "ddos_icmp_flood": 498,
+          "ddos_udp_flood": 438,
+          "ddos_pshack_flood": 415,
+          "ddos_udp_fragmentation": 401,
+          "ddos_ack_fragmentation": 378,
+          "ddos_tcp_flood": 352,
+          "ddos_syn_flood": 339,
+          "ddos_rstfinflood": 339,
+          "ddos_synonymousip_flood": 265
+        }
+      },
+      "fusion_scale": {
+        "rows": 6000,
+        "captures": 1,
+        "families": {
+          "benign": 3000,
+          "ddos_icmp_fragmentation": 415,
+          "ddos_icmp_flood": 401,
+          "ddos_udp_flood": 316,
+          "ddos_ack_fragmentation": 303,
+          "ddos_tcp_flood": 294,
+          "ddos_rstfinflood": 271,
+          "ddos_pshack_flood": 267,
+          "ddos_syn_flood": 262,
+          "ddos_udp_fragmentation": 260,
+          "ddos_synonymousip_flood": 211
+        }
+      },
+      "model_val": {
+        "rows": 8000,
+        "captures": 1,
+        "families": {
+          "benign": 4000,
+          "ddos_icmp_fragmentation": 546,
+          "ddos_icmp_flood": 508,
+          "ddos_udp_flood": 435,
+          "ddos_udp_fragmentation": 418,
+          "ddos_ack_fragmentation": 405,
+          "ddos_tcp_flood": 374,
+          "ddos_syn_flood": 362,
+          "ddos_pshack_flood": 360,
+          "ddos_rstfinflood": 301,
+          "ddos_synonymousip_flood": 291
+        }
+      },
+      "reference_eval": {
+        "rows": 8000,
+        "captures": 1,
+        "families": {
+          "benign": 4000,
+          "ddos_icmp_fragmentation": 588,
+          "ddos_icmp_flood": 492,
+          "ddos_udp_flood": 427,
+          "ddos_ack_fragmentation": 426,
+          "ddos_tcp_flood": 396,
+          "ddos_udp_fragmentation": 391,
+          "ddos_pshack_flood": 362,
+          "ddos_syn_flood": 349,
+          "ddos_rstfinflood": 324,
+          "ddos_synonymousip_flood": 245
+        }
+      },
+      "reference_fit": {
+        "rows": 8000,
+        "captures": 1,
+        "families": {
+          "benign": 4000,
+          "ddos_icmp_fragmentation": 615,
+          "ddos_icmp_flood": 490,
+          "ddos_udp_flood": 458,
+          "ddos_udp_fragmentation": 402,
+          "ddos_ack_fragmentation": 396,
+          "ddos_tcp_flood": 371,
+          "ddos_pshack_flood": 359,
+          "ddos_syn_flood": 355,
+          "ddos_rstfinflood": 305,
+          "ddos_synonymousip_flood": 249
+        }
+      },
+      "test_known": {
+        "rows": 8000,
+        "captures": 1,
+        "families": {
+          "benign": 4000,
+          "ddos_icmp_fragmentation": 741,
+          "ddos_udp_flood": 459,
+          "ddos_icmp_flood": 440,
+          "ddos_rstfinflood": 391,
+          "ddos_syn_flood": 373,
+          "ddos_pshack_flood": 369,
+          "ddos_udp_fragmentation": 359,
+          "ddos_tcp_flood": 354,
+          "ddos_ack_fragmentation": 338,
+          "ddos_synonymousip_flood": 176
+        }
+      },
+      "test_mixture": {
+        "rows": 4000,
+        "captures": 1,
+        "families": {
+          "ddos_icmp_fragmentation": 630,
+          "ddos_udp_flood": 414,
+          "ddos_icmp_flood": 411,
+          "benign": 400,
+          "ddos_syn_flood": 367,
+          "ddos_udp_fragmentation": 348,
+          "ddos_rstfinflood": 340,
+          "ddos_ack_fragmentation": 318,
+          "ddos_pshack_flood": 312,
+          "ddos_tcp_flood": 282,
+          "ddos_synonymousip_flood": 178
+        }
+      },
+      "test_unseen": {
+        "rows": 4000,
+        "captures": 1,
+        "families": {
+          "benign": 2000,
+          "ddos_http_flood": 1016,
+          "ddos_slowloris": 984
+        }
+      },
+      "threshold_cal": {
+        "rows": 10000,
+        "captures": 1,
+        "families": {
+          "benign": 5000,
+          "ddos_icmp_fragmentation": 771,
+          "ddos_icmp_flood": 598,
+          "ddos_udp_flood": 549,
+          "ddos_ack_fragmentation": 511,
+          "ddos_udp_fragmentation": 509,
+          "ddos_tcp_flood": 449,
+          "ddos_pshack_flood": 438,
+          "ddos_rstfinflood": 420,
+          "ddos_syn_flood": 406,
+          "ddos_synonymousip_flood": 349
+        }
+      },
+      "train": {
+        "rows": 24000,
+        "captures": 1,
+        "families": {
+          "benign": 12000,
+          "ddos_icmp_fragmentation": 1783,
+          "ddos_icmp_flood": 1454,
+          "ddos_udp_flood": 1230,
+          "ddos_ack_fragmentation": 1224,
+          "ddos_udp_fragmentation": 1166,
+          "ddos_tcp_flood": 1164,
+          "ddos_pshack_flood": 1111,
+          "ddos_syn_flood": 1054,
+          "ddos_rstfinflood": 997,
+          "ddos_synonymousip_flood": 817
+        }
+      }
+    }
+  },
+  "input_provenance": {
+    "total_rows_scanned": 46776697,
+    "rows_selected_before_dedup": 768000,
+    "features": [
+      "header_length",
+      "protocol_type",
+      "time_to_live",
+      "rate",
+      "fin_flag_number",
+      "syn_flag_number",
+      "rst_flag_number",
+      "psh_flag_number",
+      "ack_flag_number",
+      "ece_flag_number",
+      "cwr_flag_number",
+      "ack_count",
+      "syn_count",
+      "fin_count",
+      "rst_count",
+      "http",
+      "https",
+      "dns",
+      "telnet",
+      "smtp",
+      "ssh",
+      "irc",
+      "tcp",
+      "udp",
+      "dhcp",
+      "arp",
+      "icmp",
+      "igmp",
+      "ipv",
+      "llc",
+      "total_sum",
+      "min_packet_size",
+      "max_packet_size",
+      "mean_packet_size",
+      "std_packet_size",
+      "inter_arrival_time",
+      "packet_count",
+      "packet_size_variance"
+    ],
+    "source_counts": [
+      {
+        "source_file": "Benign_Final/BenignTraffic.pcap.csv",
+        "label": "BenignTraffic",
+        "rows": 362361
+      },
+      {
+        "source_file": "Benign_Final/BenignTraffic1.pcap.csv",
+        "label": "BenignTraffic",
+        "rows": 295585
+      },
+      {
+        "source_file": "Benign_Final/BenignTraffic3.pcap.csv",
+        "label": "BenignTraffic",
+        "rows": 129832
+      },
+      {
+        "source_file": "DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation.pcap.csv",
+        "label": "DDoS-ACK_Fragmentation",
+        "rows": 25090
+      },
+      {
+        "source_file": "DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation10.pcap.csv",
+        "label": "DDoS-ACK_Fragmentation",
+        "rows": 22750
+      },
+      {
+        "source_file": "DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation6.pcap.csv",
+        "label": "DDoS-ACK_Fragmentation",
+        "rows": 22144
+      },
+      {
+        "source_file": "DDoS-ICMP_Flood/DDoS-ICMP_Flood11.pcap.csv",
+        "label": "DDoS-ICMP_Flood",
+        "rows": 268373
+      },
+      {
+        "source_file": "DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation2.pcap.csv",
+        "label": "DDoS-ACK_Fragmentation",
+        "rows": 22550
+      },
+      {
+        "source_file": "DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation3.pcap.csv",
+        "label": "DDoS-ACK_Fragmentation",
+        "rows": 22820
+      },
+      {
+        "source_file": "DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation9.pcap.csv",
+        "label": "DDoS-ACK_Fragmentation",
+        "rows": 25880
+      },
+      {
+        "source_file": "DDoS-HTTP_Flood/DDoS-HTTP_Flood-.pcap.csv",
+        "label": "DDoS-HTTP_Flood",
+        "rows": 28790
+      },
+      {
+        "source_file": "DDoS-ICMP_Flood/DDoS-ICMP_Flood12.pcap.csv",
+        "label": "DDoS-ICMP_Flood",
+        "rows": 268218
+      },
+      {
+        "source_file": "DDoS-ICMP_Flood/DDoS-ICMP_Flood15.pcap.csv",
+        "label": "DDoS-ICMP_Flood",
+        "rows": 263840
+      },
+      {
+        "source_file": "Benign_Final/BenignTraffic2.pcap.csv",
+        "label": "BenignTraffic",
+        "rows": 310413
+      },
+      {
+        "source_file": "DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation11.pcap.csv",
+        "label": "DDoS-ACK_Fragmentation",
+        "rows": 22761
+      },
+      {
+        "source_file": "DDoS-ICMP_Flood/DDoS-ICMP_Flood.pcap.csv",
+        "label": "DDoS-ICMP_Flood",
+        "rows": 268010
+      },
+      {
+        "source_file": "DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation1.pcap.csv",
+        "label": "DDoS-ACK_Fragmentation",
+        "rows": 22416
+      },
+      {
+        "source_file": "DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation4.pcap.csv",
+        "label": "DDoS-ACK_Fragmentation",
+        "rows": 22483
+      },
+      {
+        "source_file": "DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation7.pcap.csv",
+        "label": "DDoS-ACK_Fragmentation",
+        "rows": 22253
+      },
+      {
+        "source_file": "DDoS-ICMP_Flood/DDoS-ICMP_Flood1.pcap.csv",
+        "label": "DDoS-ICMP_Flood",
+        "rows": 268903
+      },
+      {
+        "source_file": "DDoS-ICMP_Flood/DDoS-ICMP_Flood14.pcap.csv",
+        "label": "DDoS-ICMP_Flood",
+        "rows": 266548
+      },
+      {
+        "source_file": "DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation12.pcap.csv",
+        "label": "DDoS-ACK_Fragmentation",
+        "rows": 9482
+      },
+      {
+        "source_file": "DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation5.pcap.csv",
+        "label": "DDoS-ACK_Fragmentation",
+        "rows": 21977
+      },
+      {
+        "source_file": "DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation8.pcap.csv",
+        "label": "DDoS-ACK_Fragmentation",
+        "rows": 22469
+      },
+      {
+        "source_file": "DDoS-ICMP_Flood/DDoS-ICMP_Flood10.pcap.csv",
+        "label": "DDoS-ICMP_Flood",
+        "rows": 268527
+      },
+      {
+        "source_file": "DDoS-ICMP_Flood/DDoS-ICMP_Flood13.pcap.csv",
+        "label": "DDoS-ICMP_Flood",
+        "rows": 266839
+      },
+      {
+        "source_file": "DDoS-ICMP_Flood/DDoS-ICMP_Flood16.pcap.csv",
+        "label": "DDoS-ICMP_Flood",
+        "rows": 249338
+      },
+      {
+        "source_file": "DDoS-ICMP_Flood/DDoS-ICMP_Flood17.pcap.csv",
+        "label": "DDoS-ICMP_Flood",
+        "rows": 267895
+      },
+      {
+        "source_file": "DDoS-ICMP_Flood/DDoS-ICMP_Flood18.pcap.csv",
+        "label": "DDoS-ICMP_Flood",
+        "rows": 269201
+      },
+      {
+        "source_file": "DDoS-ICMP_Flood/DDoS-ICMP_Flood2.pcap.csv",
+        "label": "DDoS-ICMP_Flood",
+        "rows": 264070
+      },
+      {
+        "source_file": "DDoS-ICMP_Flood/DDoS-ICMP_Flood19.pcap.csv",
+        "label": "DDoS-ICMP_Flood",
+        "rows": 268311
+      },
+      {
+        "source_file": "DDoS-ICMP_Flood/DDoS-ICMP_Flood20.pcap.csv",
+        "label": "DDoS-ICMP_Flood",
+        "rows": 265195
+      },
+      {
+        "source_file": "DDoS-ICMP_Flood/DDoS-ICMP_Flood21.pcap.csv",
+        "label": "DDoS-ICMP_Flood",
+        "rows": 268530
+      },
+      {
+        "source_file": "DDoS-ICMP_Flood/DDoS-ICMP_Flood23.pcap.csv",
+        "label": "DDoS-ICMP_Flood",
+        "rows": 268450
+      },
+      {
+        "source_file": "DDoS-ICMP_Flood/DDoS-ICMP_Flood22.pcap.csv",
+        "label": "DDoS-ICMP_Flood",
+        "rows": 266941
+      },
+      {
+        "source_file": "DDoS-ICMP_Flood/DDoS-ICMP_Flood3.pcap.csv",
+        "label": "DDoS-ICMP_Flood",
+        "rows": 261484
+      },
+      {
+        "source_file": "DDoS-ICMP_Flood/DDoS-ICMP_Flood24.pcap.csv",
+        "label": "DDoS-ICMP_Flood",
+        "rows": 267505
+      },
+      {
+        "source_file": "DDoS-ICMP_Flood/DDoS-ICMP_Flood26.pcap.csv",
+        "label": "DDoS-ICMP_Flood",
+        "rows": 268424
+      },
+      {
+        "source_file": "DDoS-ICMP_Flood/DDoS-ICMP_Flood25.pcap.csv",
+        "label": "DDoS-ICMP_Flood",
+        "rows": 266632
+      },
+      {
+        "source_file": "DDoS-ICMP_Flood/DDoS-ICMP_Flood4.pcap.csv",
+        "label": "DDoS-ICMP_Flood",
+        "rows": 267814
+      },
+      {
+        "source_file": "DDoS-ICMP_Flood/DDoS-ICMP_Flood6.pcap.csv",
+        "label": "DDoS-ICMP_Flood",
+        "rows": 268788
+      },
+      {
+        "source_file": "DDoS-ICMP_Flood/DDoS-ICMP_Flood5.pcap.csv",
+        "label": "DDoS-ICMP_Flood",
+        "rows": 268142
+      },
+      {
+        "source_file": "DDoS-ICMP_Flood/DDoS-ICMP_Flood7.pcap.csv",
+        "label": "DDoS-ICMP_Flood",
+        "rows": 268462
+      },
+      {
+        "source_file": "DDoS-ICMP_Flood/DDoS-ICMP_Flood9.pcap.csv",
+        "label": "DDoS-ICMP_Flood",
+        "rows": 268154
+      },
+      {
+        "source_file": "DDoS-ICMP_Flood/DDoS-ICMP_Flood8.pcap.csv",
+        "label": "DDoS-ICMP_Flood",
+        "rows": 267907
+      },
+      {
+        "source_file": "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation.pcap.csv",
+        "label": "DDoS-ICMP_Fragmentation",
+        "rows": 20696
+      },
+      {
+        "source_file": "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation1.pcap.csv",
+        "label": "DDoS-ICMP_Fragmentation",
+        "rows": 22527
+      },
+      {
+        "source_file": "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation10.pcap.csv",
+        "label": "DDoS-ICMP_Fragmentation",
+        "rows": 22742
+      },
+      {
+        "source_file": "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation11.pcap.csv",
+        "label": "DDoS-ICMP_Fragmentation",
+        "rows": 22529
+      },
+      {
+        "source_file": "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation15.pcap.csv",
+        "label": "DDoS-ICMP_Fragmentation",
+        "rows": 22276
+      },
+      {
+        "source_file": "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation12.pcap.csv",
+        "label": "DDoS-ICMP_Fragmentation",
+        "rows": 22931
+      },
+      {
+        "source_file": "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation14.pcap.csv",
+        "label": "DDoS-ICMP_Fragmentation",
+        "rows": 22717
+      },
+      {
+        "source_file": "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation16.pcap.csv",
+        "label": "DDoS-ICMP_Fragmentation",
+        "rows": 23046
+      },
+      {
+        "source_file": "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation13.pcap.csv",
+        "label": "DDoS-ICMP_Fragmentation",
+        "rows": 22574
+      },
+      {
+        "source_file": "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation17.pcap.csv",
+        "label": "DDoS-ICMP_Fragmentation",
+        "rows": 25135
+      },
+      {
+        "source_file": "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation18.pcap.csv",
+        "label": "DDoS-ICMP_Fragmentation",
+        "rows": 22521
+      },
+      {
+        "source_file": "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation2.pcap.csv",
+        "label": "DDoS-ICMP_Fragmentation",
+        "rows": 22617
+      },
+      {
+        "source_file": "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation5.pcap.csv",
+        "label": "DDoS-ICMP_Fragmentation",
+        "rows": 22421
+      },
+      {
+        "source_file": "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation19.pcap.csv",
+        "label": "DDoS-ICMP_Fragmentation",
+        "rows": 19866
+      },
+      {
+        "source_file": "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation3.pcap.csv",
+        "label": "DDoS-ICMP_Fragmentation",
+        "rows": 23381
+      },
+      {
+        "source_file": "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation6.pcap.csv",
+        "label": "DDoS-ICMP_Fragmentation",
+        "rows": 22335
+      },
+      {
+        "source_file": "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation7.pcap.csv",
+        "label": "DDoS-ICMP_Fragmentation",
+        "rows": 22783
+      },
+      {
+        "source_file": "DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood1.pcap.csv",
+        "label": "DDoS-PSHACK_Flood",
+        "rows": 269067
+      },
+      {
+        "source_file": "DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood10.pcap.csv",
+        "label": "DDoS-PSHACK_Flood",
+        "rows": 265553
+      },
+      {
+        "source_file": "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation4.pcap.csv",
+        "label": "DDoS-ICMP_Fragmentation",
+        "rows": 23567
+      },
+      {
+        "source_file": "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation9.pcap.csv",
+        "label": "DDoS-ICMP_Fragmentation",
+        "rows": 23289
+      },
+      {
+        "source_file": "DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood.pcap.csv",
+        "label": "DDoS-PSHACK_Flood",
+        "rows": 267811
+      },
+      {
+        "source_file": "DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood11.pcap.csv",
+        "label": "DDoS-PSHACK_Flood",
+        "rows": 267192
+      },
+      {
+        "source_file": "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation8.pcap.csv",
+        "label": "DDoS-ICMP_Fragmentation",
+        "rows": 22537
+      },
+      {
+        "source_file": "DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood12.pcap.csv",
+        "label": "DDoS-PSHACK_Flood",
+        "rows": 266453
+      },
+      {
+        "source_file": "DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood14.pcap.csv",
+        "label": "DDoS-PSHACK_Flood",
+        "rows": 267545
+      },
+      {
+        "source_file": "DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood13.pcap.csv",
+        "label": "DDoS-PSHACK_Flood",
+        "rows": 268539
+      },
+      {
+        "source_file": "DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood15.pcap.csv",
+        "label": "DDoS-PSHACK_Flood",
+        "rows": 78907
+      },
+      {
+        "source_file": "DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood2.pcap.csv",
+        "label": "DDoS-PSHACK_Flood",
+        "rows": 268128
+      },
+      {
+        "source_file": "DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood3.pcap.csv",
+        "label": "DDoS-PSHACK_Flood",
+        "rows": 268033
+      },
+      {
+        "source_file": "DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood4.pcap.csv",
+        "label": "DDoS-PSHACK_Flood",
+        "rows": 268329
+      },
+      {
+        "source_file": "DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood5.pcap.csv",
+        "label": "DDoS-PSHACK_Flood",
+        "rows": 268533
+      },
+      {
+        "source_file": "DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood6.pcap.csv",
+        "label": "DDoS-PSHACK_Flood",
+        "rows": 268242
+      },
+      {
+        "source_file": "DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood8.pcap.csv",
+        "label": "DDoS-PSHACK_Flood",
+        "rows": 268783
+      },
+      {
+        "source_file": "DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood9.pcap.csv",
+        "label": "DDoS-PSHACK_Flood",
+        "rows": 265956
+      },
+      {
+        "source_file": "DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood7.pcap.csv",
+        "label": "DDoS-PSHACK_Flood",
+        "rows": 267701
+      },
+      {
+        "source_file": "DDoS-RSTFINFLOOD/DDoS-RSTFINFlood.pcap.csv",
+        "label": "DDoS-RSTFINFlood",
+        "rows": 266934
+      },
+      {
+        "source_file": "DDoS-RSTFINFLOOD/DDoS-RSTFINFlood10.pcap.csv",
+        "label": "DDoS-RSTFINFlood",
+        "rows": 268564
+      },
+      {
+        "source_file": "DDoS-RSTFINFLOOD/DDoS-RSTFINFlood1.pcap.csv",
+        "label": "DDoS-RSTFINFlood",
+        "rows": 265364
+      },
+      {
+        "source_file": "DDoS-RSTFINFLOOD/DDoS-RSTFINFlood12.pcap.csv",
+        "label": "DDoS-RSTFINFlood",
+        "rows": 266782
+      },
+      {
+        "source_file": "DDoS-RSTFINFLOOD/DDoS-RSTFINFlood11.pcap.csv",
+        "label": "DDoS-RSTFINFlood",
+        "rows": 265702
+      },
+      {
+        "source_file": "DDoS-RSTFINFLOOD/DDoS-RSTFINFlood14.pcap.csv",
+        "label": "DDoS-RSTFINFlood",
+        "rows": 268668
+      },
+      {
+        "source_file": "DDoS-RSTFINFLOOD/DDoS-RSTFINFlood13.pcap.csv",
+        "label": "DDoS-RSTFINFlood",
+        "rows": 268730
+      },
+      {
+        "source_file": "DDoS-RSTFINFLOOD/DDoS-RSTFINFlood2.pcap.csv",
+        "label": "DDoS-RSTFINFlood",
+        "rows": 265781
+      },
+      {
+        "source_file": "DDoS-RSTFINFLOOD/DDoS-RSTFINFlood15.pcap.csv",
+        "label": "DDoS-RSTFINFlood",
+        "rows": 62551
+      },
+      {
+        "source_file": "DDoS-RSTFINFLOOD/DDoS-RSTFINFlood5.pcap.csv",
+        "label": "DDoS-RSTFINFlood",
+        "rows": 268563
+      },
+      {
+        "source_file": "DDoS-RSTFINFLOOD/DDoS-RSTFINFlood3.pcap.csv",
+        "label": "DDoS-RSTFINFlood",
+        "rows": 265518
+      },
+      {
+        "source_file": "DDoS-RSTFINFLOOD/DDoS-RSTFINFlood6.pcap.csv",
+        "label": "DDoS-RSTFINFlood",
+        "rows": 242421
+      },
+      {
+        "source_file": "DDoS-RSTFINFLOOD/DDoS-RSTFINFlood4.pcap.csv",
+        "label": "DDoS-RSTFINFlood",
+        "rows": 268357
+      },
+      {
+        "source_file": "DDoS-RSTFINFLOOD/DDoS-RSTFINFlood9.pcap.csv",
+        "label": "DDoS-RSTFINFlood",
+        "rows": 267317
+      },
+      {
+        "source_file": "DDoS-RSTFINFLOOD/DDoS-RSTFINFlood7.pcap.csv",
+        "label": "DDoS-RSTFINFlood",
+        "rows": 265297
+      },
+      {
+        "source_file": "DDoS-RSTFINFLOOD/DDoS-RSTFINFlood8.pcap.csv",
+        "label": "DDoS-RSTFINFlood",
+        "rows": 268730
+      },
+      {
+        "source_file": "DDoS-SYN_Flood/DDoS-SYN_Flood.pcap.csv",
+        "label": "DDoS-SYN_Flood",
+        "rows": 266024
+      },
+      {
+        "source_file": "DDoS-SYN_Flood/DDoS-SYN_Flood1.pcap.csv",
+        "label": "DDoS-SYN_Flood",
+        "rows": 267197
+      },
+      {
+        "source_file": "DDoS-SYN_Flood/DDoS-SYN_Flood10.pcap.csv",
+        "label": "DDoS-SYN_Flood",
+        "rows": 267692
+      },
+      {
+        "source_file": "DDoS-SYN_Flood/DDoS-SYN_Flood11.pcap.csv",
+        "label": "DDoS-SYN_Flood",
+        "rows": 266507
+      },
+      {
+        "source_file": "DDoS-SYN_Flood/DDoS-SYN_Flood12.pcap.csv",
+        "label": "DDoS-SYN_Flood",
+        "rows": 268242
+      },
+      {
+        "source_file": "DDoS-SYN_Flood/DDoS-SYN_Flood13.pcap.csv",
+        "label": "DDoS-SYN_Flood",
+        "rows": 268015
+      },
+      {
+        "source_file": "DDoS-SYN_Flood/DDoS-SYN_Flood14.pcap.csv",
+        "label": "DDoS-SYN_Flood",
+        "rows": 264392
+      },
+      {
+        "source_file": "DDoS-SYN_Flood/DDoS-SYN_Flood2.pcap.csv",
+        "label": "DDoS-SYN_Flood",
+        "rows": 268427
+      },
+      {
+        "source_file": "DDoS-SYN_Flood/DDoS-SYN_Flood3.pcap.csv",
+        "label": "DDoS-SYN_Flood",
+        "rows": 268354
+      },
+      {
+        "source_file": "DDoS-SYN_Flood/DDoS-SYN_Flood15.pcap.csv",
+        "label": "DDoS-SYN_Flood",
+        "rows": 137254
+      },
+      {
+        "source_file": "DDoS-SYN_Flood/DDoS-SYN_Flood4.pcap.csv",
+        "label": "DDoS-SYN_Flood",
+        "rows": 191158
+      },
+      {
+        "source_file": "DDoS-SYN_Flood/DDoS-SYN_Flood5.pcap.csv",
+        "label": "DDoS-SYN_Flood",
+        "rows": 267275
+      },
+      {
+        "source_file": "DDoS-SYN_Flood/DDoS-SYN_Flood7.pcap.csv",
+        "label": "DDoS-SYN_Flood",
+        "rows": 265072
+      },
+      {
+        "source_file": "DDoS-SYN_Flood/DDoS-SYN_Flood6.pcap.csv",
+        "label": "DDoS-SYN_Flood",
+        "rows": 267846
+      },
+      {
+        "source_file": "DDoS-SYN_Flood/DDoS-SYN_Flood8.pcap.csv",
+        "label": "DDoS-SYN_Flood",
+        "rows": 260194
+      },
+      {
+        "source_file": "DDoS-SYN_Flood/DDoS-SYN_Flood9.pcap.csv",
+        "label": "DDoS-SYN_Flood",
+        "rows": 265530
+      },
+      {
+        "source_file": "DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood1.pcap.csv",
+        "label": "DDoS-SynonymousIP_Flood",
+        "rows": 268318
+      },
+      {
+        "source_file": "DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood10.pcap.csv",
+        "label": "DDoS-SynonymousIP_Flood",
+        "rows": 265192
+      },
+      {
+        "source_file": "DDoS-SlowLoris/DDoS-SlowLoris.pcap.csv",
+        "label": "DDoS-SlowLoris",
+        "rows": 23426
+      },
+      {
+        "source_file": "DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood.pcap.csv",
+        "label": "DDoS-SynonymousIP_Flood",
+        "rows": 268626
+      },
+      {
+        "source_file": "DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood11.pcap.csv",
+        "label": "DDoS-SynonymousIP_Flood",
+        "rows": 268395
+      },
+      {
+        "source_file": "DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood13.pcap.csv",
+        "label": "DDoS-SynonymousIP_Flood",
+        "rows": 127048
+      },
+      {
+        "source_file": "DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood2.pcap.csv",
+        "label": "DDoS-SynonymousIP_Flood",
+        "rows": 268216
+      },
+      {
+        "source_file": "DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood12.pcap.csv",
+        "label": "DDoS-SynonymousIP_Flood",
+        "rows": 267995
+      },
+      {
+        "source_file": "DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood5.pcap.csv",
+        "label": "DDoS-SynonymousIP_Flood",
+        "rows": 265152
+      },
+      {
+        "source_file": "DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood3.pcap.csv",
+        "label": "DDoS-SynonymousIP_Flood",
+        "rows": 268323
+      },
+      {
+        "source_file": "DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood4.pcap.csv",
+        "label": "DDoS-SynonymousIP_Flood",
+        "rows": 268511
+      },
+      {
+        "source_file": "DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood6.pcap.csv",
+        "label": "DDoS-SynonymousIP_Flood",
+        "rows": 262517
+      },
+      {
+        "source_file": "DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood7.pcap.csv",
+        "label": "DDoS-SynonymousIP_Flood",
+        "rows": 267650
+      },
+      {
+        "source_file": "DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood8.pcap.csv",
+        "label": "DDoS-SynonymousIP_Flood",
+        "rows": 267851
+      },
+      {
+        "source_file": "DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood9.pcap.csv",
+        "label": "DDoS-SynonymousIP_Flood",
+        "rows": 264339
+      },
+      {
+        "source_file": "DDoS-TCP_Flood/DDoS-TCP_Flood.pcap.csv",
+        "label": "DDoS-TCP_Flood",
+        "rows": 265776
+      },
+      {
+        "source_file": "DDoS-TCP_Flood/DDoS-TCP_Flood1.pcap.csv",
+        "label": "DDoS-TCP_Flood",
+        "rows": 267364
+      },
+      {
+        "source_file": "DDoS-TCP_Flood/DDoS-TCP_Flood10.pcap.csv",
+        "label": "DDoS-TCP_Flood",
+        "rows": 264404
+      },
+      {
+        "source_file": "DDoS-TCP_Flood/DDoS-TCP_Flood11.pcap.csv",
+        "label": "DDoS-TCP_Flood",
+        "rows": 260145
+      },
+      {
+        "source_file": "DDoS-TCP_Flood/DDoS-TCP_Flood13.pcap.csv",
+        "label": "DDoS-TCP_Flood",
+        "rows": 268365
+      },
+      {
+        "source_file": "DDoS-TCP_Flood/DDoS-TCP_Flood12.pcap.csv",
+        "label": "DDoS-TCP_Flood",
+        "rows": 267983
+      },
+      {
+        "source_file": "DDoS-TCP_Flood/DDoS-TCP_Flood14.pcap.csv",
+        "label": "DDoS-TCP_Flood",
+        "rows": 265920
+      },
+      {
+        "source_file": "DDoS-TCP_Flood/DDoS-TCP_Flood15.pcap.csv",
+        "label": "DDoS-TCP_Flood",
+        "rows": 267289
+      },
+      {
+        "source_file": "DDoS-TCP_Flood/DDoS-TCP_Flood16.pcap.csv",
+        "label": "DDoS-TCP_Flood",
+        "rows": 267718
+      },
+      {
+        "source_file": "DDoS-TCP_Flood/DDoS-TCP_Flood17.pcap.csv",
+        "label": "DDoS-TCP_Flood",
+        "rows": 92792
+      },
+      {
+        "source_file": "DDoS-TCP_Flood/DDoS-TCP_Flood3.pcap.csv",
+        "label": "DDoS-TCP_Flood",
+        "rows": 267384
+      },
+      {
+        "source_file": "DDoS-TCP_Flood/DDoS-TCP_Flood2.pcap.csv",
+        "label": "DDoS-TCP_Flood",
+        "rows": 268248
+      },
+      {
+        "source_file": "DDoS-TCP_Flood/DDoS-TCP_Flood4.pcap.csv",
+        "label": "DDoS-TCP_Flood",
+        "rows": 196253
+      },
+      {
+        "source_file": "DDoS-TCP_Flood/DDoS-TCP_Flood5.pcap.csv",
+        "label": "DDoS-TCP_Flood",
+        "rows": 215399
+      },
+      {
+        "source_file": "DDoS-TCP_Flood/DDoS-TCP_Flood7.pcap.csv",
+        "label": "DDoS-TCP_Flood",
+        "rows": 267755
+      },
+      {
+        "source_file": "DDoS-TCP_Flood/DDoS-TCP_Flood6.pcap.csv",
+        "label": "DDoS-TCP_Flood",
+        "rows": 262386
+      },
+      {
+        "source_file": "DDoS-UDP_Flood/DDoS-UDP_Flood.pcap.csv",
+        "label": "DDoS-UDP_Flood",
+        "rows": 266605
+      },
+      {
+        "source_file": "DDoS-TCP_Flood/DDoS-TCP_Flood8.pcap.csv",
+        "label": "DDoS-TCP_Flood",
+        "rows": 267999
+      },
+      {
+        "source_file": "DDoS-TCP_Flood/DDoS-TCP_Flood9.pcap.csv",
+        "label": "DDoS-TCP_Flood",
+        "rows": 264469
+      },
+      {
+        "source_file": "DDoS-UDP_Flood/DDoS-UDP_Flood1.pcap.csv",
+        "label": "DDoS-UDP_Flood",
+        "rows": 266848
+      },
+      {
+        "source_file": "DDoS-UDP_Flood/DDoS-UDP_Flood10.pcap.csv",
+        "label": "DDoS-UDP_Flood",
+        "rows": 261898
+      },
+      {
+        "source_file": "DDoS-UDP_Flood/DDoS-UDP_Flood11.pcap.csv",
+        "label": "DDoS-UDP_Flood",
+        "rows": 266080
+      },
+      {
+        "source_file": "DDoS-UDP_Flood/DDoS-UDP_Flood13.pcap.csv",
+        "label": "DDoS-UDP_Flood",
+        "rows": 267714
+      },
+      {
+        "source_file": "DDoS-UDP_Flood/DDoS-UDP_Flood14.pcap.csv",
+        "label": "DDoS-UDP_Flood",
+        "rows": 268391
+      },
+      {
+        "source_file": "DDoS-UDP_Flood/DDoS-UDP_Flood12.pcap.csv",
+        "label": "DDoS-UDP_Flood",
+        "rows": 265580
+      },
+      {
+        "source_file": "DDoS-UDP_Flood/DDoS-UDP_Flood15.pcap.csv",
+        "label": "DDoS-UDP_Flood",
+        "rows": 266491
+      },
+      {
+        "source_file": "DDoS-UDP_Flood/DDoS-UDP_Flood16.pcap.csv",
+        "label": "DDoS-UDP_Flood",
+        "rows": 267262
+      },
+      {
+        "source_file": "DDoS-UDP_Flood/DDoS-UDP_Flood17.pcap.csv",
+        "label": "DDoS-UDP_Flood",
+        "rows": 266050
+      },
+      {
+        "source_file": "DDoS-UDP_Flood/DDoS-UDP_Flood19.pcap.csv",
+        "label": "DDoS-UDP_Flood",
+        "rows": 267985
+      },
+      {
+        "source_file": "DDoS-UDP_Flood/DDoS-UDP_Flood18.pcap.csv",
+        "label": "DDoS-UDP_Flood",
+        "rows": 266620
+      },
+      {
+        "source_file": "DDoS-UDP_Flood/DDoS-UDP_Flood2.pcap.csv",
+        "label": "DDoS-UDP_Flood",
+        "rows": 265667
+      },
+      {
+        "source_file": "DDoS-UDP_Flood/DDoS-UDP_Flood20.pcap.csv",
+        "label": "DDoS-UDP_Flood",
+        "rows": 79331
+      },
+      {
+        "source_file": "DDoS-UDP_Flood/DDoS-UDP_Flood3.pcap.csv",
+        "label": "DDoS-UDP_Flood",
+        "rows": 267399
+      },
+      {
+        "source_file": "DDoS-UDP_Flood/DDoS-UDP_Flood5.pcap.csv",
+        "label": "DDoS-UDP_Flood",
+        "rows": 267530
+      },
+      {
+        "source_file": "DDoS-UDP_Flood/DDoS-UDP_Flood4.pcap.csv",
+        "label": "DDoS-UDP_Flood",
+        "rows": 266899
+      },
+      {
+        "source_file": "DDoS-UDP_Flood/DDoS-UDP_Flood8.pcap.csv",
+        "label": "DDoS-UDP_Flood",
+        "rows": 268068
+      },
+      {
+        "source_file": "DDoS-UDP_Flood/DDoS-UDP_Flood6.pcap.csv",
+        "label": "DDoS-UDP_Flood",
+        "rows": 265495
+      },
+      {
+        "source_file": "DDoS-UDP_Flood/DDoS-UDP_Flood9.pcap.csv",
+        "label": "DDoS-UDP_Flood",
+        "rows": 265944
+      },
+      {
+        "source_file": "DDoS-UDP_Flood/DDoS-UDP_Flood7.pcap.csv",
+        "label": "DDoS-UDP_Flood",
+        "rows": 268374
+      },
+      {
+        "source_file": "DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation.pcap.csv",
+        "label": "DDoS-UDP_Fragmentation",
+        "rows": 22542
+      },
+      {
+        "source_file": "DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation10.pcap.csv",
+        "label": "DDoS-UDP_Fragmentation",
+        "rows": 22361
+      },
+      {
+        "source_file": "DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation11.pcap.csv",
+        "label": "DDoS-UDP_Fragmentation",
+        "rows": 22908
+      },
+      {
+        "source_file": "DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation1.pcap.csv",
+        "label": "DDoS-UDP_Fragmentation",
+        "rows": 22541
+      },
+      {
+        "source_file": "DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation12.pcap.csv",
+        "label": "DDoS-UDP_Fragmentation",
+        "rows": 15532
+      },
+      {
+        "source_file": "DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation2.pcap.csv",
+        "label": "DDoS-UDP_Fragmentation",
+        "rows": 22368
+      },
+      {
+        "source_file": "DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation3.pcap.csv",
+        "label": "DDoS-UDP_Fragmentation",
+        "rows": 23167
+      },
+      {
+        "source_file": "DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation5.pcap.csv",
+        "label": "DDoS-UDP_Fragmentation",
+        "rows": 23117
+      },
+      {
+        "source_file": "DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation4.pcap.csv",
+        "label": "DDoS-UDP_Fragmentation",
+        "rows": 22715
+      },
+      {
+        "source_file": "DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation6.pcap.csv",
+        "label": "DDoS-UDP_Fragmentation",
+        "rows": 22254
+      },
+      {
+        "source_file": "DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation8.pcap.csv",
+        "label": "DDoS-UDP_Fragmentation",
+        "rows": 22630
+      },
+      {
+        "source_file": "DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation7.pcap.csv",
+        "label": "DDoS-UDP_Fragmentation",
+        "rows": 22669
+      },
+      {
+        "source_file": "DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation9.pcap.csv",
+        "label": "DDoS-UDP_Fragmentation",
+        "rows": 22121
+      }
+    ],
+    "source_url": "https://www.kaggle.com/datasets/dhoogla/ciciotdataset2023",
+    "source_sha256": "788b23fae99ab59cbe838add0dfc5d8b114fc6fad512855a7348ea1fbafaf1d0",
+    "sampling": "Uniform seeded priority reservoir per source: maximum 60000 benign or 3000 DDoS rows. Other attacks excluded.",
+    "seed": 42,
+    "partition_seed": 44,
+    "source_roles": {
+      "Benign_Final/BenignTraffic1.pcap.csv": "test",
+      "Benign_Final/BenignTraffic.pcap.csv": "test",
+      "Benign_Final/BenignTraffic2.pcap.csv": "development",
+      "Benign_Final/BenignTraffic3.pcap.csv": "development",
+      "DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation.pcap.csv": "test",
+      "DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation7.pcap.csv": "test",
+      "DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation5.pcap.csv": "development",
+      "DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation12.pcap.csv": "development",
+      "DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation4.pcap.csv": "development",
+      "DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation8.pcap.csv": "development",
+      "DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation6.pcap.csv": "development",
+      "DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation11.pcap.csv": "development",
+      "DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation3.pcap.csv": "development",
+      "DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation10.pcap.csv": "development",
+      "DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation9.pcap.csv": "development",
+      "DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation2.pcap.csv": "development",
+      "DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation1.pcap.csv": "development",
+      "DDoS-HTTP_Flood/DDoS-HTTP_Flood-.pcap.csv": "unseen",
+      "DDoS-ICMP_Flood/DDoS-ICMP_Flood2.pcap.csv": "test",
+      "DDoS-ICMP_Flood/DDoS-ICMP_Flood16.pcap.csv": "test",
+      "DDoS-ICMP_Flood/DDoS-ICMP_Flood5.pcap.csv": "test",
+      "DDoS-ICMP_Flood/DDoS-ICMP_Flood15.pcap.csv": "test",
+      "DDoS-ICMP_Flood/DDoS-ICMP_Flood1.pcap.csv": "test",
+      "DDoS-ICMP_Flood/DDoS-ICMP_Flood4.pcap.csv": "development",
+      "DDoS-ICMP_Flood/DDoS-ICMP_Flood13.pcap.csv": "development",
+      "DDoS-ICMP_Flood/DDoS-ICMP_Flood10.pcap.csv": "development",
+      "DDoS-ICMP_Flood/DDoS-ICMP_Flood23.pcap.csv": "development",
+      "DDoS-ICMP_Flood/DDoS-ICMP_Flood9.pcap.csv": "development",
+      "DDoS-ICMP_Flood/DDoS-ICMP_Flood21.pcap.csv": "development",
+      "DDoS-ICMP_Flood/DDoS-ICMP_Flood.pcap.csv": "development",
+      "DDoS-ICMP_Flood/DDoS-ICMP_Flood22.pcap.csv": "development",
+      "DDoS-ICMP_Flood/DDoS-ICMP_Flood8.pcap.csv": "development",
+      "DDoS-ICMP_Flood/DDoS-ICMP_Flood3.pcap.csv": "development",
+      "DDoS-ICMP_Flood/DDoS-ICMP_Flood17.pcap.csv": "development",
+      "DDoS-ICMP_Flood/DDoS-ICMP_Flood14.pcap.csv": "development",
+      "DDoS-ICMP_Flood/DDoS-ICMP_Flood20.pcap.csv": "development",
+      "DDoS-ICMP_Flood/DDoS-ICMP_Flood26.pcap.csv": "development",
+      "DDoS-ICMP_Flood/DDoS-ICMP_Flood24.pcap.csv": "development",
+      "DDoS-ICMP_Flood/DDoS-ICMP_Flood12.pcap.csv": "development",
+      "DDoS-ICMP_Flood/DDoS-ICMP_Flood25.pcap.csv": "development",
+      "DDoS-ICMP_Flood/DDoS-ICMP_Flood11.pcap.csv": "development",
+      "DDoS-ICMP_Flood/DDoS-ICMP_Flood18.pcap.csv": "development",
+      "DDoS-ICMP_Flood/DDoS-ICMP_Flood6.pcap.csv": "development",
+      "DDoS-ICMP_Flood/DDoS-ICMP_Flood19.pcap.csv": "development",
+      "DDoS-ICMP_Flood/DDoS-ICMP_Flood7.pcap.csv": "development",
+      "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation2.pcap.csv": "test",
+      "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation10.pcap.csv": "test",
+      "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation19.pcap.csv": "test",
+      "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation17.pcap.csv": "test",
+      "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation16.pcap.csv": "development",
+      "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation12.pcap.csv": "development",
+      "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation14.pcap.csv": "development",
+      "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation5.pcap.csv": "development",
+      "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation3.pcap.csv": "development",
+      "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation1.pcap.csv": "development",
+      "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation7.pcap.csv": "development",
+      "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation6.pcap.csv": "development",
+      "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation.pcap.csv": "development",
+      "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation9.pcap.csv": "development",
+      "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation11.pcap.csv": "development",
+      "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation13.pcap.csv": "development",
+      "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation18.pcap.csv": "development",
+      "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation4.pcap.csv": "development",
+      "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation8.pcap.csv": "development",
+      "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation15.pcap.csv": "development",
+      "DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood3.pcap.csv": "test",
+      "DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood7.pcap.csv": "test",
+      "DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood4.pcap.csv": "test",
+      "DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood8.pcap.csv": "development",
+      "DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood10.pcap.csv": "development",
+      "DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood5.pcap.csv": "development",
+      "DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood6.pcap.csv": "development",
+      "DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood.pcap.csv": "development",
+      "DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood11.pcap.csv": "development",
+      "DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood12.pcap.csv": "development",
+      "DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood1.pcap.csv": "development",
+      "DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood9.pcap.csv": "development",
+      "DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood2.pcap.csv": "development",
+      "DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood14.pcap.csv": "development",
+      "DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood13.pcap.csv": "development",
+      "DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood15.pcap.csv": "development",
+      "DDoS-RSTFINFLOOD/DDoS-RSTFINFlood.pcap.csv": "test",
+      "DDoS-RSTFINFLOOD/DDoS-RSTFINFlood8.pcap.csv": "test",
+      "DDoS-RSTFINFLOOD/DDoS-RSTFINFlood10.pcap.csv": "test",
+      "DDoS-RSTFINFLOOD/DDoS-RSTFINFlood6.pcap.csv": "development",
+      "DDoS-RSTFINFLOOD/DDoS-RSTFINFlood12.pcap.csv": "development",
+      "DDoS-RSTFINFLOOD/DDoS-RSTFINFlood5.pcap.csv": "development",
+      "DDoS-RSTFINFLOOD/DDoS-RSTFINFlood13.pcap.csv": "development",
+      "DDoS-RSTFINFLOOD/DDoS-RSTFINFlood14.pcap.csv": "development",
+      "DDoS-RSTFINFLOOD/DDoS-RSTFINFlood9.pcap.csv": "development",
+      "DDoS-RSTFINFLOOD/DDoS-RSTFINFlood11.pcap.csv": "development",
+      "DDoS-RSTFINFLOOD/DDoS-RSTFINFlood2.pcap.csv": "development",
+      "DDoS-RSTFINFLOOD/DDoS-RSTFINFlood15.pcap.csv": "development",
+      "DDoS-RSTFINFLOOD/DDoS-RSTFINFlood1.pcap.csv": "development",
+      "DDoS-RSTFINFLOOD/DDoS-RSTFINFlood4.pcap.csv": "development",
+      "DDoS-RSTFINFLOOD/DDoS-RSTFINFlood7.pcap.csv": "development",
+      "DDoS-RSTFINFLOOD/DDoS-RSTFINFlood3.pcap.csv": "development",
+      "DDoS-SYN_Flood/DDoS-SYN_Flood13.pcap.csv": "test",
+      "DDoS-SYN_Flood/DDoS-SYN_Flood15.pcap.csv": "test",
+      "DDoS-SYN_Flood/DDoS-SYN_Flood8.pcap.csv": "test",
+      "DDoS-SYN_Flood/DDoS-SYN_Flood2.pcap.csv": "development",
+      "DDoS-SYN_Flood/DDoS-SYN_Flood10.pcap.csv": "development",
+      "DDoS-SYN_Flood/DDoS-SYN_Flood4.pcap.csv": "development",
+      "DDoS-SYN_Flood/DDoS-SYN_Flood14.pcap.csv": "development",
+      "DDoS-SYN_Flood/DDoS-SYN_Flood9.pcap.csv": "development",
+      "DDoS-SYN_Flood/DDoS-SYN_Flood12.pcap.csv": "development",
+      "DDoS-SYN_Flood/DDoS-SYN_Flood7.pcap.csv": "development",
+      "DDoS-SYN_Flood/DDoS-SYN_Flood5.pcap.csv": "development",
+      "DDoS-SYN_Flood/DDoS-SYN_Flood3.pcap.csv": "development",
+      "DDoS-SYN_Flood/DDoS-SYN_Flood11.pcap.csv": "development",
+      "DDoS-SYN_Flood/DDoS-SYN_Flood6.pcap.csv": "development",
+      "DDoS-SYN_Flood/DDoS-SYN_Flood.pcap.csv": "development",
+      "DDoS-SYN_Flood/DDoS-SYN_Flood1.pcap.csv": "development",
+      "DDoS-SlowLoris/DDoS-SlowLoris.pcap.csv": "unseen",
+      "DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood6.pcap.csv": "test",
+      "DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood3.pcap.csv": "test",
+      "DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood1.pcap.csv": "development",
+      "DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood7.pcap.csv": "development",
+      "DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood5.pcap.csv": "development",
+      "DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood10.pcap.csv": "development",
+      "DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood8.pcap.csv": "development",
+      "DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood2.pcap.csv": "development",
+      "DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood9.pcap.csv": "development",
+      "DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood11.pcap.csv": "development",
+      "DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood12.pcap.csv": "development",
+      "DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood13.pcap.csv": "development",
+      "DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood4.pcap.csv": "development",
+      "DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood.pcap.csv": "development",
+      "DDoS-TCP_Flood/DDoS-TCP_Flood15.pcap.csv": "test",
+      "DDoS-TCP_Flood/DDoS-TCP_Flood14.pcap.csv": "test",
+      "DDoS-TCP_Flood/DDoS-TCP_Flood13.pcap.csv": "test",
+      "DDoS-TCP_Flood/DDoS-TCP_Flood6.pcap.csv": "development",
+      "DDoS-TCP_Flood/DDoS-TCP_Flood9.pcap.csv": "development",
+      "DDoS-TCP_Flood/DDoS-TCP_Flood10.pcap.csv": "development",
+      "DDoS-TCP_Flood/DDoS-TCP_Flood4.pcap.csv": "development",
+      "DDoS-TCP_Flood/DDoS-TCP_Flood11.pcap.csv": "development",
+      "DDoS-TCP_Flood/DDoS-TCP_Flood3.pcap.csv": "development",
+      "DDoS-TCP_Flood/DDoS-TCP_Flood12.pcap.csv": "development",
+      "DDoS-TCP_Flood/DDoS-TCP_Flood1.pcap.csv": "development",
+      "DDoS-TCP_Flood/DDoS-TCP_Flood.pcap.csv": "development",
+      "DDoS-TCP_Flood/DDoS-TCP_Flood5.pcap.csv": "development",
+      "DDoS-TCP_Flood/DDoS-TCP_Flood7.pcap.csv": "development",
+      "DDoS-TCP_Flood/DDoS-TCP_Flood16.pcap.csv": "development",
+      "DDoS-TCP_Flood/DDoS-TCP_Flood17.pcap.csv": "development",
+      "DDoS-TCP_Flood/DDoS-TCP_Flood8.pcap.csv": "development",
+      "DDoS-TCP_Flood/DDoS-TCP_Flood2.pcap.csv": "development",
+      "DDoS-UDP_Flood/DDoS-UDP_Flood1.pcap.csv": "test",
+      "DDoS-UDP_Flood/DDoS-UDP_Flood9.pcap.csv": "test",
+      "DDoS-UDP_Flood/DDoS-UDP_Flood7.pcap.csv": "test",
+      "DDoS-UDP_Flood/DDoS-UDP_Flood19.pcap.csv": "test",
+      "DDoS-UDP_Flood/DDoS-UDP_Flood15.pcap.csv": "development",
+      "DDoS-UDP_Flood/DDoS-UDP_Flood16.pcap.csv": "development",
+      "DDoS-UDP_Flood/DDoS-UDP_Flood12.pcap.csv": "development",
+      "DDoS-UDP_Flood/DDoS-UDP_Flood17.pcap.csv": "development",
+      "DDoS-UDP_Flood/DDoS-UDP_Flood4.pcap.csv": "development",
+      "DDoS-UDP_Flood/DDoS-UDP_Flood14.pcap.csv": "development",
+      "DDoS-UDP_Flood/DDoS-UDP_Flood6.pcap.csv": "development",
+      "DDoS-UDP_Flood/DDoS-UDP_Flood10.pcap.csv": "development",
+      "DDoS-UDP_Flood/DDoS-UDP_Flood13.pcap.csv": "development",
+      "DDoS-UDP_Flood/DDoS-UDP_Flood5.pcap.csv": "development",
+      "DDoS-UDP_Flood/DDoS-UDP_Flood2.pcap.csv": "development",
+      "DDoS-UDP_Flood/DDoS-UDP_Flood8.pcap.csv": "development",
+      "DDoS-UDP_Flood/DDoS-UDP_Flood.pcap.csv": "development",
+      "DDoS-UDP_Flood/DDoS-UDP_Flood20.pcap.csv": "development",
+      "DDoS-UDP_Flood/DDoS-UDP_Flood18.pcap.csv": "development",
+      "DDoS-UDP_Flood/DDoS-UDP_Flood11.pcap.csv": "development",
+      "DDoS-UDP_Flood/DDoS-UDP_Flood3.pcap.csv": "development",
+      "DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation11.pcap.csv": "test",
+      "DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation3.pcap.csv": "test",
+      "DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation5.pcap.csv": "development",
+      "DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation7.pcap.csv": "development",
+      "DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation6.pcap.csv": "development",
+      "DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation2.pcap.csv": "development",
+      "DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation9.pcap.csv": "development",
+      "DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation1.pcap.csv": "development",
+      "DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation8.pcap.csv": "development",
+      "DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation12.pcap.csv": "development",
+      "DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation10.pcap.csv": "development",
+      "DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation4.pcap.csv": "development",
+      "DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation.pcap.csv": "development"
+    },
+    "heldout_families": [
+      "DDoS-HTTP_Flood",
+      "DDoS-SlowLoris"
+    ],
+    "conflicting_rows_removed": 0,
+    "cross_role_overlap_rows_removed": 77582,
+    "duplicate_rows_removed": 49223,
+    "executed_rows": 88000,
+    "protocol": "Source-disjoint final testing. Development stages share source groups but use disjoint unique rows. Final scenarios use disjoint rows, not necessarily disjoint files. All windows shuffled; no chronology.",
+    "partitions": {
+      "conformal_cal": {
+        "size": 8000,
+        "mean": 0.5
+      },
+      "fusion_scale": {
+        "size": 6000,
+        "mean": 0.5
+      },
+      "model_val": {
+        "size": 8000,
+        "mean": 0.5
+      },
+      "reference_eval": {
+        "size": 8000,
+        "mean": 0.5
+      },
+      "reference_fit": {
+        "size": 8000,
+        "mean": 0.5
+      },
+      "test_known": {
+        "size": 8000,
+        "mean": 0.5
+      },
+      "test_mixture": {
+        "size": 4000,
+        "mean": 0.9
+      },
+      "test_unseen": {
+        "size": 4000,
+        "mean": 0.5
+      },
+      "threshold_cal": {
+        "size": 10000,
+        "mean": 0.5
+      },
+      "train": {
+        "size": 24000,
+        "mean": 0.5
+      }
+    }
+  },
+  "thresholds": {
+    "uncertainty": {
+      "warning": 0.9917041226118496,
+      "escalation": 0.99780828470924
+    },
+    "novelty": {
+      "warning": 0.9845485017575388,
+      "escalation": 0.9996049247667598
+    },
+    "input_drift": {
+      "warning": 0.9412537743728147,
+      "escalation": 0.9970841136898526
+    },
+    "raw_shap": {
+      "warning": 0.96827095212875,
+      "escalation": 0.9977092202328789
+    },
+    "class_shap": {
+      "warning": 0.9639757787070412,
+      "escalation": 0.9995850977745094
+    },
+    "u_plus_n": {
+      "warning": 0.9155815581347635,
+      "escalation": 0.9906350250856975
+    },
+    "u_n_raw_shap": {
+      "warning": 0.8893975499827453,
+      "escalation": 0.9688731947568612
+    },
+    "ccred_only": {
+      "warning": 0.9372884903081198,
+      "escalation": 0.9999999568315945
+    },
+    "evox_ccred": {
+      "warning": 0.9007840568708146,
+      "escalation": 0.9467816217537992
+    }
+  },
+  "calibration_window_counts": {
+    "uncertainty": 156,
+    "novelty": 156,
+    "input_drift": 156,
+    "raw_shap": 156,
+    "class_shap": 156,
+    "u_plus_n": 156,
+    "u_n_raw_shap": 156,
+    "ccred_only": 156,
+    "evox_ccred": 156
+  },
+  "calibration_escalation_rates": {
+    "uncertainty": 0.0,
+    "novelty": 0.0,
+    "input_drift": 0.0,
+    "raw_shap": 0.0,
+    "class_shap": 0.0,
+    "u_plus_n": 0.0,
+    "u_n_raw_shap": 0.0,
+    "ccred_only": 0.0,
+    "evox_ccred": 0.0
+  },
+  "excluded_calibration_windows": 0,
+  "threshold_tail_rows": 16,
+  "novelty_threshold": 7.3716537820497505,
+  "classification_threshold": 0.49999999999999994,
+  "conformal_quantile": 0.0002906409208662808,
+  "conformal_alpha": 0.1,
+  "validation_error": 0.000125,
+  "reference_fit_counts": {
+    "0": 4000,
+    "1": 4000
+  },
+  "reference_eval_counts": {
+    "0": 512,
+    "1": 512
+  },
+  "classification": {
+    "test_known": {
+      "n": 8000,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "roc_auc": 1.0,
+      "average_precision": 1.0,
+      "false_positive_rate": 0.0,
+      "brier_score": 8.055620823346746e-06,
+      "ece_10": 0.0006495153321339044,
+      "log_loss": 0.0006536278610611872,
+      "confusion_matrix": [
+        [
+          4000,
+          0
+        ],
+        [
+          0,
+          4000
+        ]
+      ],
+      "conformal_coverage": 0.884375,
+      "mean_set_size": 0.884375,
+      "empty_set_rate": 0.115625,
+      "family_recall": {
+        "benign": 1.0,
+        "ddos_ack_fragmentation": 1.0,
+        "ddos_icmp_flood": 1.0,
+        "ddos_icmp_fragmentation": 1.0,
+        "ddos_pshack_flood": 1.0,
+        "ddos_rstfinflood": 1.0,
+        "ddos_syn_flood": 1.0,
+        "ddos_synonymousip_flood": 1.0,
+        "ddos_tcp_flood": 1.0,
+        "ddos_udp_flood": 1.0,
+        "ddos_udp_fragmentation": 1.0
+      }
+    },
+    "test_unseen": {
+      "n": 4000,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "roc_auc": 1.0,
+      "average_precision": 1.0,
+      "false_positive_rate": 0.0,
+      "brier_score": 7.81911267697088e-06,
+      "ece_10": 0.0007876714247176872,
+      "log_loss": 0.0007916346429488561,
+      "confusion_matrix": [
+        [
+          2000,
+          0
+        ],
+        [
+          0,
+          2000
+        ]
+      ],
+      "conformal_coverage": 0.44975,
+      "mean_set_size": 0.44975,
+      "empty_set_rate": 0.55025,
+      "family_recall": {
+        "benign": 1.0,
+        "ddos_http_flood": 1.0,
+        "ddos_slowloris": 1.0
+      }
+    },
+    "test_mixture": {
+      "n": 4000,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "roc_auc": 1.0,
+      "average_precision": 1.0,
+      "false_positive_rate": 0.0,
+      "brier_score": 1.9953898028589258e-06,
+      "ece_10": 0.0003649817558543598,
+      "log_loss": 0.00036599318710351097,
+      "confusion_matrix": [
+        [
+          400,
+          0
+        ],
+        [
+          0,
+          3600
+        ]
+      ],
+      "conformal_coverage": 0.92075,
+      "mean_set_size": 0.92075,
+      "empty_set_rate": 0.07925,
+      "family_recall": {
+        "benign": 1.0,
+        "ddos_ack_fragmentation": 1.0,
+        "ddos_icmp_flood": 1.0,
+        "ddos_icmp_fragmentation": 1.0,
+        "ddos_pshack_flood": 1.0,
+        "ddos_rstfinflood": 1.0,
+        "ddos_syn_flood": 1.0,
+        "ddos_synonymousip_flood": 1.0,
+        "ddos_tcp_flood": 1.0,
+        "ddos_udp_flood": 1.0,
+        "ddos_udp_fragmentation": 1.0
+      }
+    }
+  },
+  "monitoring": {
+    "test_known": {
+      "uncertainty": {
+        "windows": 125,
+        "eligible_windows": 125,
+        "availability": 1.0,
+        "alert_rate": 0.04,
+        "degradation_window_recall": null,
+        "degradation_window_precision": 0.0,
+        "nondegraded_alert_rate": 0.04,
+        "events": 0,
+        "events_detected": 0,
+        "event_detection_rate": null,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 0,
+        "high_confidence_errors_eligible": 0,
+        "high_confidence_error_capture": null
+      },
+      "novelty": {
+        "windows": 125,
+        "eligible_windows": 125,
+        "availability": 1.0,
+        "alert_rate": 0.0,
+        "degradation_window_recall": null,
+        "degradation_window_precision": null,
+        "nondegraded_alert_rate": 0.0,
+        "events": 0,
+        "events_detected": 0,
+        "event_detection_rate": null,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 0,
+        "high_confidence_errors_eligible": 0,
+        "high_confidence_error_capture": null
+      },
+      "input_drift": {
+        "windows": 125,
+        "eligible_windows": 125,
+        "availability": 1.0,
+        "alert_rate": 0.016,
+        "degradation_window_recall": null,
+        "degradation_window_precision": 0.0,
+        "nondegraded_alert_rate": 0.016,
+        "events": 0,
+        "events_detected": 0,
+        "event_detection_rate": null,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 0,
+        "high_confidence_errors_eligible": 0,
+        "high_confidence_error_capture": null
+      },
+      "raw_shap": {
+        "windows": 125,
+        "eligible_windows": 125,
+        "availability": 1.0,
+        "alert_rate": 0.032,
+        "degradation_window_recall": null,
+        "degradation_window_precision": 0.0,
+        "nondegraded_alert_rate": 0.032,
+        "events": 0,
+        "events_detected": 0,
+        "event_detection_rate": null,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 0,
+        "high_confidence_errors_eligible": 0,
+        "high_confidence_error_capture": null
+      },
+      "class_shap": {
+        "windows": 125,
+        "eligible_windows": 125,
+        "availability": 1.0,
+        "alert_rate": 0.048,
+        "degradation_window_recall": null,
+        "degradation_window_precision": 0.0,
+        "nondegraded_alert_rate": 0.048,
+        "events": 0,
+        "events_detected": 0,
+        "event_detection_rate": null,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 0,
+        "high_confidence_errors_eligible": 0,
+        "high_confidence_error_capture": null
+      },
+      "u_plus_n": {
+        "windows": 125,
+        "eligible_windows": 125,
+        "availability": 1.0,
+        "alert_rate": 0.016,
+        "degradation_window_recall": null,
+        "degradation_window_precision": 0.0,
+        "nondegraded_alert_rate": 0.016,
+        "events": 0,
+        "events_detected": 0,
+        "event_detection_rate": null,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 0,
+        "high_confidence_errors_eligible": 0,
+        "high_confidence_error_capture": null
+      },
+      "u_n_raw_shap": {
+        "windows": 125,
+        "eligible_windows": 125,
+        "availability": 1.0,
+        "alert_rate": 0.016,
+        "degradation_window_recall": null,
+        "degradation_window_precision": 0.0,
+        "nondegraded_alert_rate": 0.016,
+        "events": 0,
+        "events_detected": 0,
+        "event_detection_rate": null,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 0,
+        "high_confidence_errors_eligible": 0,
+        "high_confidence_error_capture": null
+      },
+      "ccred_only": {
+        "windows": 125,
+        "eligible_windows": 125,
+        "availability": 1.0,
+        "alert_rate": 0.0,
+        "degradation_window_recall": null,
+        "degradation_window_precision": null,
+        "nondegraded_alert_rate": 0.0,
+        "events": 0,
+        "events_detected": 0,
+        "event_detection_rate": null,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 0,
+        "high_confidence_errors_eligible": 0,
+        "high_confidence_error_capture": null
+      },
+      "evox_ccred": {
+        "windows": 125,
+        "eligible_windows": 125,
+        "availability": 1.0,
+        "alert_rate": 0.152,
+        "degradation_window_recall": null,
+        "degradation_window_precision": 0.0,
+        "nondegraded_alert_rate": 0.152,
+        "events": 0,
+        "events_detected": 0,
+        "event_detection_rate": null,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 0,
+        "high_confidence_errors_eligible": 0,
+        "high_confidence_error_capture": null
+      }
+    },
+    "test_unseen": {
+      "uncertainty": {
+        "windows": 62,
+        "eligible_windows": 62,
+        "availability": 1.0,
+        "alert_rate": 1.0,
+        "degradation_window_recall": null,
+        "degradation_window_precision": 0.0,
+        "nondegraded_alert_rate": 1.0,
+        "events": 0,
+        "events_detected": 0,
+        "event_detection_rate": null,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 0,
+        "high_confidence_errors_eligible": 0,
+        "high_confidence_error_capture": null
+      },
+      "novelty": {
+        "windows": 62,
+        "eligible_windows": 62,
+        "availability": 1.0,
+        "alert_rate": 0.11290322580645161,
+        "degradation_window_recall": null,
+        "degradation_window_precision": 0.0,
+        "nondegraded_alert_rate": 0.11290322580645161,
+        "events": 0,
+        "events_detected": 0,
+        "event_detection_rate": null,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 0,
+        "high_confidence_errors_eligible": 0,
+        "high_confidence_error_capture": null
+      },
+      "input_drift": {
+        "windows": 62,
+        "eligible_windows": 62,
+        "availability": 1.0,
+        "alert_rate": 1.0,
+        "degradation_window_recall": null,
+        "degradation_window_precision": 0.0,
+        "nondegraded_alert_rate": 1.0,
+        "events": 0,
+        "events_detected": 0,
+        "event_detection_rate": null,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 0,
+        "high_confidence_errors_eligible": 0,
+        "high_confidence_error_capture": null
+      },
+      "raw_shap": {
+        "windows": 62,
+        "eligible_windows": 62,
+        "availability": 1.0,
+        "alert_rate": 1.0,
+        "degradation_window_recall": null,
+        "degradation_window_precision": 0.0,
+        "nondegraded_alert_rate": 1.0,
+        "events": 0,
+        "events_detected": 0,
+        "event_detection_rate": null,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 0,
+        "high_confidence_errors_eligible": 0,
+        "high_confidence_error_capture": null
+      },
+      "class_shap": {
+        "windows": 62,
+        "eligible_windows": 62,
+        "availability": 1.0,
+        "alert_rate": 1.0,
+        "degradation_window_recall": null,
+        "degradation_window_precision": 0.0,
+        "nondegraded_alert_rate": 1.0,
+        "events": 0,
+        "events_detected": 0,
+        "event_detection_rate": null,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 0,
+        "high_confidence_errors_eligible": 0,
+        "high_confidence_error_capture": null
+      },
+      "u_plus_n": {
+        "windows": 62,
+        "eligible_windows": 62,
+        "availability": 1.0,
+        "alert_rate": 1.0,
+        "degradation_window_recall": null,
+        "degradation_window_precision": 0.0,
+        "nondegraded_alert_rate": 1.0,
+        "events": 0,
+        "events_detected": 0,
+        "event_detection_rate": null,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 0,
+        "high_confidence_errors_eligible": 0,
+        "high_confidence_error_capture": null
+      },
+      "u_n_raw_shap": {
+        "windows": 62,
+        "eligible_windows": 62,
+        "availability": 1.0,
+        "alert_rate": 1.0,
+        "degradation_window_recall": null,
+        "degradation_window_precision": 0.0,
+        "nondegraded_alert_rate": 1.0,
+        "events": 0,
+        "events_detected": 0,
+        "event_detection_rate": null,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 0,
+        "high_confidence_errors_eligible": 0,
+        "high_confidence_error_capture": null
+      },
+      "ccred_only": {
+        "windows": 62,
+        "eligible_windows": 62,
+        "availability": 1.0,
+        "alert_rate": 1.0,
+        "degradation_window_recall": null,
+        "degradation_window_precision": 0.0,
+        "nondegraded_alert_rate": 1.0,
+        "events": 0,
+        "events_detected": 0,
+        "event_detection_rate": null,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 0,
+        "high_confidence_errors_eligible": 0,
+        "high_confidence_error_capture": null
+      },
+      "evox_ccred": {
+        "windows": 62,
+        "eligible_windows": 62,
+        "availability": 1.0,
+        "alert_rate": 1.0,
+        "degradation_window_recall": null,
+        "degradation_window_precision": 0.0,
+        "nondegraded_alert_rate": 1.0,
+        "events": 0,
+        "events_detected": 0,
+        "event_detection_rate": null,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 0,
+        "high_confidence_errors_eligible": 0,
+        "high_confidence_error_capture": null
+      }
+    },
+    "test_mixture": {
+      "uncertainty": {
+        "windows": 62,
+        "eligible_windows": 62,
+        "availability": 1.0,
+        "alert_rate": 0.0,
+        "degradation_window_recall": null,
+        "degradation_window_precision": null,
+        "nondegraded_alert_rate": 0.0,
+        "events": 0,
+        "events_detected": 0,
+        "event_detection_rate": null,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 0,
+        "high_confidence_errors_eligible": 0,
+        "high_confidence_error_capture": null
+      },
+      "novelty": {
+        "windows": 62,
+        "eligible_windows": 62,
+        "availability": 1.0,
+        "alert_rate": 0.0,
+        "degradation_window_recall": null,
+        "degradation_window_precision": null,
+        "nondegraded_alert_rate": 0.0,
+        "events": 0,
+        "events_detected": 0,
+        "event_detection_rate": null,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 0,
+        "high_confidence_errors_eligible": 0,
+        "high_confidence_error_capture": null
+      },
+      "input_drift": {
+        "windows": 62,
+        "eligible_windows": 62,
+        "availability": 1.0,
+        "alert_rate": 0.43548387096774194,
+        "degradation_window_recall": null,
+        "degradation_window_precision": 0.0,
+        "nondegraded_alert_rate": 0.43548387096774194,
+        "events": 0,
+        "events_detected": 0,
+        "event_detection_rate": null,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 0,
+        "high_confidence_errors_eligible": 0,
+        "high_confidence_error_capture": null
+      },
+      "raw_shap": {
+        "windows": 62,
+        "eligible_windows": 62,
+        "availability": 1.0,
+        "alert_rate": 1.0,
+        "degradation_window_recall": null,
+        "degradation_window_precision": 0.0,
+        "nondegraded_alert_rate": 1.0,
+        "events": 0,
+        "events_detected": 0,
+        "event_detection_rate": null,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 0,
+        "high_confidence_errors_eligible": 0,
+        "high_confidence_error_capture": null
+      },
+      "class_shap": {
+        "windows": 62,
+        "eligible_windows": 46,
+        "availability": 0.7419354838709677,
+        "alert_rate": 0.2826086956521739,
+        "degradation_window_recall": null,
+        "degradation_window_precision": 0.0,
+        "nondegraded_alert_rate": 0.2826086956521739,
+        "events": 0,
+        "events_detected": 0,
+        "event_detection_rate": null,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 0,
+        "high_confidence_errors_eligible": 0,
+        "high_confidence_error_capture": null
+      },
+      "u_plus_n": {
+        "windows": 62,
+        "eligible_windows": 62,
+        "availability": 1.0,
+        "alert_rate": 0.0,
+        "degradation_window_recall": null,
+        "degradation_window_precision": null,
+        "nondegraded_alert_rate": 0.0,
+        "events": 0,
+        "events_detected": 0,
+        "event_detection_rate": null,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 0,
+        "high_confidence_errors_eligible": 0,
+        "high_confidence_error_capture": null
+      },
+      "u_n_raw_shap": {
+        "windows": 62,
+        "eligible_windows": 62,
+        "availability": 1.0,
+        "alert_rate": 0.0,
+        "degradation_window_recall": null,
+        "degradation_window_precision": null,
+        "nondegraded_alert_rate": 0.0,
+        "events": 0,
+        "events_detected": 0,
+        "event_detection_rate": null,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 0,
+        "high_confidence_errors_eligible": 0,
+        "high_confidence_error_capture": null
+      },
+      "ccred_only": {
+        "windows": 62,
+        "eligible_windows": 46,
+        "availability": 0.7419354838709677,
+        "alert_rate": 0.021739130434782608,
+        "degradation_window_recall": null,
+        "degradation_window_precision": 0.0,
+        "nondegraded_alert_rate": 0.021739130434782608,
+        "events": 0,
+        "events_detected": 0,
+        "event_detection_rate": null,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 0,
+        "high_confidence_errors_eligible": 0,
+        "high_confidence_error_capture": null
+      },
+      "evox_ccred": {
+        "windows": 62,
+        "eligible_windows": 46,
+        "availability": 0.7419354838709677,
+        "alert_rate": 0.0,
+        "degradation_window_recall": null,
+        "degradation_window_precision": null,
+        "nondegraded_alert_rate": 0.0,
+        "events": 0,
+        "events_detected": 0,
+        "event_detection_rate": null,
+        "median_detection_delay_windows": null,
+        "high_confidence_errors": 0,
+        "high_confidence_errors_eligible": 0,
+        "high_confidence_error_capture": null
+      }
+    }
+  },
+  "paired_comparisons": {
+    "test_known__vs__u_plus_n": {
+      "status": "not_identifiable",
+      "reason": "No independent capture metadata; simulated windows are not research replicates."
+    },
+    "test_known__vs__u_n_raw_shap": {
+      "status": "not_identifiable",
+      "reason": "No independent capture metadata; simulated windows are not research replicates."
+    },
+    "test_known__vs__class_shap": {
+      "status": "not_identifiable",
+      "reason": "No independent capture metadata; simulated windows are not research replicates."
+    },
+    "test_unseen__vs__u_plus_n": {
+      "status": "not_identifiable",
+      "reason": "No independent capture metadata; simulated windows are not research replicates."
+    },
+    "test_unseen__vs__u_n_raw_shap": {
+      "status": "not_identifiable",
+      "reason": "No independent capture metadata; simulated windows are not research replicates."
+    },
+    "test_unseen__vs__class_shap": {
+      "status": "not_identifiable",
+      "reason": "No independent capture metadata; simulated windows are not research replicates."
+    },
+    "test_mixture__vs__u_plus_n": {
+      "status": "not_identifiable",
+      "reason": "No independent capture metadata; simulated windows are not research replicates."
+    },
+    "test_mixture__vs__u_n_raw_shap": {
+      "status": "not_identifiable",
+      "reason": "No independent capture metadata; simulated windows are not research replicates."
+    },
+    "test_mixture__vs__class_shap": {
+      "status": "not_identifiable",
+      "reason": "No independent capture metadata; simulated windows are not research replicates."
+    }
+  },
+  "performance": {
+    "test_known": {
+      "rows": 8000,
+      "scoring_and_window_seconds": 1.2896893959996305,
+      "flows_per_second": 6203.0439459411455,
+      "shap_seconds": 0.049406015000386105,
+      "base_seconds": 0.08655660299973533,
+      "residual_seconds": 0.0067986289996042615,
+      "dropped_tail_rows": 0
+    },
+    "test_unseen": {
+      "rows": 4000,
+      "scoring_and_window_seconds": 0.656819675999941,
+      "flows_per_second": 6089.951544022198,
+      "shap_seconds": 0.024962833999779832,
+      "base_seconds": 0.04765826899983949,
+      "residual_seconds": 0.0046429350004473235,
+      "dropped_tail_rows": 32
+    },
+    "test_mixture": {
+      "rows": 4000,
+      "scoring_and_window_seconds": 0.6070601230003376,
+      "flows_per_second": 6589.133182114443,
+      "shap_seconds": 0.03134705699994811,
+      "base_seconds": 0.05246309700032725,
+      "residual_seconds": 0.0031840109995755483,
+      "dropped_tail_rows": 32
+    }
+  },
+  "software": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "xgboost": "3.4.1",
+    "shap": "0.54.1",
+    "streamlit": "1.67.0",
+    "pytest": "9.2.0"
+  },
+  "environment": {
+    "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "cpu_count": 9,
+    "device": "CPU"
+  },
+  "experiments": {
+    "E1": "executed on supplied data; exploratory row partitions",
+    "E2": "executed family holdout; held-out families excluded from development",
+    "E3": "NOT RUN: no authenticated temporal protocol",
+    "E4": "executed disjoint 90% attack simulated mixture",
+    "E5": "NOT RUN: cross-dataset harmonization not validated",
+    "E6": "nine internal baselines executed",
+    "E7": "CPU batch timing and process peak memory recorded"
+  },
+  "limitations": [
+    "Risk/trust indices are not calibrated probabilities of model correctness.",
+    "Nominal 1% per-window calibration does not guarantee a deployment or sequential false-alarm rate.",
+    "Marginal Wasserstein distances do not detect every joint-distribution shift.",
+    "Published external drift detectors are not reproduced by these internal baselines.",
+    "No real-dataset efficacy or novelty claim is supported by the synthetic demonstration."
+  ],
+  "fit_seconds": 1.1992877330003466,
+  "total_seconds_before_plots": 6.733237850000478,
+  "process_peak_rss_mib": 1305.6796875
+}

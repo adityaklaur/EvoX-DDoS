@@ -1,0 +1,9 @@
+Defaulting to user installation because normal site-packages is not writeable
+Collecting plotly==7.1.0
+  Downloading plotly-7.1.0-py3-none-any.whl.metadata (8.8 kB)
+Requirement already satisfied: narwhals>=1.15.1 in /home/agent/.local/lib/python3.12/site-packages (from plotly==7.1.0) (2.29.0)
+Requirement already satisfied: packaging in /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages (from plotly==7.1.0) (26.3)
+Downloading plotly-7.1.0-py3-none-any.whl (9.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.7/9.7 MB 83.8 MB/s  0:00:00
+Installing collected packages: plotly
+Successfully installed plotly-7.1.0

@@ -1,0 +1,10 @@
+comparison,status,reason
+test_known__vs__u_plus_n,not_identifiable,No independent capture metadata; simulated windows are not research replicates.
+test_known__vs__u_n_raw_shap,not_identifiable,No independent capture metadata; simulated windows are not research replicates.
+test_known__vs__class_shap,not_identifiable,No independent capture metadata; simulated windows are not research replicates.
+test_unseen__vs__u_plus_n,not_identifiable,No independent capture metadata; simulated windows are not research replicates.
+test_unseen__vs__u_n_raw_shap,not_identifiable,No independent capture metadata; simulated windows are not research replicates.
+test_unseen__vs__class_shap,not_identifiable,No independent capture metadata; simulated windows are not research replicates.
+test_mixture__vs__u_plus_n,not_identifiable,No independent capture metadata; simulated windows are not research replicates.
+test_mixture__vs__u_n_raw_shap,not_identifiable,No independent capture metadata; simulated windows are not research replicates.
+test_mixture__vs__class_shap,not_identifiable,No independent capture metadata; simulated windows are not research replicates.

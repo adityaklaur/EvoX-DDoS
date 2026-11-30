@@ -1,0 +1,13 @@
+comparison,status,estimand,captures,paired_difference,ci95,resamples,note
+test_known__vs__u_plus_n,computed,capture-weighted alert rate: evox_ccred minus u_plus_n,16,0.0,"[0.0, 0.0]",1000,An alert-rate difference is not evidence of better degradation detection.
+test_known__vs__u_n_raw_shap,computed,capture-weighted alert rate: evox_ccred minus u_n_raw_shap,16,0.0,"[0.0, 0.0]",1000,An alert-rate difference is not evidence of better degradation detection.
+test_known__vs__class_shap,computed,capture-weighted alert rate: evox_ccred minus class_shap,16,0.0,"[0.0, 0.0]",1000,An alert-rate difference is not evidence of better degradation detection.
+test_unseen__vs__u_plus_n,computed,capture-weighted alert rate: evox_ccred minus u_plus_n,16,0.375,"[0.28125, 0.46875]",1000,An alert-rate difference is not evidence of better degradation detection.
+test_unseen__vs__u_n_raw_shap,computed,capture-weighted alert rate: evox_ccred minus u_n_raw_shap,16,0.0,"[0.0, 0.0]",1000,An alert-rate difference is not evidence of better degradation detection.
+test_unseen__vs__class_shap,computed,capture-weighted alert rate: evox_ccred minus class_shap,16,-0.125,"[-0.1875, -0.0625]",1000,An alert-rate difference is not evidence of better degradation detection.
+test_shift__vs__u_plus_n,computed,capture-weighted alert rate: evox_ccred minus u_plus_n,16,0.3125,"[0.203125, 0.421875]",1000,An alert-rate difference is not evidence of better degradation detection.
+test_shift__vs__u_n_raw_shap,computed,capture-weighted alert rate: evox_ccred minus u_n_raw_shap,16,-0.125,"[-0.21875, -0.046875]",1000,An alert-rate difference is not evidence of better degradation detection.
+test_shift__vs__class_shap,computed,capture-weighted alert rate: evox_ccred minus class_shap,16,-0.515625,"[-0.640625, -0.390625]",1000,An alert-rate difference is not evidence of better degradation detection.
+test_mixture__vs__u_plus_n,computed,capture-weighted alert rate: evox_ccred minus u_plus_n,16,0.0625,"[0.015625, 0.125]",1000,An alert-rate difference is not evidence of better degradation detection.
+test_mixture__vs__u_n_raw_shap,computed,capture-weighted alert rate: evox_ccred minus u_n_raw_shap,16,-0.03125,"[-0.078125, 0.0]",1000,An alert-rate difference is not evidence of better degradation detection.
+test_mixture__vs__class_shap,computed,capture-weighted alert rate: evox_ccred minus class_shap,16,-0.78125,"[-0.875, -0.6875]",1000,An alert-rate difference is not evidence of better degradation detection.

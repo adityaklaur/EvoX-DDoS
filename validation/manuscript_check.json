@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "classification_rows_checked": 4,
+  "baseline_rows_checked": 9,
+  "source": "results/demo/summary.json",
+  "docx_pages_visually_reviewed": 7
+}
